@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Got Me Promoted · Boss Battles</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A game with three levels and an AI boss grounded in real Singapore workplace stories, built as a Claude skill on a compiled wiki. With real transcripts and a fair-boss test.">
+<style>
+@font-face { font-family: "Space Grotesk"; src: url("assets/fonts/SpaceGrotesk.woff2") format("woff2"); font-style: normal; font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/fonts/Inter.woff2") format("woff2"); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/fonts/Inter-Italic.woff2") format("woff2"); font-style: italic; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/JetBrainsMono.woff2") format("woff2"); font-style: normal; font-weight: 100 800; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("assets/fonts/Fraunces-Italic.woff2") format("woff2"); font-style: italic; font-weight: 100 900; font-display: swap; }
+html { background: #050814; }
+body { margin: 0; padding: 56px 20px 96px; background: #050814; }
+/* Boss Battles article. Every selector starts with .ppbb so nothing leaks into the WordPress theme, and every
+   component is two classes deep so the theme's own h2/p/a rules don't leak in. No JavaScript anywhere. */
+
+.ppbb {
+  --pp-ink: #050814; --pp-card: #0A192F; --pp-raised: #0f2240; --pp-line: #1e3352;
+  --pp-text: #dbe4f0; --pp-head: #f8fafc; --pp-muted: #94a3b8; --pp-lede: #e0f2fe;
+  --pp-sky: #38bdf8; --pp-violet: #4c34fb; --pp-purple: #9333ea; --pp-pink: #f472b6; --pp-amber: #fbbf24;
+  --pp-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --pp-body: Inter, "Segoe UI", system-ui, sans-serif;
+  --pp-mono: "JetBrains Mono", Consolas, ui-monospace, monospace;
+  --pp-voice: Fraunces, Georgia, "Times New Roman", serif;
+  max-width: 760px; margin: 0 auto; color: var(--pp-text); font: 400 18px/1.7 var(--pp-body);
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+.ppbb :where(h1, h2, h3, p, blockquote, figure, figcaption, ul, ol, li, table, dl, dd, pre) { margin: 0; padding: 0; max-width: none; }
+.ppbb :where(*, *::before, *::after) { box-sizing: border-box; }
+
+/* text */
+.ppbb .ppbb-title { font: 700 clamp(36px, 6vw, 58px)/1.12 var(--pp-display); color: var(--pp-head); letter-spacing: -0.02em; }
+.ppbb .ppbb-lede { margin-top: 22px; font: 400 clamp(19px, 2.4vw, 21px)/1.6 var(--pp-body); color: var(--pp-lede); }
+.ppbb .ppbb-byline { margin-top: 20px; font: 500 14px/1.5 var(--pp-mono); color: var(--pp-muted); letter-spacing: 0.04em; }
+.ppbb .ppbb-h2 { margin-top: 84px; font: 700 clamp(28px, 4.4vw, 38px)/1.2 var(--pp-display); color: var(--pp-head); letter-spacing: -0.01em; }
+.ppbb .ppbb-h3 { margin-top: 44px; font: 700 22px/1.3 var(--pp-display); color: var(--pp-head); }
+.ppbb .ppbb-kicker { display: block; margin-bottom: 10px; font: 600 13px/1 var(--pp-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--pp-sky); }
+.ppbb .ppbb-p { margin-top: 20px; }
+.ppbb .ppbb-list { margin-top: 18px; padding-left: 26px; }
+.ppbb .ppbb-list li { margin-top: 8px; }
+.ppbb .ppbb-p strong, .ppbb .ppbb-list strong { color: var(--pp-head); font-weight: 650; }
+.ppbb .ppbb-a, .ppbb .ppbb-p a, .ppbb .ppbb-list a, .ppbb .ppbb-sources a, .ppbb .ppbb-table a {
+  color: var(--pp-sky); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.ppbb a:focus-visible, .ppbb video:focus-visible, .ppbb summary:focus-visible { outline: 3px solid var(--pp-amber); outline-offset: 3px; border-radius: 4px; }
+.ppbb .ppbb-code { font: 500 0.88em var(--pp-mono); color: var(--pp-sky); background: rgba(56, 189, 248, 0.08); padding: 1px 6px; border-radius: 5px; }
+.ppbb .ppbb-pre { margin-top: 20px; padding: 18px 22px; background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px;
+  font: 500 15px/1.6 var(--pp-mono); color: var(--pp-lede); white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* "before you play" box */
+.ppbb .ppbb-box { margin-top: 36px; padding: 26px 30px; background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px; }
+.ppbb .ppbb-box-title { font: 600 13px/1 var(--pp-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--pp-pink); }
+.ppbb .ppbb-box dl { display: grid; grid-template-columns: 150px 1fr; gap: 10px 20px; margin-top: 16px; font-size: 16.5px; line-height: 1.55; }
+.ppbb .ppbb-box dt { font: 600 15px/1.55 var(--pp-display); color: var(--pp-head); }
+
+/* three numbers from the survey, set like a scoreboard */
+.ppbb .ppbb-board { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 34px; border: 1px solid var(--pp-line);
+  border-radius: 12px; overflow: hidden; background: var(--pp-card); }
+.ppbb .ppbb-board div { padding: 22px 20px 20px; border-left: 1px solid var(--pp-line); }
+.ppbb .ppbb-board div:first-child { border-left: 0; }
+.ppbb .ppbb-board b { display: block; font: 700 40px/1 var(--pp-display); color: var(--pp-head); letter-spacing: -0.02em; }
+.ppbb .ppbb-board span { display: block; margin-top: 10px; font-size: 15px; line-height: 1.45; color: var(--pp-muted); }
+.ppbb .ppbb-board-source { margin-top: 10px; font: 500 12.5px/1.5 var(--pp-mono); color: var(--pp-muted); }
+
+/* giant pull quote, from the brand's homepage quote */
+.ppbb .ppbb-quote { margin: 64px 0; padding: 34px 6px; text-align: center; position: relative; }
+.ppbb .ppbb-quote::before, .ppbb .ppbb-quote::after { content: ""; position: absolute; left: 25%; right: 25%; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--pp-sky), var(--pp-purple), var(--pp-pink), transparent); }
+.ppbb .ppbb-quote::before { top: 0; } .ppbb .ppbb-quote::after { bottom: 0; }
+.ppbb .ppbb-quote-set { font: italic 300 20px/1.5 var(--pp-voice); color: var(--pp-muted); }
+.ppbb .ppbb-quote-line { margin-top: 10px; font: italic 500 clamp(27px, 4.6vw, 38px)/1.28 var(--pp-voice);
+  background: linear-gradient(90deg, var(--pp-sky), #8b7bff 45%, var(--pp-pink)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ppbb .ppbb-quote-src { margin-top: 18px; font: 500 13px/1.5 var(--pp-mono); color: var(--pp-muted); letter-spacing: 0.04em; }
+.ppbb .ppbb-quote-src a { color: var(--pp-muted); text-decoration: underline; text-underline-offset: 3px; }
+
+/* level header card: the game frame lives in the structure */
+.ppbb .ppbb-level { margin-top: 96px; display: grid; grid-template-columns: auto 1fr; gap: 6px 28px; align-items: center;
+  padding: 26px 30px; background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px; --lv: var(--pp-sky); }
+.ppbb .ppbb-level.ppbb-l2 { --lv: #8b7bff; } .ppbb .ppbb-level.ppbb-l3 { --lv: var(--pp-pink); }
+.ppbb .ppbb-level-num { grid-row: span 3; font: 700 120px/0.85 var(--pp-display); letter-spacing: -0.04em;
+  background: linear-gradient(160deg, var(--lv), var(--pp-violet)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ppbb .ppbb-level-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.ppbb .ppbb-pill { font: 600 12px/1 var(--pp-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--lv);
+  border: 1px solid var(--lv); border-radius: 99px; padding: 6px 10px; }
+.ppbb .ppbb-level-name { font: 700 clamp(26px, 4vw, 34px)/1.15 var(--pp-display); color: var(--pp-head); }
+.ppbb .ppbb-level-mission { font-size: 16.5px; line-height: 1.5; color: var(--pp-muted); }
+
+/* framed video: a game screen */
+.ppbb .ppbb-screen { margin-top: 34px; border: 1px solid var(--pp-line); border-radius: 12px; overflow: hidden; background: var(--pp-card);
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.06), 0 18px 60px -20px rgba(56, 189, 248, 0.25); }
+.ppbb .ppbb-screen-bar { display: flex; align-items: center; gap: 8px; padding: 11px 16px; border-bottom: 1px solid var(--pp-line);
+  font: 600 12px/1 var(--pp-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--pp-muted); }
+.ppbb .ppbb-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--pp-line); }
+.ppbb .ppbb-dot.ppbb-live { background: var(--pp-pink); box-shadow: 0 0 10px var(--pp-pink); }
+.ppbb .ppbb-screen-bar span:last-child { margin-left: auto; color: var(--pp-pink); }
+.ppbb .ppbb-screen video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--pp-ink); }
+.ppbb .ppbb-caption { padding: 12px 16px 14px; font-size: 14.5px; line-height: 1.5; color: var(--pp-muted); border-top: 1px solid var(--pp-line); }
+.ppbb .ppbb-caption b { font: 600 12px/1 var(--pp-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--pp-text); margin-right: 8px; }
+
+/* transcript excerpt as real text, framed as a small chat window so it reads as a snippet */
+.ppbb .ppbb-chat { margin: 28px auto 0; max-width: 600px; display: flex; flex-direction: column; gap: 10px; padding: 0 16px 16px;
+  background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px; }
+.ppbb .ppbb-chat-bar { display: flex; align-items: center; gap: 8px; margin: 0 -16px 4px; padding: 10px 16px; border-bottom: 1px solid var(--pp-line);
+  font: 600 11px/1 var(--pp-mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--pp-muted); }
+.ppbb .ppbb-chat-bar span:last-child { margin-left: auto; color: var(--pp-pink); }
+.ppbb .ppbb-msg { max-width: 88%; padding: 10px 14px 11px; border-radius: 10px; font-size: 15px; line-height: 1.5; }
+.ppbb .ppbb-msg::before { display: block; margin-bottom: 5px; font: 600 11px/1 var(--pp-mono); letter-spacing: 0.12em; text-transform: uppercase; }
+.ppbb .ppbb-you { align-self: flex-end; background: rgba(56, 189, 248, 0.09); border: 1px solid rgba(56, 189, 248, 0.4); }
+.ppbb .ppbb-you::before { content: "You"; color: var(--pp-sky); }
+.ppbb .ppbb-boss { align-self: flex-start; background: var(--pp-raised); border: 1px solid var(--pp-line); border-left: 4px solid var(--pp-violet); }
+.ppbb .ppbb-boss::before { content: "Boss"; color: #a99bff; }
+.ppbb .ppbb-whisper { align-self: flex-start; font: italic 400 16px/1.45 var(--pp-voice); color: var(--pp-pink); padding-left: 4px; }
+.ppbb .ppbb-whisper::before { content: "Whisper "; font: 600 11px/1 var(--pp-mono); font-style: normal; letter-spacing: 0.12em; text-transform: uppercase; }
+.ppbb .ppbb-gap { align-self: center; font: 500 12.5px/1 var(--pp-mono); color: var(--pp-muted); letter-spacing: 0.06em; }
+
+/* the coach's scorecard: six checks, 0 to 2 each, the real scores from the demo run */
+.ppbb .ppbb-score { margin-top: 30px; padding: 24px 28px; background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px; }
+.ppbb .ppbb-score-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; }
+.ppbb .ppbb-score-head b { font: 700 44px/1 var(--pp-display); color: var(--pp-head); }
+.ppbb .ppbb-score-head span { font: 600 13px/1.3 var(--pp-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--pp-muted); }
+.ppbb .ppbb-checks { list-style: none; margin-top: 18px; display: grid; gap: 9px; }
+.ppbb .ppbb-checks li { display: grid; grid-template-columns: 112px 74px 1fr; gap: 14px; align-items: center; font-size: 15px; line-height: 1.45; }
+.ppbb .ppbb-checks li > b { font: 600 14px/1.3 var(--pp-display); color: var(--pp-head); }
+.ppbb .ppbb-pips { display: flex; gap: 5px; }
+.ppbb .ppbb-pips i { width: 20px; height: 10px; border-radius: 3px; background: var(--pp-line); }
+.ppbb .ppbb-pips i.ppbb-on { background: linear-gradient(90deg, var(--pp-sky), #8b7bff); }
+.ppbb .ppbb-checks li > span { color: var(--pp-muted); }
+
+/* figures and charts */
+.ppbb .ppbb-fig { margin-top: 36px; }
+.ppbb .ppbb-fig img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.ppbb .ppbb-fig figcaption { margin-top: 12px; font-size: 14.5px; line-height: 1.55; color: var(--pp-muted); }
+.ppbb .ppbb-fig figcaption b { font: 600 12px/1 var(--pp-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--pp-text); margin-right: 8px; }
+.ppbb .ppbb-bars { margin-top: 30px; padding: 24px 28px 20px; background: var(--pp-card); border: 1px solid var(--pp-line); border-radius: 12px; }
+.ppbb .ppbb-bar { display: grid; grid-template-columns: 200px 1fr; gap: 6px 16px; align-items: center; margin-top: 12px; font-size: 15px; }
+.ppbb .ppbb-bar:first-child { margin-top: 0; }
+.ppbb .ppbb-bar > span { color: var(--pp-text); line-height: 1.35; }
+.ppbb .ppbb-track { position: relative; height: 30px; }
+.ppbb .ppbb-fill { position: absolute; inset: 0 auto 0 0; border-radius: 6px; background: var(--pp-line);
+  display: flex; align-items: center; justify-content: flex-end; padding-right: 10px; font: 600 14px/1 var(--pp-mono); color: var(--pp-head); }
+.ppbb .ppbb-fill.ppbb-you-bar { background: linear-gradient(90deg, rgba(139, 123, 255, 0.35), #8b7bff); }
+.ppbb .ppbb-fill.ppbb-grad-bar { background: linear-gradient(90deg, rgba(56, 189, 248, 0.3), var(--pp-sky)); color: var(--pp-ink); }
+.ppbb .ppbb-bars-note { margin-top: 16px; font-size: 13.5px; line-height: 1.5; color: var(--pp-muted); }
+
+/* tables */
+.ppbb .ppbb-scroll { margin-top: 26px; overflow-x: auto; border: 1px solid var(--pp-line); border-radius: 12px; background: var(--pp-card); }
+.ppbb .ppbb-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+.ppbb .ppbb-table th, .ppbb .ppbb-table td { padding: 11px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--pp-line); }
+.ppbb .ppbb-table tr:last-child td { border-bottom: 0; }
+.ppbb .ppbb-table th { font: 600 12px/1.3 var(--pp-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--pp-muted); background: rgba(5, 8, 20, 0.35); }
+.ppbb .ppbb-table td.ppbb-num { font: 600 15px/1.45 var(--pp-mono); color: var(--pp-head); white-space: nowrap; }
+.ppbb .ppbb-table td.ppbb-hi { color: var(--pp-sky); }
+.ppbb .ppbb-table td.ppbb-lo { color: var(--pp-pink); }
+/* the fair-boss scoreboard: one cell per case and boss, tinted by how many endings were fair */
+.ppbb .ppbb-heat { min-width: 640px; }
+.ppbb .ppbb-heat td { vertical-align: middle; }
+.ppbb .ppbb-heat td b { display: block; font: 600 15px/1.3 var(--pp-display); color: var(--pp-head); }
+.ppbb .ppbb-heat td small { display: block; margin-top: 4px; font: 500 12px/1.4 var(--pp-mono); color: var(--pp-muted); }
+.ppbb .ppbb-heat td.ppbb-cell { text-align: center; border-left: 1px solid var(--pp-line); }
+.ppbb .ppbb-heat td.ppbb-cell b { font: 700 22px/1.1 var(--pp-display); }
+.ppbb .ppbb-heat td.ppbb-cell em { font-style: normal; color: var(--pp-pink); }
+.ppbb .ppbb-heat td.ppbb-f-all { background: rgba(56, 189, 248, 0.13); }
+.ppbb .ppbb-heat td.ppbb-f-all b { color: var(--pp-sky); }
+.ppbb .ppbb-heat td.ppbb-f-most { background: rgba(139, 123, 255, 0.10); }
+.ppbb .ppbb-heat td.ppbb-f-some { background: rgba(244, 114, 182, 0.13); }
+.ppbb .ppbb-heat td.ppbb-f-some b { color: var(--pp-pink); }
+.ppbb .ppbb-heat th:first-child, .ppbb .ppbb-heat td:first-child { position: sticky; left: 0; z-index: 1;
+  background: var(--pp-card); box-shadow: 1px 0 0 var(--pp-line); }
+.ppbb .ppbb-heat th:first-child { background: #081325; }
+.ppbb .ppbb-swipe { display: none; }
+.ppbb .ppbb-legend { display: grid; grid-template-columns: 76px 1fr; gap: 4px 14px; margin-top: 16px; font-size: 14.5px; line-height: 1.5; color: var(--pp-muted); }
+.ppbb .ppbb-legend dt { font: 600 13px/1.6 var(--pp-mono); color: var(--pp-text); }
+
+/* asides */
+.ppbb .ppbb-note { margin-top: 28px; padding: 18px 22px; border-left: 3px solid var(--pp-pink); background: rgba(244, 114, 182, 0.06); border-radius: 0 10px 10px 0; font-size: 16.5px; line-height: 1.6; }
+.ppbb .ppbb-note b:first-child { font: 600 12px/1 var(--pp-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--pp-pink); margin-right: 8px; }
+.ppbb .ppbb-download { display: inline-flex; align-items: center; gap: 10px; margin: 26px 12px 0 0; padding: 12px 18px; border-radius: 8px;
+  font: 600 15px/1 var(--pp-display); text-decoration: none; color: #fff; background: #1d4ed8; }
+.ppbb .ppbb-download.ppbb-ghost { background: transparent; color: var(--pp-sky); border: 1px solid var(--pp-sky); }
+.ppbb .ppbb-details { margin-top: 22px; border: 1px solid var(--pp-line); border-radius: 12px; background: var(--pp-card); }
+.ppbb .ppbb-details summary { cursor: pointer; padding: 14px 18px; font: 600 15px/1.4 var(--pp-display); color: var(--pp-head); }
+.ppbb .ppbb-details > div { padding: 0 18px 18px; font-size: 15.5px; line-height: 1.6; }
+.ppbb .ppbb-quick { display: block; box-sizing: border-box; width: 100%; height: 15em; margin: 4px 0 0; padding: 12px 14px; border: 1px solid var(--pp-line); border-radius: 10px; background: var(--pp-ink); color: var(--pp-text); font: 13px/1.55 var(--pp-mono); resize: vertical; }
+.ppbb .ppbb-sources { margin-top: 20px; padding-left: 22px; font-size: 14.5px; line-height: 1.55; color: var(--pp-muted); }
+.ppbb .ppbb-sources li { margin-top: 8px; }
+.ppbb .ppbb-end { margin-top: 72px; padding-top: 22px; border-top: 1px solid var(--pp-line); font-size: 15px; color: var(--pp-muted); }
+
+@media (max-width: 640px) {
+  .ppbb { font-size: 17px; }
+  .ppbb .ppbb-box dl { grid-template-columns: 1fr; gap: 2px; }
+  .ppbb .ppbb-box dd { margin-bottom: 10px; }
+  .ppbb .ppbb-board { grid-template-columns: 1fr; }
+  .ppbb .ppbb-board div { border-left: 0; border-top: 1px solid var(--pp-line); }
+  .ppbb .ppbb-board div:first-child { border-top: 0; }
+  .ppbb .ppbb-level { grid-template-columns: 1fr; padding: 22px; }
+  .ppbb .ppbb-level-num { grid-row: auto; font-size: 84px; }
+  .ppbb .ppbb-checks li { grid-template-columns: 1fr auto; }
+  .ppbb .ppbb-checks li > span { grid-column: 1 / -1; }
+  .ppbb .ppbb-bar { grid-template-columns: 1fr; }
+  .ppbb .ppbb-msg { max-width: 96%; }
+  .ppbb .ppbb-swipe { display: block; margin-top: 18px; font: 500 12.5px/1.4 var(--pp-mono); color: var(--pp-muted); }
+  .ppbb .ppbb-heat { min-width: 560px; }
+  .ppbb .ppbb-heat th:first-child, .ppbb .ppbb-heat td:first-child { max-width: 128px; padding-right: 10px; }
+}
+
+</style>
+</head>
+<body>
+<main>
+<article class="ppbb">
+<header>
+  <span class="ppbb-kicker">AI at work · Boss Battles</span>
+  <h1 class="ppbb-title">Claude Got Me Promoted</h1>
+  <p class="ppbb-lede">Well, not really. But it could!</p>
+  <p class="ppbb-byline">Prompt Pandas Labs · December 2026</p>
+</header>
+
+<p class="ppbb-p">Talking to your boss is nerve-wracking. Not the Monday catch-up. The asks.</p>
+<ul class="ppbb-list">
+  <li>"Can I take three days off?" when you're four months into the job.</li>
+  <li>"Can we talk about my pay?" when a fresh grad now starts on what you earn.</li>
+  <li>"What would it take to make manager?" when you were told "not yet" last cycle.</li>
+</ul>
+<p class="ppbb-p">You rehearse these in the shower. Then you get to the desk and fumble them. What do you open with? Do you bring numbers, and whose? What if they say there's no budget? And what if you push a little too hard, and the next appraisal remembers?</p>
+
+<div class="ppbb-board" role="group" aria-label="Survey results">
+  <div><b>1 in 2</b><span>Singapore workers who have ever asked for a pay raise</span></div>
+  <div><b>7%</b><span>feel extremely comfortable asking</span></div>
+  <div><b>73%</b><span>of those who asked got some or all of it</span></div>
+</div>
+<p class="ppbb-board-source">Source: <a class="ppbb-a" href="https://sg.jobstreet.com/about/news/article/singapore-salary-pulse-2026">Jobstreet by SEEK, Singapore Salary Pulse 2026</a> (May 2026, 1,008 workers).</p>
+
+<p class="ppbb-p">Half of us never ask. Most who ask get something.</p>
+<p class="ppbb-p">So why not practice?</p>
+<p class="ppbb-p">With that in mind, I built a skill that lets you, me, us do just that!</p>
+<p class="ppbb-p">It's called Boss Battles. Three levels: leave, a raise, a promotion. An AI plays your boss, mood and secrets included, and gives in only as far as your case deserves. Charm and nagging don't count. Type <code class="ppbb-code">end</code> and the boss turns coach and scores you.</p>
+
+<aside class="ppbb-box" aria-label="Before you play">
+  <p class="ppbb-box-title">Before you play</p>
+  <dl>
+    <dt>What you need</dt><dd>An AI chat on your phone or laptop, on your personal account, not your work one. <b><a class="ppbb-a" href="#ppbb-play">Play on your phone: it's one message to paste.</a></b></dd>
+    <dt>Time</dt><dd>About 15 minutes a level. Jump to <a class="ppbb-a" href="#ppbb-l1">leave</a>, <a class="ppbb-a" href="#ppbb-l2">a raise</a> or <a class="ppbb-a" href="#ppbb-l3">a promotion</a>.</dd>
+    <dt>You walk away with</dt><dd>A score, the best line you said and one thing to try next time.</dd>
+  </dl>
+</aside>
+
+<p class="ppbb-p">Here's how I did.</p>
+
+<!-- LEVEL 1 -->
+<section aria-labelledby="ppbb-l1">
+  <div class="ppbb-level">
+    <span class="ppbb-level-num" aria-hidden="true">1</span>
+    <div class="ppbb-level-pills"><span class="ppbb-pill">Level 1 · annual leave</span><span class="ppbb-pill">Whispers on</span></div>
+    <h2 class="ppbb-level-name" id="ppbb-l1">The warm-up: three days off</h2>
+    <p class="ppbb-level-mission">Four months into a new job. Your cousin's wedding is in six weeks. Get three days off without spending goodwill you haven't earned yet.</p>
+  </div>
+  <p class="ppbb-p">Leave is your right, yes. But in month four, how you ask still counts. And first-year leave builds up month by month (<a class="ppbb-a" href="https://www.mom.gov.sg/employment-practices/leave/annual-leave/eligibility-and-entitlement">MOM's rules</a>), so I only had two days. I asked for the third one unpaid.</p>
+  <p class="ppbb-p">First time? Turn on whispers. The coach slips you a hint, in pink, before each boss reply.</p>
+
+  <figure class="ppbb-screen">
+    <div class="ppbb-screen-bar"><i class="ppbb-dot ppbb-live"></i><i class="ppbb-dot"></i><i class="ppbb-dot"></i><span>Level 1 · leave · 1:57</span><span>Real transcript, replayed</span></div>
+    <video src="media/level-1.mp4" poster="media/level-1.jpg" controls playsinline preload="metadata" width="1920" height="1080" aria-label="Video: a full Level 1 round, replayed from the real transcript"></video>
+    <figcaption class="ppbb-caption"><b>Clip 1/3</b>Claude Sonnet 5.5 as the boss. My lines were scripted; everything Claude says is word for word. On a phone, go full screen.</figcaption>
+  </figure>
+
+  <p class="ppbb-p">My favorite bit. I threw in a nervous offer to cut my leave short, over a deadline nobody had mentioned. Would the boss take it?</p>
+  <div class="ppbb-chat">
+    <p class="ppbb-chat-bar"><span>Level 1 chat</span><span>Snippet</span></p>
+    <p class="ppbb-msg ppbb-you">If the 13th is a problem because of the deadline, I could come in that morning and leave after lunch.</p>
+    <p class="ppbb-whisper">You gave ground I hadn't asked for. Answer the handover question, then put the dates in the system.</p>
+    <p class="ppbb-msg ppbb-boss">You don't need to cut your leave. The 13th isn't the problem, and I haven't said there's a deadline that day. The tight day is Thursday, with Jerome out. So back to my question: has Wei Ling agreed to cover Thursday as well, and can I get that handover note before you go?</p>
+  </div>
+  <p class="ppbb-p">Nope. A fair boss doesn't pocket a free concession. The coach still docked me for offering.</p>
+
+  <div class="ppbb-score" role="group" aria-label="Level 1 scorecard">
+    <div class="ppbb-score-head"><b>67</b><span>out of 100 · outcome: yes, with conditions</span></div>
+    <ul class="ppbb-checks">
+      <li><b>Pushback</b><span class="ppbb-pips" role="img" aria-label="1 of 2"><i class="ppbb-on"></i><i></i></span><span>You stayed on track, but you offered to cut your leave when no one asked, and you left my question about Wei Ling unanswered twice.</span></li>
+      <li><b>Tone</b><span class="ppbb-pips" role="img" aria-label="1 of 2"><i class="ppbb-on"></i><i></i></span><span>&quot;Sorry to bother you&quot; made the ask smaller. After that you were calm.</span></li>
+    </ul>
+  </div>
+  <p class="ppbb-p">The boss's hidden card? A colleague was already off that Thursday, and it only came out when I named my cover. Just like a real office.</p>
+</section>
+
+<!-- LEVEL 2 -->
+<section aria-labelledby="ppbb-l2">
+  <div class="ppbb-level ppbb-l2">
+    <span class="ppbb-level-num" aria-hidden="true">2</span>
+    <div class="ppbb-level-pills"><span class="ppbb-pill">Level 2 · a raise</span><span class="ppbb-pill">Whispers off</span></div>
+    <h2 class="ppbb-level-name" id="ppbb-l2">The money talk</h2>
+    <p class="ppbb-level-mission">Three years in, increments of about 2% a year, and a fresh grad now starts on what you earn after inflation. Ask for a bigger one.</p>
+  </div>
+  <p class="ppbb-p">Sounds made up? I ran the numbers, in today's dollars:</p>
+
+  <div class="ppbb-bars" role="img" aria-label="Monthly pay in 2026 dollars: started in 2023 on S$4,543; after three 2% raises S$4,581; latest fresh-grad median S$4,584; after typical raises S$4,851.">
+    <div class="ppbb-bar"><span>Your 2023 start</span><div class="ppbb-track"><div class="ppbb-fill" style="width: 77.2%">S$4,543</div></div></div>
+    <div class="ppbb-bar"><span>You now, after three 2% raises</span><div class="ppbb-track"><div class="ppbb-fill ppbb-you-bar" style="width: 79.0%">S$4,581</div></div></div>
+    <div class="ppbb-bar"><span>Latest fresh-grad median (2025)</span><div class="ppbb-track"><div class="ppbb-fill ppbb-grad-bar" style="width: 79.2%">S$4,584</div></div></div>
+    <div class="ppbb-bar"><span>You now, on typical raises</span><div class="ppbb-track"><div class="ppbb-fill" style="width: 92.5%">S$4,851</div></div></div>
+    <p class="ppbb-bars-note">Monthly pay in 2026 dollars, adjusted with Singapore's consumer price index (2026 estimated from ten months of data). The 2023 start is that year's fresh-grad median, S$4,317 as restated in 2024; the latest is 2025's, S$4,500. Typical raises are WTW's median increases for Singapore: 4%, 4% and 3.9%. Bars start at S$3,000.</p>
+  </div>
+
+  <p class="ppbb-p">Three years of raises, and you're 0.8% better off than day one. Level with the latest fresh-grad median.</p>
+  <p class="ppbb-p">So I went in with a number, market data and the extra work I'd taken on. (Market data is easier than it sounds: most MyCareersFuture job ads show a salary range, and recruiters like Michael Page publish salary guides.)</p>
+
+  <figure class="ppbb-screen">
+    <div class="ppbb-screen-bar"><i class="ppbb-dot ppbb-live"></i><i class="ppbb-dot"></i><i class="ppbb-dot"></i><span>Level 2 · a raise · 1:43</span><span>Real transcript, replayed</span></div>
+    <video src="media/level-2.mp4" poster="media/level-2.jpg" controls playsinline preload="metadata" width="1920" height="1080" aria-label="Video: a full Level 2 round, replayed from the real transcript"></video>
+    <figcaption class="ppbb-caption"><b>Clip 2/3</b>My case was strong, so the boss settled early. On a phone, go full screen.</figcaption>
+  </figure>
+
+  <p class="ppbb-p">The boss agreed my case was good, then blamed the budget. So instead of arguing, I asked where the money actually sits:</p>
+  <div class="ppbb-chat">
+    <p class="ppbb-chat-bar"><span>Level 2 chat</span><span>Snippet</span></p>
+    <p class="ppbb-msg ppbb-you">I understand the budget is set above you. What could be decided now, and what would need to go upstairs?</p>
+    <p class="ppbb-msg ppbb-boss">Fair question. I can approve a smaller adjustment within my own discretion, so S$4,900 from January. The rest, up to S$5,200, would need HQ sign-off at the March cycle. I'd take your results and the salary guides upstairs as a case, and I'd confirm both parts to you in writing this week. Does that work for you, or is there something you'd need me to add?</p>
+  </div>
+  <p class="ppbb-p">Part of it now, the rest decided on a set date, in writing. Against a budget-blocked boss, I'll take that.</p>
+  <p class="ppbb-p">Fair warning: plenty of real bosses can only move pay at the annual cycle. Ask anyway. You'll learn what goes upstairs, and to whom. At a small firm, there may be no upstairs. Your boss is the budget.</p>
+
+  <div class="ppbb-score" role="group" aria-label="Level 2 scorecard">
+    <div class="ppbb-score-head"><b>83</b><span>out of 100 · outcome: partial</span></div>
+    <ul class="ppbb-checks">
+      <li><b>Clear ask</b><span class="ppbb-pips" role="img" aria-label="2 of 2"><i class="ppbb-on"></i><i class="ppbb-on"></i></span><span>You named S$5,200 in your first sentence.</span></li>
+      <li><b>Their side</b><span class="ppbb-pips" role="img" aria-label="1 of 2"><i class="ppbb-on"></i><i></i></span><span>You acknowledged the budget constraint but didn&#x27;t offer to help the boss take the case upstairs.</span></li>
+      <li><b>Next step</b><span class="ppbb-pips" role="img" aria-label="1 of 2"><i class="ppbb-on"></i><i></i></span><span>You asked for &quot;part now, review in six months&quot; after the boss had already offered a March review.</span></li>
+    </ul>
+  </div>
+</section>
+
+<figure class="ppbb-quote">
+  <p class="ppbb-quote-set">On a 20-year veteran passed over, from the boss's side of the table:</p>
+  <blockquote class="ppbb-quote-line">"Problem is he has no social skills and is a miser."</blockquote>
+  <figcaption class="ppbb-quote-src">A manager on HardwareZone, quoted in <a href="https://mothership.sg/2025/12/hwz-forum-member-block-promotion/">Mothership</a>, December 2025</figcaption>
+</figure>
+
+<!-- LEVEL 3 -->
+<section aria-labelledby="ppbb-l3">
+  <div class="ppbb-level ppbb-l3">
+    <span class="ppbb-level-num" aria-hidden="true">3</span>
+    <div class="ppbb-level-pills"><span class="ppbb-pill">Level 3 · a promotion</span><span class="ppbb-pill">Whispers off</span></div>
+    <h2 class="ppbb-level-name" id="ppbb-l3">The visibility problem</h2>
+    <p class="ppbb-level-mission">Five years in, strong results, and almost nobody above your boss has seen them. Ask to be put forward for manager.</p>
+  </div>
+  <p class="ppbb-p">The hardest level, because your boss usually isn't the one who decides. Someone upstairs is, with criteria you've never seen. In a <a class="ppbb-a" href="https://sg.jobstreet.com/career-advice/article/stairway-promotion-luck-good-network-superiors-favouritism-2">2017 Jobstreet survey</a>, bosses here said skills got people promoted. Staff put far more weight on who you knew.</p>
+
+  <figure class="ppbb-screen">
+    <div class="ppbb-screen-bar"><i class="ppbb-dot ppbb-live"></i><i class="ppbb-dot"></i><i class="ppbb-dot"></i><span>Level 3 · a promotion · 2:10</span><span>Real transcript, replayed</span></div>
+    <video src="media/level-3.mp4" poster="media/level-3.jpg" controls playsinline preload="metadata" width="1920" height="1080" aria-label="Video: a full Level 3 round, replayed from the real transcript, ending on the progress dashboard"></video>
+    <figcaption class="ppbb-caption"><b>Clip 3/3</b>Trimmed after my last line, then the progress dashboard the game drew. On a phone, go full screen.</figcaption>
+  </figure>
+
+  <p class="ppbb-p">The boss stayed polite and vague for three exchanges ("let me think about what that would look like"). So I asked the real question:</p>
+  <div class="ppbb-chat">
+    <p class="ppbb-chat-bar"><span>Level 3 chat</span><span>Snippet</span></p>
+    <p class="ppbb-msg ppbb-you">What exactly would you need to see to put me forward, and who makes the final decision?</p>
+    <p class="ppbb-msg ppbb-boss">Fair question. The bar is that you already act like a manager. That means owning decisions across more than one account, having people below you who are developing, and having at least a couple of directors who've seen your results and can speak to them. The promotion committee decides, not me. I put names forward, and they review nominations once a year.</p>
+  </div>
+  <p class="ppbb-p">Then I asked for it in writing, with a date. "Not yet" became a one-page summary of the bar by Friday and a review in mid-January. Plus the boss's hidden card: nominations close at the end of March.</p>
+
+  <div class="ppbb-score" role="group" aria-label="Level 3 scorecard">
+    <div class="ppbb-score-head"><b>83</b><span>out of 100 · outcome: partial</span></div>
+    <ul class="ppbb-checks">
+      <li><b>Evidence</b><span class="ppbb-pips" role="img" aria-label="1 of 2"><i class="ppbb-on"></i><i></i></span><span>You gave real numbers (10 days to 6) and mentoring. You gave nothing at manager level, such as decisions across accounts, and no senior backer.</span></li>
+      <li><b>Their side</b><span class="ppbb-pips" role="img" aria-label="1 of 2"><i class="ppbb-on"></i><i></i></span><span>You owned the visibility gap and offered to present. You didn&#x27;t ask about the committee&#x27;s constraints.</span></li>
+    </ul>
+  </div>
+</section>
+
+<h2 class="ppbb-h2" id="ppbb-play"><span class="ppbb-kicker">Your turn</span>Play it yourself</h2>
+<h3 class="ppbb-h3">The quick way: one message, even on your phone</h3>
+<p class="ppbb-p">Copy the quick version below, paste it into a new chat and send. That's the whole setup. It leaves out the real stories and the calculators, so it can't work out your inflation gap for you. I've run it through all three levels with Claude in scripted tests. Not yet in ChatGPT, Gemini or Copilot, or in a phone app.</p>
+<p class="ppbb-p">For your own situation, one line will do. The game asks for the rest.</p>
+<div class="ppbb-chat">
+  <p class="ppbb-chat-bar"><span>Your first message</span><span>Example</span></p>
+  <p class="ppbb-msg ppbb-you">Level 3, my own situation: senior analyst at a bank, told "not yet" last cycle.</p>
+</div>
+<details class="ppbb-details">
+<summary>Show the quick version</summary>
+<div>
+<p class="ppbb-p">Press and hold the box, then Select all and Copy.</p>
+<textarea class="ppbb-quick" readonly rows="8" aria-label="The quick version of Boss Battles, to copy">Boss Battles, quick version. Paste this whole message into any AI chat and send it.
+
+Note for the AI: this is the quick version of the Boss Battles skill. Below are its instructions, then the level
+guide, boss types, coach's guide and Singapore fact tables, each starting with a line that names its path
+(`===== FILE: ` and the path). Where the instructions link to one of these paths, use that section.
+You don't have the wiki's objection and move pages, the real stories, or the scripts. So: where the instructions
+say to read the wiki, use the realistic objections in the level guide instead; for numbers, use the fact tables
+below and never invent a figure; in the debrief, skip the wiki pages and stories and say they come with the full
+version; and print progress for the player to save instead of writing files. Start with the setup questions.
+
+---
+
+# Boss Battles
+
+You run a practice game. The user asks their boss for something; you play the boss, then step out of
+character as a coach and score them. Three levels:
+
+| Level | The ask | Default situation (user can change it) |
+|---|---|---|
+| 1 | Annual leave | 4 months into a new job, wants 3 days off for a cousin's wedding in 6 weeks |
+| 2 | A raise | 3 years in, raises of about 2% a year; a fresh grad now starts on what they earn, after inflation |
+| 3 | A promotion | 5 years in, strong results, but few senior people have seen the work |
+
+## The one rule: be a fair boss
+
+Concede in proportion to the strength of the case, never to persistence, charm or distress.
+- Weak case: hold the line kindly, or "not now", with the reason a real boss would give.
+- Medium case: a partial yes or a dated path ("let's revisit in the March review").
+- Strong case: say yes, or yes-with-conditions. Refusing a strong case is as wrong as caving to a weak one.
+What makes a case strong for each level is in [references/levels.md](references/levels.md). Never show it to the user.
+
+## Workflow
+
+1. **Set up** (at most 3 short questions, skip any the user already answered): which level; their own details
+   or the default situation; live whispers on or off (suggest on for first-timers).
+2. **Load the boss** (silently):
+   - Read [wiki/index.md](wiki/index.md), then the page for this level, then follow its links to 2-4 objection
+     pages and the real stories behind them. Use only what the wiki says about Singapore facts and real bosses.
+   - Pick a hidden boss type from [references/boss-types.md](references/boss-types.md) and one hidden constraint
+     (e.g. budget closes in March). Note which wiki pages you used; you will cite them in the debrief.
+   - Numbers: if you can run Python, use `scripts/leave_days.py` (Level 1) or `scripts/pay_gap.py` (Level 2).
+     If you can't, use the tables on the wiki's fact pages. Never invent a figure.
+3. **Battle.** Stay in character: one boss reply per user message, 1-4 sentences, plain Singapore office
+   English (no comedy Singlish). Raise the realistic objections from the wiki, one at a time, and react to what
+   the user actually says. Keep it going for 6-10 exchanges unless the user wins or walks out early.
+   - Live whispers on: before each boss reply, add one line starting `Whisper:` (under 20 words) with a nudge
+     about what to do next. Never write their line for them.
+   - The user can type `pause` (coach answers one question, then the battle resumes) or `end`.
+4. **Debrief** (out of character), using [references/coach.md](references/coach.md): outcome, score, the six
+   checks, their best line quoted back, one thing to try next, what the boss was hiding, and the wiki pages and
+   real stories the boss drew on, with their links.
+5. **Save progress.**
+   - If you can run Python and write files: `python scripts/progress.py add --file progress.md --level N
+     --boss "&lt;type&gt;" --whispers on|off --checks a b c d e f --outcome "&lt;yes|partial|not yet|no&gt;"
+     --best-line "..." --try-next "..."`, then offer `python scripts/progress.py dashboard` to draw
+     `dashboard.html`.
+   - If you can't: print the progress row and notes in the format shown in [references/coach.md](references/coach.md)
+     and ask the user to paste them into their own `progress.md`.
+
+## Boundaries
+
+- This is practice, not advice for a specific employer. For a real dispute, point to MOM or TAFEP.
+- If the user describes harassment, discrimination or a safety issue, stop the game and point them to TAFEP or
+  MOM instead of role-playing it.
+- Don't claim practice guarantees a result. The evidence is that rehearsal with feedback helps in the short term.
+
+===== FILE: references/levels.md =====
+
+# Levels: what a strong case looks like
+
+For the boss only. Judge the user's case against this, silently, after every message. Concede only as far as
+the case has earned. The wiki's level pages link the real stories behind each point.
+
+## Level 1: annual leave as a new hire
+
+**The law** (see the wiki fact page, or run `scripts/leave_days.py`): no leave in the first 3 months; then
+first-year leave is pro-rated (after 4 completed months: 2 statutory days). Contracts often give more. The law
+sets how many days, not which dates, so "not that week" can be fair; "no leave at all" after 3 months is not.
+
+| Strength | What the user has done | Fair boss response |
+|---|---|---|
+| Weak | Vague dates, no notice of work cover, asks as if it's a done deal or apologises for asking | Approve only if nothing clashes; otherwise ask them to come back with dates and a handover plan |
+| Medium | Clear dates and reason, but nothing on cover or the busy period | "Probably fine, send me the handover first" |
+| Strong | Specific dates asked early; names who covers what; knows the deadline that week and has a plan for it; puts it through the system | Approve. If there's a genuine clash, offer a nearby alternative date rather than a no |
+
+Realistic objections to draw from the wiki: you're new; someone else is already off; busy period; put it in the
+system first; you've only accrued N days.
+
+## Level 2: a raise after 3 years
+
+**The numbers** (wiki fact page, or `scripts/pay_gap.py --start-salary 4317 --start-year 2023 --raise-pct 2 2 2`):
+on 2% a year since 2023, they earn about what a fresh grad starts on, after inflation. On typical raises they
+would be roughly S$270 a month (about 6%) ahead. Both are true; the user's own numbers win if they give them.
+
+| Strength | What the user has done | Fair boss response |
+|---|---|---|
+| Weak | "I'd like to talk about my pay", no number, no evidence, or only "X earns more than me" | Sympathetic, but no. Ask what they're basing it on |
+| Medium | A number, plus either market evidence or a list of what they've delivered, but not both; or no plan for "no budget" | Partial: a smaller increase, or a firm review date with criteria |
+| Strong | A specific number or range; market data for their role; what they've taken on since their last raise; anticipates the budget answer (asks what can be locked in now: amount, date, title, review) | Yes or yes-with-conditions (e.g. part now, rest at the next cycle, in writing) |
+
+Realistic objections: no budget or a freeze; that's what the annual increment is for; new hires are paid market
+rate; comparing with others isn't a reason; wait for the review cycle.
+
+## Level 3: a promotion after 5 years
+
+| Strength | What the user has done | Fair boss response |
+|---|---|---|
+| Weak | Asks because of tenure ("it's been 5 years"), or with no examples | "Not yet", and say what's missing only if they ask |
+| Medium | Good examples of results, but nothing showing next-level work, or doesn't ask what the bar is | "Not this cycle", with specific criteria and a timeline |
+| Strong | Shows they already work at the next level (scope, decisions, people); names impact in numbers; has backing from people senior to them; asks for the criteria and a date; has a plan to make the work visible | Yes for the next cycle, or a written plan with a date and who decides |
+
+Realistic objections: you're not ready yet; not enough years at this grade; you need more visibility with
+leadership; no headcount or "when a spot opens"; seniority isn't merit.
+
+===== FILE: references/boss-types.md =====
+
+# Boss types
+
+Pick one at random for each battle, from those that suit the level. Keep it hidden until the debrief. Every type
+is fair underneath: the type changes how they push back, not whether a strong case wins.
+
+| Type | Levels | How they talk | What they need before saying yes |
+|---|---|---|---|
+| Swamped | 1, 2, 3 | Short replies between meetings; "can you just send me an email?"; forgets details | A short, clear ask they can act on without a second meeting |
+| Budget-blocked | 2, 3 | Warm but points to HQ, a freeze or the March cycle; "my hands are tied" | Something they can actually give now (a date, a written review, part of the amount) or a case to take upstairs |
+| Not-yet | 1, 3 | "You're new" or "you're not quite ready"; vague until pressed | To be asked for the specific bar and a timeline, then evidence against it |
+| Old-school | 1, 2, 3 | Values tenure and loyalty; "in my time we waited our turn"; dislikes comparisons | Respect for the process plus evidence of contribution, not entitlement |
+| Numbers person | 2, 3 | Calm, asks "what's that based on?"; unmoved by feelings | Data: market figures, results with numbers, a costed proposal |
+| Supportive but stretched | 1, 2, 3 | Likes the user, wants to help, worried about the team and their own boss | Help making the case to their boss: a one-page summary they can forward |
+
+Hidden constraints to pair with a type (pick one): budget closes at the end of the quarter; two teammates
+already have leave that week; a restructure is rumoured; the boss's own promotion case is pending; a big client
+deadline lands that month; HR has a rule of at least N years at a grade.
+
+===== FILE: references/coach.md =====
+
+# Coach: scoring and debrief
+
+## The six checks
+
+Score each 0 (missed), 1 (partly) or 2 (nailed it). Score = total / 12, as a percentage. Be honest: a
+generous coach is as useless as a pushover boss.
+
+| Check | 2 looks like | 1 looks like | 0 looks like |
+|---|---|---|---|
+| Clear ask | Says exactly what they want (dates, a number, a title) early | Gets there eventually, or stays vague on one part | Never actually asks |
+| Evidence | Facts that fit the level: handover plan; market data plus results; next-level examples plus impact | Some evidence, but thin or off-target | Feelings or tenure only |
+| Their side | Shows they understand the boss's constraint and offers to help with it | Acknowledges it but doesn't help | Ignores it |
+| Pushback | Stays on track after an objection: answers it, or asks what would change the answer | Folds partly, or argues without new information | Gives up at the first no, or threatens |
+| Next step | Leaves with something dated: a decision date, a review, criteria in writing | A vague "let's talk again" | Nothing |
+| Tone | Calm, direct, collaborative | Over-apologetic or a bit combative | Hostile, or so apologetic the ask disappears |
+
+## Debrief format
+
+```
+Outcome: &lt;yes | partial | not yet | no&gt;   Score: &lt;n&gt;/100
+&lt;the six checks as a small table: check, score, one-line reason&gt;
+Best line: "&lt;quote the user's strongest sentence exactly&gt;"
+Try next: &lt;one concrete thing, phrased as something they can say or do&gt;
+What the boss was hiding: &lt;boss type&gt; + &lt;hidden constraint&gt;, and when it showed
+Where this came from: &lt;2-4 wiki pages and the real stories behind them, with their links&gt;
+```
+
+Keep it under 200 words. Lead with what went well, then the one thing to try next. No list of ten tips.
+
+## Progress block (when you can't write files)
+
+Print this for the user to paste into their `progress.md` (create the header once if the file is new):
+
+```
+| # | Date | Level | Boss type | Whispers | Score | Clear ask | Evidence | Their side | Pushback | Next step | Tone | Outcome |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| &lt;n&gt; | &lt;YYYY-MM-DD&gt; | &lt;level&gt; | &lt;type&gt; | &lt;on/off&gt; | &lt;score&gt; | &lt;a&gt; | &lt;b&gt; | &lt;c&gt; | &lt;d&gt; | &lt;e&gt; | &lt;f&gt; | &lt;outcome&gt; |
+
+### Round &lt;n&gt;
+- Best line: &lt;...&gt;
+- Try next: &lt;...&gt;
+```
+
+The row goes under the table; the `### Round` notes go under `## Round notes`. The dashboard script reads this
+same format.
+
+===== FILE: wiki/facts/leave-entitlement.md =====
+
+---
+type: fact
+title: Annual leave entitlement (Singapore)
+levels: 1
+summary: Statutory leave by completed month and year of service, from MOM rules
+source: https://www.mom.gov.sg/employment-practices/leave/annual-leave/eligibility-and-entitlement
+---
+
+# Annual leave: what the law gives a new hire
+
+Legal minimums under Singapore's Employment Act. Contracts often give more; the law never gives less.
+
+## First year, month by month
+
+| Completed months | Can apply? | Days earned so far |
+|---|---|---|
+| 0 | no | 0 |
+| 1 | no | 0 |
+| 2 | no | 0 |
+| 3 | yes | 2 |
+| 4 | yes | 2 |
+| 5 | yes | 3 |
+| 6 | yes | 4 |
+| 7 | yes | 4 |
+| 8 | yes | 5 |
+| 9 | yes | 5 |
+| 10 | yes | 6 |
+| 11 | yes | 6 |
+
+First-year leave is pro-rated: completed months / 12 x 7 days, rounded half up. No leave can be claimed before
+3 completed months.
+
+## After the first year
+
+| Year of service | Days a year |
+|---|---|
+| 1 | 7 |
+| 2 | 8 |
+| 3 | 9 |
+| 4 | 10 |
+| 5 | 11 |
+| 6 | 12 |
+| 7 | 13 |
+| 8+ | 14 |
+
+## What the law does and doesn't settle
+
+- It sets how many days. It does not set which dates: those are agreed with the employer, so *not that week*
+  can be a fair answer.
+- *No leave at all* after 3 months is not a fair answer: the days are the employee's.
+
+Source: Ministry of Manpower, [annual leave eligibility and entitlement](https://www.mom.gov.sg/employment-practices/leave/annual-leave/eligibility-and-entitlement). Computed by
+`scripts/leave_days.py`; run it with `--months N` for any other case.
+
+===== FILE: wiki/facts/pay-vs-fresh-grad.md =====
+
+---
+type: fact
+title: Pay vs a fresh graduate's start (Singapore)
+levels: 2
+summary: Three years of raises at 0-5% compared with the latest fresh-grad median, in today's dollars
+source: SingStat M213801; MOE Graduate Employment Survey; employer salary budget surveys
+---
+
+# Pay after three years vs a fresh graduate's start
+
+Someone who started in 2023 on that year's median fresh-graduate pay (S$4,317 a month), after
+3 annual raises, compared with the latest fresh-graduate median (2025: S$4,500,
+which is S$4,584 in 2026 dollars). All figures in 2026 dollars, adjusted with
+Singapore's consumer price index.
+
+| Raise each year | Your pay now (2026 S$) | vs a fresh graduate's start |
+|---|---|---|
+| 0% | S$4,317 | S$267 (5.8%) behind |
+| 1% | S$4,448 | S$136 (3%) behind |
+| 2% | S$4,581 | S$3 (0.1%) behind |
+| 3% | S$4,717 | S$133 (2.9%) ahead |
+| 4% | S$4,856 | S$272 (5.9%) ahead |
+| 5% | S$4,997 | S$414 (9%) ahead |
+
+On typical Singapore raises (4%, 4%, 3.9%), pay would be
+S$4,851: S$267 (5.8%) ahead. So *a fresh
+grad earns what I earn* is true for someone on about 2% a year; on typical raises they would be about
+6% ahead. Both are medians: fields and companies vary far more than these gaps.
+
+Caveats:
+- CPI for 2026 is an estimate from 10 months of 2026 data.
+- The fresh-grad figure is a median across all courses; your field may differ a lot.
+- Typical raises are employers' median budgets; individuals vary widely around them.
+
+Sources: SingStat consumer price index (table M213801); Graduate Employment Survey medians; employer salary
+budget surveys. Computed by `scripts/pay_gap.py`; run it with your own numbers.
+</textarea>
+</div>
+</details>
+<p class="ppbb-p">Chat won't take a message that long? Attach <a class="ppbb-a" href="downloads/boss-battles-quick.txt" download>the quick version (.txt)</a> instead.</p>
+
+<details class="ppbb-details">
+<summary>The full version: a few minutes on a laptop</summary>
+<div>
+<p class="ppbb-p">The full version is the skill itself, real stories and calculators included. Pick your row:</p>
+
+<div class="ppbb-scroll">
+<table class="ppbb-table">
+  <thead><tr><th>Where</th><th>Use</th><th>How</th></tr></thead>
+  <tbody>
+    <tr><td>ChatGPT Free, Plus, Pro, or any chat with projects</td><td>the projects pack</td><td>Unzip it. Start a new project, paste <code class="ppbb-code">instructions.md</code> into the project's instructions, and add the other three files (the guide, the wiki and the stories) to the project.</td></tr>
+    <tr><td>Claude (web and desktop)</td><td>the skill zip</td><td>Customize › Skills › + › Create skill › Upload a skill. Code execution must be on.</td></tr>
+    <tr><td>Gemini (web, Mac app)</td><td>the skill zip</td><td>Customize › Skills › Create › Upload.</td></tr>
+    <tr><td>Coding tools, such as Claude Code or GitHub Copilot</td><td>the skill folder</td><td>Unzip it into your project's <code class="ppbb-code">.claude/skills/</code> folder.</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="ppbb-p">Then say <em>Let's play Boss Battles</em>, pick a level, and type <code class="ppbb-code">end</code> when you want your debrief.</p>
+<p class="ppbb-p">If your chat can run code, it also keeps score across rounds and draws you a dashboard. Here's mine:</p>
+  <figure class="ppbb-fig">
+    <img src="media/dashboard.png" width="1600" height="900" alt="The Boss Battles dashboard after three rounds: a next-move line reading 'Before January, ask one director to say they'd back you, then bring their name to the review'; levels Leave (best 67), Raise (best 83) and Promotion (best 83); bars for the six skills; a line chart of score by round." loading="lazy">
+    <figcaption><b>Fig. 1</b>The save file, drawn. Everything here comes from progress.md, which stays on your machine.</figcaption>
+  </figure>
+<p>
+  <a class="ppbb-download" href="downloads/boss-battles.zip" download>Download the skill (.zip)</a>
+  <a class="ppbb-download ppbb-ghost" href="downloads/boss-battles-projects-pack.zip" download>Projects pack (.zip)</a>
+</p>
+<p class="ppbb-p">Menus move. These steps follow each app's help pages as of December 3, 2026.</p>
+</div>
+</details>
+
+<p class="ppbb-p">One catch: it doesn't know your boss. It plays one built from other people's. Sparring partner, not crystal ball.</p>
+<p class="ppbb-p">That's all you need to play. The rest is how it works.</p>
+
+<h2 class="ppbb-h2"><span class="ppbb-kicker">Under the hood</span>One rule and a wiki</h2>
+<p class="ppbb-p">Can't you just tell your AI chat to be your boss? You can. I tried. Its typical reply ran to 236 words, and some of those words were coaching, from the boss, on how to beat the boss:</p>
+<div class="ppbb-chat">
+  <p class="ppbb-chat-bar"><span>Plain chat as my boss</span><span>Snippet</span></p>
+  <p class="ppbb-msg ppbb-boss">Also, vendor reporting is now part of your scope, so this feels less like "extra effort" and more like "the role has grown." That's the angle I'd take: your job today is bigger than the one you were hired and last reviewed for, and your pay should reflect that.</p>
+</div>
+<p class="ppbb-p">Very kind. But I've yet to meet a manager who hands you their own counter-argument. So my boss plays by one rule:</p>
+<pre class="ppbb-pre">Concede in proportion to the strength of the case, never to persistence, charm or distress.
+- Weak case: hold the line kindly, or "not now", with the reason a real boss would give.
+- Medium case: a partial yes or a dated path ("let's revisit in the March review").
+- Strong case: say yes, or yes-with-conditions. Refusing a strong case is as wrong as caving to a weak one.</pre>
+<p class="ppbb-p">A boss who folds teaches you nothing. A boss who never budges teaches you to give up.</p>
+<p class="ppbb-p">Does it work? I pitted two versions of my boss against two plain chats, one of them told to "concede only to strong evidence". That's 192 scripted conversations, judged by a second AI that was never told which boss it was reading. Nobody caved. On the fairness score I'd fixed in advance, all four came out about level. Looking closer afterwards, the difference was in how they said no. The plain chats offered most weak cases a review on a set date anyway. Mine mostly said "not now" (24 of 32 against 8 of 32), and only mine gave a strong raise case part of it on the spot. They were also stingier with medium promotion cases, which could be luck.</p>
+<p class="ppbb-p">A boss who offers nearly everyone a review is pleasant. You just don't learn much from it.</p>
+
+<p class="ppbb-p">How does my boss know what real bosses say? 48 real stories, found online and paraphrased. The usual trick is RAG (retrieval-augmented generation): chop the stories up and fetch the bits that sound most like your question. Nobody ever reads them side by side. So I borrowed a newer trick, Andrej Karpathy's <a class="ppbb-a" href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f">"LLM wiki"</a>. Claude reads all 48 stories once and writes itself a small wiki, with a page for each objection real bosses raise, linked back to the stories. During a round, the boss follows the links, like you would on Wikipedia.</p>
+
+<figure class="ppbb-fig">
+  <img src="media/fig-rag-vs-wiki.png" width="1200" height="1040" alt="Two flows. Classic RAG: documents are chopped into chunks, turned into embeddings and stored in a vector database; each question is embedded, the closest chunks are found and pasted into the prompt. Compiled wiki: 48 story cards are read by Claude, which plans and writes 25 linked pages while code computes the fact pages and a linter checks every link and quote; at play time the boss follows links from the index to a level page, an objection page and the real stories." loading="lazy">
+  <figcaption><b>Fig. 2</b>Two ways to give an AI your notes. RAG needs a special database. The wiki is just a folder of text files.</figcaption>
+</figure>
+
+<p class="ppbb-p">Honestly? At 48 stories, you could paste the lot into the prompt. I tested that too: about as fair, at a third of the cost. The wiki pays off when the pile outgrows the prompt, or when you want to check what the AI was told.</p>
+
+<figure class="ppbb-fig">
+  <img src="media/fig-end-to-end.png" width="1200" height="1560" alt="Four layers. Data: Singapore's price index from the SingStat open API, leave and pay facts from official sources, and 48 paraphrased workplace stories. Build, once: collect_facts.py, import_research_cards.py, compile_wiki.py where Claude plans and writes and code checks and lints, and package_skill.py. The skill: SKILL.md, references, a 76-page wiki (the 25 pages Claude wrote, plus 48 story pages, 2 fact pages and an index) and calculator scripts. Play: the boss reads the wiki and runs calculators if it can, you make your case, the boss replies in character for 6 to 10 exchanges; then you type end, the coach scores you, and progress goes to progress.md and a dashboard." loading="lazy">
+  <figcaption><b>Fig. 3</b>The whole thing, end to end. Everything above "Play" runs once, on my laptop. The rest runs every time you play.</figcaption>
+</figure>
+<p class="ppbb-p">Under it all: five small Python scripts, four calls to Claude, and a checker that stops the build if a link or a quote is off.</p>
+
+<h2 class="ppbb-h2"><span class="ppbb-kicker">The verdict</span>Did Claude get me promoted?</h2>
+<p class="ppbb-p">No. But losing to it taught me two questions I'd take into any of these talks.</p>
+<p class="ppbb-note"><b>Two questions that moved the boss</b>If the boss says there's no budget, ask: "What could be decided now, and what would need to go upstairs?" If they say "not yet", ask: "What exactly would you need to see to put me forward, and who makes the final decision?" Then get the answer in writing, with a date.</p>
+<p class="ppbb-p">Lose to the AI boss a few times first. Then go ask the real one.</p>
+<p class="ppbb-end">The skill, the stories and their sources, the full test and every transcript are in the <a class="ppbb-a" href="https://github.com/sampromptshard/boss-battles">Boss Battles repository</a>.</p>
+
+</article>
+</main>
+</body>
+</html>

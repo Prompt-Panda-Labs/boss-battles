@@ -8,6 +8,9 @@ real stories behind the objections you met. Your progress is saved to a markdown
 It is an Agent Skill: one folder, `skill/boss-battles/`, that Claude and other AI tools
 can load. No server, no API keys, no network. Python scripts are optional; the skill works without them.
 
+**Read the article first:** [Claude Got Me Promoted](https://sampromptshard.github.io/boss-battles/), with a video
+of each level and the quick version you can paste into any chat.
+
 | Level | The ask | Default situation |
 |---|---|---|
 | 1 | Annual leave | 4 months into a new job, 3 days off for a cousin's wedding in 6 weeks |
@@ -67,7 +70,7 @@ py pipeline/import_research_cards.py NOTES.md [NOTES.md ...] --out pipeline/stor
 py pipeline/compile_wiki.py                  # plan, check, write, lint; writes skill/boss-battles/wiki/
 py pipeline/lint_wiki.py skill/boss-battles/wiki
 py pipeline/package_skill.py                 # dist/boss-battles.zip, dist/projects-pack/, dist/boss-battles-quick.txt
-py -m pytest -q tests                        # 80 tests
+py -m pytest -q tests                        # 84 tests
 ```
 
 (`py` is the Windows Python launcher; use `python3` elsewhere.)
@@ -201,6 +204,25 @@ py video/tighten.py level-1
 
 Rendering needs Playwright with Chromium and ffmpeg. The fonts in `video/fonts/` are under the SIL Open Font
 License (see the `OFL-*.txt` files there).
+
+## The article
+
+`docs/` is the built article, which GitHub Pages serves at
+[sampromptshard.github.io/boss-battles](https://sampromptshard.github.io/boss-battles/). `article/` is its source:
+the text in `src/body.html`, the styles in `src/style.css`, the figures in `figures/`, and the build and checks.
+The build fills in the real data: score cards from the demo transcripts, video lengths, the test's numbers.
+
+To rebuild it, render the three videos first (above), then:
+
+```
+cd article
+py build_article.py           # dist/offline/ (the web page) and dist/wordpress/ (one block for a WordPress post)
+py checks/check_article.py    # house rules, and every quote and chat line against its source
+py checks/check_page.py       # loads the page at phone and desktop width: videos, images, fonts
+```
+
+Then copy `article/dist/offline/` over `docs/`. It needs Playwright with Chromium and ffmpeg, like the videos.
+The page asks search engines not to index it, so searches find the blog post rather than this copy.
 
 ## Install elsewhere
 
