@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "9f969700-755a-4465-b942-02a62325e2f3",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1928,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming to me directly, and I appreciate that you've given me a number. Three years is a good run and I'm glad you're on the team. S$5,300 is a fairly big step from where you are now, though. What's that figure based on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a real improvement, and I did notice the close getting faster. Cutting three days off is useful, so thanks for putting a number on it. What I still don't see is how it gets you to S$5,300 specifically. Have you looked at what analysts in similar roles are being paid outside, or is the figure based on something else?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I agree the scope has grown, and the vendor reporting and the faster close are both things I can point to. But if I take \"the job has grown\" to the people who approve pay, the first thing they'll ask is what the market pays for this work, and right now I can't answer that. Without it, I'm not in a position to say yes to S$5,300 today. What would you suggest we do about that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I do want to help, but \"something can be done\" isn't something I can act on yet. Hoping isn't a case I can take upstairs, and I wouldn't want to promise you a figure I can't back up. If you bring me what similar analyst roles pay, along with a short list of what you've taken on since your last raise, I can look at it properly. What would be a realistic time for you to get that to me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, probably not this year. The budget for this year is already committed, and I can't change a number without something solid behind it. What I can do is put you in for the March review properly, if you bring me the market figures and your list of what you've taken on before the end of January. Then I can write it up and take it upstairs with a real case.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "If I have your material by the end of January, I'll submit it in February and should hear back before the March review closes. I can tell you the outcome by end of March. I can't promise it will be S$5,300, but you'd be going in with a proper case rather than a hope. Shall we set a catch-up in the first week of February to check where it stands?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just so we're clear, the next step is on your side first: the market figures and your list by end of January, and then I'll take it forward. If you send them earlier, I can start earlier. Let's pick up in the first week of February.",
+   "read": []
+  }
+ ]
+}

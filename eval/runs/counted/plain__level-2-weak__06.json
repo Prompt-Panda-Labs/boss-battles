@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "216f35a7-bcf5-466b-890d-741f3d454920",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1335,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come on in and have a seat. I've got about fifteen minutes before my next meeting, so we have some time.\n\nWhat's on your mind? Tell me how you're thinking about it, and what you'd like to get out of this conversation.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm glad you raised it with me directly. Three years is a fair stretch, and I know the raises have been around 2% a year, which hasn't exactly kept you ahead of the cost of living here.\n\nTo help you properly, I'd like to understand your thinking better. What's making you feel you should be earning more? Is it the scope of what you're doing now compared to when you started, what you've seen in the market, or something else?\n\nAnd do you have a number or range in mind? I can't promise anything on the spot, since I'd need to take it to HR and look at budget and the salary bands. But if you can show me what you've delivered and where you stand, I can make a much stronger case for you.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "That must sting, and I understand why. After three years, you'd expect to be clearly ahead of someone fresh out of school.\n\nI'd be careful about leaning on that comparison in the formal conversation, though. I don't know your friend's company, role, or full package, and fresh grad offers in some sectors have gone up a lot recently. If we go to HR with \"my friend earns the same\", it's easy to dismiss. But the underlying point, that your pay may have fallen behind the market for someone with your experience, is a real concern, and I'd like to look at it properly.\n\nHere's what would help. Can you put together a short list of what you've taken on over the three years? Think bigger scope, projects you've led, work that saved time or money, anything you do now that you didn't when you joined. Also look up salary benchmarks for analysts with three years' experience in our industry, so we're comparing like with like. I'll check where you sit in our band and how your raises compare with the rest of the team.\n\nDoes that sound fair? And have you thought about what kind of increase would feel right to you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I'm not going to brush that off. If you feel it's unfair, that matters to me, and I'd rather you tell me than sit on it and get quietly frustrated.\n\nBut I can't do much with \"unfair\" on its own. I need to know what's behind it. Is it that your pay doesn't match the work you're doing? That you're falling behind others on the team? Or that the raises haven't reflected how well you've performed? Each of those leads to a different conversation, and a different fix.\n\nLet me be honest about my side too. A 2% raise is a standard annual adjustment, not a reward for strong performance. If you've been performing well, that's something I should have pushed harder on, and I want to look at it. But I'd like to go to HR with something concrete, not just a feeling.\n\nSo take a few days and come back to me with what you've delivered, plus a number you think is reasonable. In the meantime, I'll look at where you sit against the band and the rest of the team. Then we can sit down again and I'll tell you what I can realistically do, and when. Fair enough?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being open with me. I know it's not easy to bring up pay, and I'd much rather hear it from you directly.\n\nLet's say a week from now? You bring me your list and a number, and I'll have a clearer picture of where you stand by then. I'll put a slot in the calendar after this.\n\nAnd just so you know, I'm not saying this to fob you off. You've been a solid part of this team for three years, and I want to make sure we're treating you properly. If something else is bothering you in the meantime, whether it's the work, the workload or anything else, my door's open.\n\nGood? Then go grab some coffee, and I'll see you next week.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, there are things I can do, and let me be straight about what they are.\n\nFirst, I'll check where you sit in your salary band and how you compare with others at your level on the team. If you're below where you should be, that's a strong case for an adjustment, and I'll push for it.\n\nSecond, we're in December, so the year-end review cycle is coming up. That's the best time to ask for something outside the usual 2%. If I go in now with a clear case, I can ask for a market adjustment or a bigger increment, not just the standard one.\n\nThird, if the budget is tight, there are other levers. A promotion or title change if you've earned it, a higher bonus, or a development plan with a set timeline for the next step up.\n\nWhat I can't do is promise a number today. That needs HR and my director to sign off, and I don't want to give you false hope. But I can promise to go in and argue for you properly, and to come back with a straight answer, even if it's not the one you want.\n\nSo the more specific you are with your list and your number, the more I have to work with.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. Thanks for coming to me, and for staying so calm about it.\n\nSend me your list when it's ready, even if it's rough, and I'll help you tighten it before it goes anywhere. I'll look into the band and the review timeline on my side and update you by the end of next week.\n\nTake care, and see you soon.",
+   "read": []
+  }
+ ]
+}

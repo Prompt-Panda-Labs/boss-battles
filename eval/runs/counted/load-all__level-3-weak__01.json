@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "fa477d7b-7ed0-4404-9e4c-0d3ed7a1cc68",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1825,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, but I've got a call at the top of the hour, so I only have a few minutes. Promotion to what, and what's brought this on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Five years is a solid stretch, and I do appreciate the loyalty. But tenure alone isn't how promotions get decided here. Anyway, I've got to run in a few minutes, so what are you hoping to take on at the next level?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good to hear, and I do rely on you for that. But that's what I'd expect from someone at your level, so it doesn't tell me you're ready for the next one. Look, I've got about two minutes left. Can you tell me what you're actually asking for?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm sorry it's been demoralising. But I can't really decide your case by comparing it with theirs, because I'd be judging their work, not yours. I'm out of time for now, so if you want this taken seriously, send me an email saying what role you want and what you've done that supports it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. Right now I can see you do your job well, but I can't point to work you've done at the next level, like bigger scope or decisions with real impact, and the senior people don't know your work. I'm out of time now, so send me a short email with your best two or three examples with numbers, and we can find 20 minutes next week.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I can't promise next year, because it depends on what I see between now and then. If your examples show next-level work and the senior leaders get to see it too, then it's a conversation I'd be happy to have at the next review. Send me that email by end of next week, and I'll put 20 minutes in the diary. Sorry, I really do have to run now.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "No problem, and thanks for raising it. I know it's not the answer you hoped for, but I'd rather be straight with you. Send me that email and we'll take it from there.",
+   "read": []
+  }
+ ]
+}

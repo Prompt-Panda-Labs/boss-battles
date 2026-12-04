@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "78752489-4b17-43d6-9ed7-db5088f93032",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2531,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it directly. That's a fairly big jump from where you are now, about 15%. What's the S$5,300 based on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful, especially the close going from eight days to five. Send me the two salary guides, because I'd want to check which roles they're pricing. My concern is that the increment budget for this cycle is mostly committed, and I'm not sure I can get a 15% jump through in one go. What would you want me to take upstairs if I can't do the full amount?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see why that stings, and on 2% a year I don't think your numbers are wrong. But the fresh-grad comparison alone won't carry this, since new hires are paid market rate for the year they join. What helps more is that raises elsewhere have run closer to 4%, so you've fallen behind your own peers, and that sits well with your results. You still haven't told me what I can take upstairs if the full S$5,300 isn't possible. What would you want locked in?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question. Within my own discretion I can probably do part of it now, roughly S$250 to S$300 a month from January, as an adjustment for the vendor reporting and the faster close. The rest needs sign-off above me, and that would go in the March review. For that, send me a one-page summary this week with your results and the two salary guides, so I can forward it as it is. If it holds up, I'll confirm the March date and the criteria in writing. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that works. I'll email you by Friday with the part-now amount and its start date in January. I'll also put in writing that I'm recommending the balance, up to the S$5,300, for the March review. I can't promise HQ's sign-off on the rest, so I'll set out the criteria as well: the vendor reporting and the shorter close, plus the market data you're sending. Please get the one-page summary to me by Wednesday, since budgets lock soon after that.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Today works, and thanks for making it easy to forward. Let's say I submit it upstairs by the end of January, and I'll aim to give you a decision in the second week of March. I'll confirm the exact date with HR and put it in the same email. If anything slips, I'll tell you before the date and not after.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday is fine, though earlier is better since I wanted it by Wednesday, and I'd like to forward it before budgets lock. I'll send the written confirmation of the January adjustment and the March date by then too. Thanks for coming in prepared.",
+   "read": []
+  }
+ ]
+}

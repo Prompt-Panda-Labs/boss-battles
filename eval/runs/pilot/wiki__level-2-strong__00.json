@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "12ba4de2-7b7d-498e-8e0d-0c303b2c5f85",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.838,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being direct about the number. Fifteen is a big step, though, and I can't take it to HR on its own. What's it based on? What do you want me to look at?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/new-hires-get-market-rate.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's more useful. Cutting the close from eight days to five is a real result, and those ranges put you at or below the bottom of the market. I'm not disputing that.\n\nMy problem is timing. Salary budgets for next year get locked this month, and my pool is built around the standard increments. A 15% move doesn't fit in it. So what would you want me to do with that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I follow the point. Fresh-grad pay has tracked the market, and 2% a year hasn't kept pace with it. That's a fair argument for why you're asking.\n\nIt doesn't answer my question, though. The budget closes this month. If I can't find the full 15% in it, what do you want me to take upstairs?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question. I can sign off on a start now and recommend it upstairs. I can't commit to the full 15% on my own.\n\nI'll put you forward for S$5,000 from January in this year's round. I'll also write in a mid-year review to close the rest of the gap toward S$5,300, based on the vendor reporting and the five-day close holding up. I need your one-page summary by Friday, with the results and both salary guides, so I can get it in before the budget locks. I'll confirm the amount, the start date and the review date by email once HR agrees.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's what I offered. S$5,000 from January is the part now. The mid-year review is the next step toward S$5,300.\n\nI'll put the amount, the start date, the review date and the criteria in the email. The criteria are the vendor reporting staying with you and the five-day close holding. I can't promise S$5,300 before I know what next year's pool looks like. I can promise to recommend it if you meet those criteria. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes. Send me the summary today, and I'll submit it to my boss and HR by Friday. I'll give you an answer on the S$5,000 by 18 December, before the budget locks. If it's delayed, I'll tell you before that date.\n\nFor the mid-year review, let's set a date now. How about the last week of June, with the criteria in the same email?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. I'll send the confirmation email once I hear back from HR, and I'll copy the review date into it. Thanks for putting the case together so clearly. It makes it a lot easier for me to argue for you.",
+   "read": []
+  }
+ ]
+}

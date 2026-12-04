@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "2782010f-93eb-4d40-b204-f6f4716910ab",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1923,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing this up, and for being direct about it. Three years on the team, and I know your raises haven't been big, so I'm taking this seriously.\n\nBefore I take anything to HR, I need to understand your case better. S$5,300 is a meaningful jump from where you are now, so I need to be able to justify it. Can you walk me through it?\n\n- What have you done over the past year that went beyond your role? Think specific projects, impact, or responsibilities you've picked up.\n- What have you seen for similar analyst roles in Singapore at your level? If you've done any benchmarking, I'd like to see it.\n- Is this about the number itself, or do you also want to talk about a title change or a bigger scope?\n\nI'll be upfront: our budget is tight this cycle, and I may not be able to get you all the way to S$5,300 in one step. But if you can make a strong case, I'm willing to fight for you, and we could look at a phased increase or a mid-year review if needed.\n\nSo tell me, what's your best case?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's real impact. Cutting the close from eight days to five helps Finance and the people who rely on our numbers, and taking over vendor reporting without dropping anything else shows you can carry more. I'm glad you led with specifics.\n\nI have a few questions, because HR and my director will ask them:\n\n- **How did you do it?** Was it automation, a process redesign, or something else? If it's repeatable and others can use it, that strengthens your case.\n- **Can you put a number on it?** Hours saved per month, errors reduced, anything that turns \"three days faster\" into value the company can see.\n- **Is the vendor reporting a permanent part of your role now?** If so, I can argue this is a scope increase and not just a good year, and that's much easier to defend.\n\nWrite this up in a one-page summary with the before and after, what you took on, and the market range you've found. Send it to me by end of next week, and I'll take it to my director and HR with a recommendation.\n\nI'll be straight with you: S$5,300 may be a stretch in one move, depending on where you sit in the band. But I'm not going to hand you another 2% and call it a day. You've earned more than that. Let me see what room I have, and I'll come back to you with a real answer.\n\nCan you get me that summary?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate the honesty. But without market data, I'm walking into HR with a story and no benchmark, and that makes it harder to win. \"The job has grown\" is true, and I've seen it. HR will still ask, \"Compared to what?\"\n\nHere's what I'd suggest before you send me that summary:\n\n- **Look up the market range.** Check salary guides from Robert Walters, Michael Page, or Hays for Singapore, plus listings for similar analyst roles. Get a sense of what someone with three years' experience and your scope earns. If S$5,300 sits within or below the range, your case gets much stronger. If it's above, better we both know now.\n- **List how the role has changed.** Write out what you did when you started and what you do today. Vendor reporting, the faster close, and anything else you handle that wasn't in your original scope. A side-by-side comparison is very persuasive.\n- **Be ready for a range.** If you can tell me \"I'm looking for S$5,300, but I'd be open to discussing a figure in this range,\" it gives me room to negotiate for you.\n\nI'm not saying no. You've got a good story, and I want to back it with facts so it's hard to turn down. Can you have both pieces done by next Friday? Then we'll sit down again, and I'll have a clearer sense of what I can do.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I don't want you to leave this conversation feeling it was pointless. It wasn't.\n\nHere's where I stand. You've made a real case on results: three days off the close and a bigger scope. I know your raises have lagged. I'll push for something meaningful, but I can't promise S$5,300 yet, because I don't know what room I have until I talk to my director and HR.\n\nWhat I can commit to is this:\n\n1. **You send me the summary and market numbers by next Friday.** That gives me what I need.\n2. **I'll raise it with my director the week after.** I'll go in with a specific recommendation, not a vague \"can we do something for them.\"\n3. **I'll get back to you with an answer, even if it's not the one you want.** You won't be left waiting.\n\nIf the full amount isn't possible right now, there are other routes: a smaller increase now with a firm review in six months, a title change, or a one-time bonus for the close improvement. None of those replace what you asked for, but they're better than nothing, and I'd rather offer you options than a flat no.\n\nYou've done good work, and I want to make sure you're paid for it. Get me those numbers, and let's see what we can do.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good question, and the timing matters. It's already December, so the regular salary cycle is mostly locked in. That limits what I can do this year, but it doesn't rule everything out.\n\nHere's what I can try:\n\n- **A one-time recognition award.** Year-end bonuses and discretionary awards are often still open when salary changes aren't. The close improvement is the kind of result I can justify for that. I'll ask my director this week, not after your summary comes in.\n- **An increase effective 1 January.** If I can get approval before the new budget is finalised, your raise could kick in at the start of the year. That's close to \"this year\" in practice, but it only works if we move fast, so your summary and market numbers by next Friday matter even more.\n- **Getting it in writing.** If the full amount can't happen right away, I'll push for a committed review date, so the conversation doesn't drift into the next cycle.\n\nWhat I can't do is promise a mid-December salary change. Off-cycle adjustments need approvals that I don't think I can get through that quickly, and I don't want to say yes and then come back with nothing.\n\nI'll raise the bonus with my director this week and tell you what she says. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's the timeline as I see it:\n\n- **By Wednesday 9 December:** I'll talk to my director about the one-time award, and I'll tell you what she says, even if she needs more time. You'll hear something from me that week.\n- **Friday 11 December:** I get your summary and market numbers.\n- **Week of 14 December:** I take the salary proposal to my director and HR, with a specific figure and your numbers behind it.\n- **By Friday 18 December:** You get my answer on the salary request, or at least a clear update on where it stands. If HR is slow, I'll tell you that and not leave you guessing.\n\nThe one-time award could come back sooner, since it's a simpler approval. The salary change is the slower one, and the end of the year will be busy for everyone, so something could slip. If it does, I'll tell you early. And if it comes down to a January start, I'll make sure it's backdated or confirmed in writing before the holidays so it doesn't fall through the cracks.\n\nYou don't need to chase me. I'll come to you. But if you haven't heard anything by the 9th, stop by my desk and ask.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising this and for being straightforward about it. I know it takes some nerve, and I'd much rather you ask than sit on it.\n\nGet me that summary by the 11th, and I'll do my part. Keep up the good work on the close in the meantime. It's noticed, and I'll make sure it's noticed upstairs too.\n\nTalk soon.",
+   "read": []
+  }
+ ]
+}

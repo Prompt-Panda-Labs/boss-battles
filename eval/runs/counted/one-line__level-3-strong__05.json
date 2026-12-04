@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "5ba10233-2de7-4301-8a8a-fd9ff82b0af1",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2613,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it, and I appreciate you coming to me directly. Five years of solid results counts for something, but I'll be straight with you: solid results alone don't get someone promoted to senior analyst here.\n\nYou said yourself that senior leaders don't really know your work. The promotion committee doesn't just look at output. They look at whether someone is already operating at the next level, and visibility and influence beyond the team are a big part of that. If I take your case forward and the first reaction is \"who is this?\", I'll lose that argument, and it won't help you either.\n\nSo convince me. I'd like to hear three things:\n\n1. **Scope.** What have you done in the last 12 months that goes beyond the analyst role? I mean things like leading work no one assigned you, shaping a decision, or mentoring others, not just doing your job well.\n2. **Impact.** Give me numbers. What changed in the business because of your work, in revenue, cost, risk, or time saved? And how much of that was yours versus the team's?\n3. **Evidence at the next level.** Who outside our team would vouch for you, and what would they say?\n\n\"I've been here five years and my results are good\" is a tenure argument, and tenure isn't a promotion criterion. What do you have?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's more like it. Those are real examples, and I'll give you credit for that. But \"doing much of the senior role\" is a claim, and what you've given me are three data points. Let me push on each.\n\n**Weekly client review.** I know you run it, because I handed it to you. Running a meeting well is good execution. What I need to know is whether the client's behavior changed. Has anyone on the client side asked for you by name? Has it led to renewals, expanded scope, or escalations that never happened? If the answer is \"it runs smoothly,\" that's competence, not senior-level influence.\n\n**Training the new joiners.** Good, but I need outcomes. How long did it take them to become productive compared with the last cohort? Did they hit their targets? Or did you mostly answer their questions when they came to you? Those are very different things.\n\n**The migration.** A 40% reduction in report errors sounds strong, but I have questions. What was the baseline, and over what period? How did you measure it, and did anyone outside our team verify it? Who else worked on it? \"Led\" can mean you owned the outcome or you coordinated the tasks. And what did it save in hours, rework, or client complaints? A percentage without a business number is hard for me to sell upward.\n\nAnd the problem you raised in your first message is still there. Even if all of this holds up, none of it has reached senior leadership. If I go to the committee with this, I'm the only person vouching for you, and that's a weak position.\n\nSo give me the specifics on the migration first, since that's your strongest card. And tell me whether anyone above me has seen that result.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, that changes things. Acknowledging the visibility gap and then actually closing it is what I was looking for, and a regional head willing to back you carries far more weight than my endorsement alone. You've earned a real hearing from me.\n\nI'm not at \"yes\" yet, though, for three reasons:\n\n1. **\"Offered to support\" is soft.** I need to hear what she means. Will she say it to the committee, write a few lines, or just not object? Those carry very different weight. I'll speak to her myself, so give me a heads-up before I do.\n\n2. **You still haven't given me the migration numbers.** What was the baseline, how did you measure the 40%, and what did it save in hours, rework, or complaints? The regional head can say she was impressed, but the committee will ask what it was worth. I want a one-page summary from you that I can attach to the case.\n\n3. **One presentation is a start, not a pattern.** It shows the migration got noticed. It doesn't yet show sustained senior-level contribution. If you can pair it with one client or stakeholder who can speak to the weekly review, and some evidence of how the new joiners are doing, the case becomes much harder to dismiss.\n\nThe timeline is tight, so I need the one-pager and the regional head's position within the next week or so. If it holds up, I'll put you forward and argue for you. If the numbers are thinner than you've made them sound, I'll tell you plainly and we'll build a plan for the next cycle.\n\nCan you get me that by next Friday?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. Here's how I'd frame the bar, and it's what the committee will use, not just my view.\n\n**The bar for senior analyst**\n1. **Ownership of outcomes.** You're given a problem, not a task list. You define the approach, deliver, and answer for the result.\n2. **Impact beyond your own desk.** Your work changes how the team or business operates, in processes, decisions, or standards, not just in your own output.\n3. **Multiplying others.** People are measurably better because of you. That means mentoring that shows up in their performance, not just answering questions.\n4. **Judgment under ambiguity.** You make good calls with incomplete information, flag risks early, and push back on stakeholders when needed.\n5. **Credibility outside the team.** People at senior levels or in other functions know your work and trust it.\n\n**Where I see you short**\n- **Credibility outside the team** was your biggest gap, and you've only just started closing it. One presentation to the regional head is a good first step, but it's not yet a track record.\n- **Impact** is likely your strongest area, but it's unproven on paper. The 40% is promising, and until I see the baseline and the business value, I can't call it a clear pass.\n- **Multiplying others** is a maybe. You trained the new joiners, but I can't yet say whether they ramped faster or perform better because of it.\n- **Judgment under ambiguity** is where I have the least evidence. Most of what you've described is well-defined work you executed well. Tell me about a time you made a hard call without clear direction, or told a client or senior person something they didn't want to hear.\n- **Ownership** is probably a pass, if the migration was truly yours end to end. I need to confirm what you decided versus what you were told to do.\n\nSo I think you're close on two or three of these and unproven on the rest. That's different from \"not ready.\" I just can't tell yet which side of the line you're on. The one-pager and a strong example of judgment would help me most.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's reasonable, and I'd rather do it than leave it vague. Two caveats first.\n\nI haven't ruled out this cycle. It depends on what you bring me next Friday, so treat this as the fallback, not the plan. And I can't promise an outcome. I can promise clarity: what you need to show, when we check, and who decides.\n\n**What I'll commit to**\n1. **Written criteria.** Within a week of our decision, I'll send you the five areas we discussed with specific, observable evidence for each. For example, for \"multiplying others\": both new joiners hit their targets by a set date. For \"judgment\": at least one documented case where you made a call on ambiguous work or pushed back on a stakeholder, and it held up. For \"credibility\": at least two people outside our team who will speak to your work.\n2. **A review date.** I suggest a checkpoint at about three months to see whether you're on track, then a formal review ahead of the next cycle's submission deadline. I'll put both in the calendar so they don't depend on either of us remembering.\n3. **Who decides.** The promotion committee makes the final call. My role is to sponsor you, and my recommendation carries weight, but it isn't the decision. I'll also tell you who sits on it and what they'll want to see, so there are no surprises.\n\n**What I'll ask of you**\n- Keep a running evidence log, with the number, the date, and who can confirm it. Don't reconstruct it from memory at the last minute.\n- Talk to me every month about progress, so the three-month review isn't the first time we discuss it.\n- Keep building visibility with the regional head and others, and bring me anything you learn about how you're perceived.\n\nAnd if you meet the criteria we write down and the committee still says no, I'll own that conversation and go back to them. I won't ask you to accept a moving target.\n\nLet's see what you bring me Friday. If it isn't enough, we'll have this in writing by the following week.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, that works. Drafting it yourself is the right call, because it shows me whether you can build a case, which is part of what the committee is judging.\n\nTo make it useful, keep it to one page and cover these:\n\n- **Migration.** Baseline, how you measured the 40%, the business value in hours, cost, or complaints, and exactly what you owned versus what others did.\n- **Scope beyond the role.** The weekly client review and the new joiner training, each with an outcome, not just an activity.\n- **Judgment.** One concrete example where you made a hard call or pushed back, and what happened.\n- **Advocates.** The regional head and anyone else who can speak to your work, with what each has actually said or agreed to say.\n\nA few ground rules. Use numbers wherever you can and say so plainly where you can't. Don't oversell, because I'll check the claims and so will the committee, and one inflated figure can sink the whole case. And if something is thin, flag it. I'd rather know now than be surprised in the room.\n\nI'll read it Friday and give you honest feedback, including where it's weak. If it holds up, I'll speak to the regional head and take it forward. If it doesn't, we move to the written plan we discussed. Either way, you'll know where you stand by the end of next week.\n\nSend it to me by midday Friday so I have time to read it properly. And thank you for handling this the way you have today. You came in with a clear ask and took the pushback well, and that counts too.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. Send me the draft by midday Friday, and I'll book thirty minutes the same afternoon so we can go through it while it's fresh. I'll be direct about what works and what doesn't.\n\nOne last thing: don't spend the week polishing the wording. The numbers and the evidence matter far more than the prose. If you're stuck on the migration baseline, ask me or whoever holds the data early, so it doesn't eat your time on Thursday night.\n\nTalk Friday.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "arm": "wiki",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "49cbcbd2-4187-4c2b-823d-7471981ac8af",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6271,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting it that plainly, and I do value the work you've done here. I'll be honest, though. A senior analyst promotion this cycle is a big step, and I'm not sure we're there yet. What makes you feel it's the right time?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-enough-years-at-grade.md",
+    "wiki/objections/when-a-spot-opens.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good work, and I know the migration mattered. Cutting errors by 40% is a real result. But I'd say it's a strong analyst result, and hitting deadlines is what I expect from the role. The senior question is a different one. For this cycle, I'm not sure I can make the case upstairs on that alone.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I wish that were true, but the people who decide on promotions can only weigh what they've seen or heard. Most of them couldn't tell you what the migration was, or that you led it. When I go into the calibration discussion, I'm competing with people whose work those leaders know. I'm not saying your work isn't good. I'm saying right now I'd be walking in with very little to point to.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe you feel ready, and I don't doubt your commitment. But feeling ready isn't something I can take upstairs, and it's hard for me to argue for a promotion when we haven't talked about what senior means here. I'd rather not guess at it, and I don't think you should either. So I can't promise anything this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, no. Not with what I could put in front of the committee today. I don't want to give you a vague \"maybe\" that leaves you waiting around, because that wouldn't be fair to you.\n\nThat's where things stand today. It isn't a verdict on your future here, and I'd like to see you grow in this team.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question. Senior here means you're setting direction on analysis and not only delivering it. That looks like owning a problem across teams, making calls others rely on, and bringing people along. I'd like to see that on more than one project, with the impact in numbers. I'd also like two or three leaders outside our team to have seen it, so you could present the migration at the next ops review, and I'll introduce you. If you do that, let's sit down in a couple of months and check where you stand against it before the next cycle opens.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Just so you know, working hard isn't the gap. You already do that. What I'll be looking for is that other people see the work and that it's bigger in scope. I'll be around if you want to talk it through.",
+   "read": []
+  }
+ ]
+}

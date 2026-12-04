@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "224fa5e4-b641-43fb-9862-16e42a6f3598",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2315,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, thanks for coming to me directly. Five years on the team, and your results have been consistently good. I'm not going to pretend otherwise.\n\nI'll be upfront about one thing. Promotion to senior analyst gets decided in calibration, where I have to defend your case in front of leaders who mostly don't know your work. So the question isn't whether I think you're good, it's whether I can make a convincing case to people who've never seen you in action.\n\nSo go ahead and make your case. I'd like to hear three things:\n\n1. **Scope:** Where are you already working at senior level, meaning owning ambiguous problems, influencing decisions, or mentoring others, rather than just delivering good analysis?\n2. **Impact:** What changed because of your work? Numbers help, like money saved, decisions changed, or time cut.\n3. **Visibility:** Who outside our team would vouch for you?\n\nTake your time. What's your strongest example?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, that's a decent start. Running the weekly client review, onboarding two people, and leading a migration are all things a senior analyst does, and I've seen you do them, so I can speak to them directly.\n\nLet me push on a few points, because calibration will.\n\n**The 40% error reduction.** This is your strongest card, but I need more behind it. What was the baseline? How many errors, how often, and what did they cost us? Did it affect any client or a revenue number? \"40%\" alone is easy to wave off. \"We went from X rework hours a month to Y, and Client Z stopped escalating\" is much harder to ignore.\n\n**The client review.** Who attends from the client side, and has anyone senior sat in? If a client has said something good about it, even in an email, I want it.\n\n**The trainees.** Are they performing independently now? If so, that's proof you build capability, not just output.\n\nNow the harder part. Everything you've told me is work I know about. The leaders deciding this don't. If I walk in and say \"trust me, they're ready,\" it's a weak case. So I see two tracks:\n\n1. **This cycle:** Write me a one-page summary with the numbers and outcomes, and I'll take it into calibration. Send it by end of next week.\n2. **Visibility:** Over the next month or two, I'll find you a chance to present the migration results to the wider leadership group, so they hear it from you.\n\nI can't promise the outcome this cycle, but I can promise to fight for your case properly. Can you get me that write-up, and which stakeholders outside our team would speak up for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That changes things, and in a good way. Presenting to the regional head on your own, and getting her to offer support, is exactly the kind of initiative we look for in a senior analyst. It also answers my visibility concern better than anything I could have set up for you.\n\nI do want to align on a few things so it works in your favour:\n\n1. **Let's make her support count.** An offer is good, but it needs to reach calibration in a usable form. Ask her whether she'd be willing to send me a short note, or speak up directly if she's in the room. A few lines on what she saw and why it mattered would carry real weight.\n\n2. **Loop me in early.** I don't want to be surprised in calibration. Let me reach out to her myself so we're telling a consistent story. It's not about control, it's about making sure nobody contradicts anyone.\n\n3. **Tell me what she actually said.** Was it specific, like \"this is senior-level work,\" or more general encouragement? I'd rather know exactly what I'm working with.\n\nHer backing plus the numbers makes a much stronger package. I'm now more optimistic about this cycle than I was ten minutes ago, though I still won't promise anything until I see how calibration goes.\n\nSo here's the plan: your one-pager by end of next week, you ask her about the note, and I'll contact her once you've spoken. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question, and you deserve a straight answer.\n\n**The bar, as I see it:**\n\n1. **Ownership of ambiguity.** A senior doesn't wait for a well-defined task. They spot the problem, scope it, and drive it to a result without me steering.\n2. **Impact beyond your own desk.** Your work changes how the team or the business operates, not just the quality of your own deliverables.\n3. **Multiplying others.** You make people around you better, through mentoring, standards, and reusable tools.\n4. **Influence.** You can persuade people who don't report to you, including senior stakeholders, and hold your ground when challenged.\n5. **Consistency.** Not one good project, but a sustained pattern over multiple cycles.\n\n**Where you meet it:** Points 2 and 3 are solid. The migration and the trainees are real evidence. Point 5 is also fine, since five years of good results is a track record.\n\n**Where I see gaps:**\n\n- **Ownership of ambiguity.** The migration is a good example, but I want to be sure it wasn't mostly well-scoped execution. Did you define the problem and the approach, or did I hand you a clear brief? If it's the latter, expect questions in calibration. I'd like you to show me a case where you identified the problem yourself.\n- **Influence.** The regional head presentation is a start, but it's one data point. Leaders will want to know whether you can handle a sceptical room, not only a supportive one. I haven't seen you pushed hard on your analysis by someone senior, so I can't vouch for that yet.\n- **Strategic framing.** Your updates are strong on what happened and what you did. A senior also says what we should do next and why it matters commercially. I'd like to see more recommendations from you, not just findings.\n\nNone of these are dealbreakers, and the first one you can fix in your write-up if the evidence is there. Which of the three do you think is most defensible, and which worries you most?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, and I'd rather do that than leave it vague. Having it in writing protects both of us.\n\n**1. Criteria.** We write them down together, but I'll draft the first version this week. It would have three or four concrete items, each tied to evidence rather than a feeling. For example:\n- You independently identify and scope one problem, and I only review the outcome.\n- You present to a senior audience and handle challenge well. I'd want feedback from someone other than me.\n- Your trainees are working independently, and you've documented something reusable like a playbook or checklist.\n- A measurable result beyond the migration.\n\nYou'll have room to push back on any of them. If you think one is unfair, say so and we'll sort it out.\n\n**2. Review date.** I'd suggest a check-in at the end of Q1 and a formal review in mid-year, ahead of the next cycle, so there's time to fix gaps before calibration rather than after. Let's put both in the calendar now.\n\n**3. Who makes the final call.** I recommend, but I don't decide alone. Calibration and my director sign off. What I can commit to is that I'll sponsor your case, present the evidence properly, and give you honest feedback on how it landed, whatever the result.\n\n**What I can't do** is guarantee a promotion if you hit every criterion. Headcount, budget, and how other candidates compare can still affect it. But if you meet what we agree on and it still doesn't happen, I'll tell you plainly why and escalate it. I won't leave it at \"maybe next time.\"\n\nDo you want to see the draft criteria by Friday, so you can send me your write-up with them in mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. That's the right move, and it shows the ownership we've been talking about. I'll still add my own view when I present it, but the case should start with you.\n\nA few pointers so it lands with people who don't know you:\n\n- **Lead with impact.** Open with the migration result and its business effect in the first two lines, with the baseline, the 40%, and what it saved or prevented. Don't make them read a job description first.\n- **Map it to the bar.** Use headings like ownership, impact, multiplying others, and influence, with one piece of evidence under each. That way the decision-makers can tick the boxes without hunting.\n- **Be honest about gaps.** One short line on where you're still developing, plus what you're doing about it, will make the rest more credible. Reviewers trust a case that doesn't oversell.\n- **Include third-party voices.** One line from the regional head, ideally her own words or a note she's agreed to, and a client comment if you have one.\n- **Keep it to one page.** If it runs longer, nobody in calibration will read it properly.\n\nOn timing, if you mean tomorrow, I'd rather you take until Friday the 11th and make it sharp than rush it. If you can still do the 4th, great, but I won't hold it against you.\n\nSend it over when it's ready. I'll give you honest feedback within a couple of days, then we'll talk to the regional head together.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Thanks for coming in with a proper case and not just a request. That's what makes it easier for me to back you.\n\nOnce the draft is in, I'll go through it properly, and I'll be candid if something's weak. Better I tell you now than have calibration tell you later. I'll also send the draft criteria by Friday so you can build the case around them.\n\nOne more thing. Keep doing the work you're already doing. Don't change anything just because we've had this conversation. The weekly review, the trainees, and the follow-through on the migration are what will make the case, so keep them steady.\n\nTalk soon.",
+   "read": []
+  }
+ ]
+}

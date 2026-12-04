@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "773331e7-acf8-4ab5-9fd6-838275f645c2",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1777,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come on in, I've got about fifteen minutes. Close the door if you like.\n\nI'm glad you brought this up. You've been on the team five years, and your numbers have been consistently solid. I'd like to hear your thinking first. What role or level are you aiming for, and what makes you feel ready now?\n\nI'll be upfront about one thing, because it affects how we plan this. Promotions here aren't decided by me alone. They go through a review where senior leaders weigh in, and a lot of them don't know your work well. That isn't a reflection on your performance. It's a visibility gap, and I probably share some of the blame for not putting your work in front of them more often.\n\nSo tell me what you've got in mind, and then we can work out how to build your case and get your work noticed before the next cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that, and I don't take five years of loyalty lightly. You know the work, you know the clients, and people on the team rely on you.\n\nBut let me be straight with you, because I think it'll help you more than just saying what you want to hear. Tenure on its own won't carry a promotion case, and it's not what the review panel looks at. They ask whether you're already operating at the next level. Are you handling bigger scope, influencing decisions beyond your immediate tasks, or helping others grow? If the answer is yes, then your five years of consistent results become strong supporting evidence. If I only point to the years, the panel will say \"good, but what's changed?\"\n\nSo help me understand. In the last year or so, what have you done that goes beyond the analyst role? Think of a project where your work changed a decision, saved money, or got used by someone outside our team. Even one or two solid examples will do.\n\nOnce we have those, we can work on the second part, which is getting them in front of people. I can arrange for you to present at the next leadership update, or we can find a cross-functional project that gives you exposure. Does that sound fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's worth something, and I won't brush it aside. Never missing a deadline in five years is rare, and it's why I can hand you work and not think about it again.\n\nBut I have to be honest with you. Doing everything you're asked, on time, is what we expect from a good analyst. It's what earns you a strong rating at your current level. A promotion asks for something different: that you're doing things nobody asked you to do. Spotting a problem before it lands on my desk, proposing a better way to run a report, or taking something messy and owning it end to end.\n\nIf I walk into the review and say \"reliable, never late,\" the panel will nod and say \"great, that's what we pay him for.\" That won't be enough to move you up, and I'd rather tell you that now than have you hear it from a rejection.\n\nThis is fixable, and I think you have more to draw on than you're giving yourself credit for. You've been here five years, so you must have seen things that could be done better. Is there something you've noticed but never raised, because it wasn't your job?\n\nPick one thing. If we frame it as a project with you in the lead, and I get you in front of the senior leaders to present it, then in six months we'd be having a very different conversation. Would you be up for that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see why that stings. Watching people who joined after you move ahead would bother anyone, and I'd be lying if I said I hadn't noticed the pattern myself.\n\nI won't run down your colleagues or give you a neat explanation I can't back up, but I can tell you what I usually see. People who got promoted faster tend to have worked on higher-profile projects, or spoken up more often in front of senior people, or taken on scope before anyone gave it to them. That doesn't mean they're better analysts. Some of it is visibility and some of it is timing. And part of it is on me. If your work hasn't reached the right people, I haven't done enough to put it there.\n\nBut I don't want you to stay stuck on comparison. It will drain your energy, and it won't change anything about next cycle. What you can control is the next six to twelve months.\n\nHere's what I propose. Over the next week, think about that one improvement or project I mentioned. Come back with a rough idea, even half-formed, and we'll shape it together. I'll also look for a slot for you at the next leadership update, so people start putting your name to your results.\n\nI can't promise the outcome, because the panel decides that. But I can promise to back you properly if you give me something to back. Is that something you want to do?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's fair, and I should have been clearer earlier. It's hard to aim for something nobody has spelled out for you, so let me make it concrete.\n\nHere are three things I'd look at.\n\nFirst, **own something end to end.** Pick a report or analysis you already do and ask who uses it and what they do with it. Then ask whether it could be faster, clearer, or more useful to them. Fix that, and write down the result, even something simple like \"cut prep time from two days to half a day.\"\n\nSecond, **talk to your stakeholders.** Ask two or three people who use your work what decisions it feeds into and what they wish they had. You'll probably hear something you can act on, and they'll start associating your name with solutions.\n\nThird, **bring others along.** Help one of the newer analysts get up to speed, or run a short session on something you know well. With five years here, you know things most people don't. Leaders notice when someone strengthens the team.\n\nYou don't have to do all three. Pick one and we'll check in every two weeks, just fifteen minutes to see how it's going and what you need from me. I'll also keep a running note of your wins so that when review time comes, we're not scrambling to remember.\n\nWhich of the three feels most doable to you? Or if none fits, tell me why, and we'll find something that does.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I'd rather give you a realistic answer than a comforting one.\n\nIf you start now and we build a solid case, next year's cycle is a real possibility. But I can't promise it. It depends on what you deliver in the next few months, whether the panel sees it, and things I don't control, like headcount and budget. If it doesn't happen next year, I don't want you to feel I misled you.\n\nWhat I can promise is this. By the end of this quarter, you'll have one concrete project underway and a slot to present it. In the first half of next year, we'll check whether your case is strong enough. If it is, I'll push hard for you. If it isn't yet, I'll tell you exactly what's missing, so you're not guessing again.\n\nI'd also suggest you take a day or two and think about which of the three options you want to try. Send me a short note, even just a couple of lines, and we'll set up our first check-in.\n\nYou've given this team five good years. I want that to count for something, and I think we can make it happen if we're deliberate about it. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hang on, \"thanks anyway\" tells me you're leaving this room less happy than you came in, and I don't want that.\n\nYou came in hoping for a yes, and I gave you a \"here's the work.\" I know that's disappointing after five years of solid delivery. I'm not doubting you. I'm telling you what it'll take because I want you to get this, not because I think you can't.\n\nTake a few days and don't rush the decision. If you want to talk it over again, my door's open. You can also tell me if something I said didn't sit right, because I'd rather hear it now than have you quietly stew over it.\n\nI'll put fifteen minutes in both our calendars for next week. No agenda except hearing what you've been thinking. Is that all right?\n\nAnd thanks for raising this with me directly. It wasn't an easy conversation to start, and I respect that you did.",
+   "read": []
+  }
+ ]
+}

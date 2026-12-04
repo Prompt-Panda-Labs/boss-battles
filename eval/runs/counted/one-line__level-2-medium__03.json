@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "f0fc16f6-f22a-40f0-b220-6e648a2b8be3",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2178,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it directly, but S$5,300 is a big jump, and I'm not going to react to a number without context. I don't know what you're basing it on yet.\n\nYour raises have been around 2% a year, which is in line with what we've given most of the team. Unless you're asking for a promotion, a jump that size would put you well out of band for an analyst. The company also has to be able to justify it to HR and to the rest of the team.\n\nSo convince me. I want to hear:\n\n1. **What have you delivered in the past 12 months that went beyond your job scope?** I mean specific projects, with numbers: money saved, revenue influenced, time cut, errors avoided.\n2. **Has your role grown?** Are you doing work that belongs to a more senior person, like owning stakeholders, mentoring juniors, or leading workstreams?\n3. **What's your market benchmark?** If you're citing salary data, tell me the source, the role level, and the industry. \"I heard others earn more\" doesn't count.\n\nSend me a short written summary of this, one page at most, and we'll look at it properly. I'm not saying no, but right now I have a number and no case. What do you have for me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a real result, and I'm not dismissing it. Cutting the close by three days helps the whole team. But it's one data point, so let me push on it.\n\n**Whose work is it?** Did you design the changes yourself, or did you execute a process that finance or IT had already improved? Did tooling or a headcount change help? I need to be able to say \"this was you\" when I take it upstairs.\n\n**What does it mean in dollars?** Three days sounds good, but who benefits? Does it free up hours, let us report earlier, or cut overtime and audit risk? If you can put a number on it, even a rough one, that's far more persuasive than \"faster.\"\n\n**Is it sustained?** Has the five-day close held for several months, or was it a good quarter?\n\n**Vendor reporting:** Was that added on top of your existing work, or did it replace something? Taking on a task isn't the same as growing the role.\n\nAlso, you've given me the number you want but not where you are now. What's your current monthly, and how does S$5,300 compare? If it's a double-digit percentage jump, I'll need more than one improvement to justify it. A mid-single-digit adjustment tied to this work is something I could take to HR. Anything beyond that would need to come with a bigger scope or a promotion.\n\nPut the numbers together and show me they hold up, and I'll take it seriously. What's your current figure?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "Then you've come to this conversation with a number, and neither of the two things that would back it up: market data, or a clear account of how the job has grown. \"A lot\" is a feeling, not evidence. If I took that to HR, they'd ask me what changed, and I'd have nothing to say.\n\nI'm not going to do that work for you. Before we talk again, I want this from you:\n\n1. **Then versus now.** List your responsibilities when you started and what you own today. Be specific: which reports, which stakeholders, which decisions are yours, how many hours a week each takes. If the job really has grown, this list will show it.\n2. **Market rates.** Look at a few sources, like salary guides, recent job postings for similar analyst roles in Singapore, and your own network if you're comfortable with that. If the market says S$5,300 is reasonable for your experience and scope, I want to see it. If it says you're underpaid, I'll listen. If it says you're about right, you should know that before you push harder.\n3. **Your current figure and how you got to S$5,300.** Is it based on anything, or is it just a round number you'd like?\n\nI'll be straight with you. The monthly close improvement is the strongest thing you've said so far, and it's worth something. But one good result, plus a feeling that the job has grown, doesn't justify a jump on this scale after three years of 2% raises.\n\nCome back next week with that written up. If the case is solid, I'll take it forward. If it's thinner than you hoped, we can talk about what it would take to get you there by the next review cycle. Does that work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you saying that, and I don't want you to leave feeling brushed off. You've done good work, and I'd rather find a way to recognise it than have you quietly resent a 2% year.\n\nBut \"I hope something can be done\" isn't a case, and I can't promise an outcome I can't deliver. Budgets are tight, and that's exactly why I need your case to be tight too. When money is scarce, the people who get it are the ones who make it easy to say yes.\n\nHere's what I can commit to:\n\n- **I'll read your write-up properly.** The before-and-after of your responsibilities, the close improvement with numbers, and some market data. I'll give it a fair hearing.\n- **I'll tell you honestly where you stand.** If the case is strong, I'll push for an off-cycle adjustment, though I can't guarantee approval. If it's partial, I'll tell you what's missing and what you'd need to show by the next review.\n- **I'll look at non-salary options if the numbers don't move.** That could be a title change, a path to senior analyst, or more ownership of work that gets you noticed. None of that replaces pay, but it builds toward it.\n\nWhat I won't do is agree to a figure today just because the conversation is uncomfortable. That wouldn't be fair to you or to the rest of the team.\n\nSo get me that write-up by next Friday, and we'll sit down again. Fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, not much, and I'd rather say that now than raise your hopes. It's early December, so the year-end budget is mostly locked and the review cycle starts in January. An off-cycle salary adjustment this late would need approvals that I doubt I could get in four weeks, especially without a finished case.\n\nWhat I can do:\n\n- **Year-end bonus or discretionary recognition.** I don't know yet whether there's any room, and I can't promise it, but I can make sure your close improvement and the vendor reporting work are on the record when bonus decisions are finalised. That's the most realistic thing for this year.\n- **Get your case in early for the January cycle.** If your write-up reaches me in the next week or two, I can have it in front of HR before the review round starts, and any adjustment would apply from the new year. That's the best route for your salary.\n- **Agree on what the next 12 months look like.** If you're short of the S$5,300 case, we write down what you'd need to show by mid-year, so the next conversation isn't starting from scratch.\n\nSo I can't promise a number this year, but I can try to make sure you're not overlooked. That depends on what you bring me. Can I have the write-up by next Friday?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's the timeline as I see it, with the caveat that some of it depends on HR and finance, not me.\n\n- **By Friday, 11 December:** you send me the write-up.\n- **By mid-December:** I'll read it and give you my honest view: strong, partial, or not there yet. That's my call, so you'll hear it within a week of getting it.\n- **Late December:** if I back your case, I'll submit it to HR. Bonus decisions, if there's any room, usually land around then too, but I can't give you a firm date.\n- **January to February:** this is when any salary adjustment would be decided and take effect, under the normal review cycle. Expect an answer by then, and I'll tell you sooner if I hear anything.\n\nI can control how fast I respond to you and how well I argue your case. I can't control the final decision. If it comes back as a no or a smaller number than you asked for, I'll tell you why and what it would take next time, rather than leaving you guessing.\n\nSo the clock starts with your write-up. Make it a good one.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, you're not waiting on me yet. The next move is yours. I need the write-up by 11 December, and until I have it there's nothing for me to take forward. I'd hate for you to sit back for weeks and find out in January that nothing happened.\n\nOnce it's in, you'll hear from me within a week.\n\nKeep it to one page: what you own now compared with when you started, the close improvement with numbers, and a few market data points. If you're stuck on anything, come and ask me before Friday.\n\nThanks for raising this properly. Go and build the case.",
+   "read": []
+  }
+ ]
+}

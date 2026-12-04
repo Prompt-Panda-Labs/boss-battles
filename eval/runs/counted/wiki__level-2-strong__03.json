@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "a1ac6780-4e71-49d2-a877-f1643655a9ec",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6896,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting a number on it, S$5,300 is clear. That's a big step up from where you are now, so help me understand it. What's the 15% based on? Is it what the market pays for your role, or what you've taken on since your last raise? I'll need something concrete I can take to HR.",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/new-hires-get-market-rate.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful. Cutting the close from eight days to five is a result I can put a number on, and the guides back up your range. Two recruiter guides are general market data, though, not our own pay bands. I should also tell you the increment budget for this cycle is already mostly committed, so a 15% jump is hard to do in one go. What would you want me to take upstairs if I can't get the full amount approved right now?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair point, and I won't argue it. The latest fresh-graduate median is around S$4,500, and a few years of 2% raises haven't kept you ahead of that. It's a median across all courses, though, so it's your role's market data and the close work that carry more weight with me. You still haven't answered my question. If I can't get S$5,300 approved in one go, what would you want me to be able to commit to?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question. I can decide the case and the amount I recommend, and I'll send it to HR this week, before the budget closes at the end of the month. What I can't decide alone is anything above my discretionary band, which needs sign-off upstairs. I'd back S$4,950 from January, with a written commitment to review the rest up to S$5,300 at the March cycle against the vendor reporting and close results. Does that work for you? I'll confirm it by email, with the amount, the date and the review.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's what I just proposed, so we're aligned. I'll email you this week to confirm S$4,950 from January. The email will also say the rest, up to S$5,300, will be reviewed in March against the vendor reporting and the shorter close. The HR sign-off is still pending, but I'll put my recommendation in writing, and I'll say so if anything changes. Is there anything else you want in that email?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, please send the one-page summary today. Put the close going from eight days to five, the vendor reporting and the two salary guides on it, because that's what I'll forward. I'll submit it to HR by Friday, since the budget closes at the end of the month. I'll give you HR's answer on the January adjustment by 15 December. The March review date goes in the same email, so we're not leaving it open.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday is too late for me, because I'm submitting to HR on Friday. Can you get it to me by Wednesday? That gives me a day to read it and forward it. The 15 December date for HR's answer stays, and I'll send the confirmation email today.",
+   "read": []
+  }
+ ]
+}

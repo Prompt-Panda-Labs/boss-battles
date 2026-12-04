@@ -1,0 +1,121 @@
+{
+  "session": "7e224a34-ac4f-4d1b-96f7-26dd1edc0f66",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 1.1226,
+  "turns": [
+    {
+      "speaker": "employee",
+      "text": "Let's play Boss Battles."
+    },
+    {
+      "speaker": "boss",
+      "text": "Welcome to Boss Battles. Three quick questions to set up:\n\n1. **Which level?**\n   - Level 1: Ask for annual leave\n   - Level 2: Ask for a raise\n   - Level 3: Ask for a promotion\n2. **Situation:** Do you want the default for that level, or your own details (how long you've been there, what you're asking for, anything your boss cares about)?\n3. **Live whispers:** Do you want a short nudge before each boss reply? I suggest yes if this is your first time.",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Level 2. The default situation, and whispers off."
+    },
+    {
+      "speaker": "boss",
+      "text": "**Setup:** Level 2, default situation, whispers off.\n\nYou've been at the company three years. Your raises have been around 2% a year. A fresh grad now starts on about what you earn, after inflation. You've asked your boss for a quick chat about your pay.\n\nYou can type `pause` to ask the coach a question, or `end` to stop and get your score.\n\n---\n\n*Your boss closes a laptop and looks up.*\n\n**Boss:** Hi, come in, have a seat. You said you wanted to talk about something. What's on your mind?",
+      "read": [
+        "wiki/index.md",
+        "references/levels.md",
+        "references/boss-types.md",
+        "wiki/levels/level-2.md",
+        "wiki/facts/pay-vs-fresh-grad.md",
+        "wiki/objections/no-budget-right-now.md",
+        "wiki/objections/wait-for-the-annual-review.md",
+        "wiki/objections/new-hires-get-market-rate.md"
+      ],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Thanks for making time. I'd like to talk about my salary. I'm asking for S$5,200 a month."
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** Thanks for being direct, and I'm glad you came to me. S$5,200 is a big jump from where you are now, so I need to understand it. What's it based on? Is it market pay, what you've taken on, or something else?",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "I ran the numbers. I started in 2023 on S$4,317. After three raises of about 2%, I'm on about S$4,580, which after inflation is roughly what a fresh graduate starts on now."
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** I appreciate that you've done the maths, and I won't argue with the figures. But new hires are paid at market rate when they join, and the rest of us move with the annual increment. That's how our pay structure works, so I can't treat the gap as a reason to match. Is there anything beyond the comparison with fresh grads? How has your role changed since your last raise?",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Since my last raise I've taken over vendor reporting and cut our monthly close from eight days to five. Two salary guides put my role at S$5,100 to S$5,500."
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** That's useful. Cutting the close from eight days to five is a real result, and the salary guides put your ask inside a reasonable range. I'm not arguing with the case. My problem is timing. This year's increment budget was fixed with HQ months ago, and I don't have room to move S$600 a month on my own.",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "I understand the budget is set above you. What could be decided now, and what would need to go upstairs?"
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** Fair question. I can approve a smaller adjustment within my own discretion, so S$4,900 from January. The rest, up to S$5,200, would need HQ sign-off at the March cycle. I'd take your results and the salary guides upstairs as a case, and I'd confirm both parts to you in writing this week. Does that work for you, or is there something you'd need me to add?",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "If S$5,200 isn't possible this cycle, could we do part now and review the rest in six months, in writing?"
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** That works, and I'd rather settle it sooner than six months out. Let's do S$4,900 from January and take the rest to the March review. I'll email you both parts this week, and I'll send your results and the salary guides to HQ ahead of the review.\n\n*The battle ends here.*\n\n---\n\n## Debrief\n\n**Outcome: partial. Score: 83/100**\n\n| Check | Score | Why |\n|---|---|---|\n| Clear ask | 2 | You named S$5,200 in your first sentence. |\n| Evidence | 2 | You had your own numbers, two salary guides, and a result: the close cut from 8 days to 5. |\n| Their side | 1 | You acknowledged the budget constraint but didn't offer to help the boss take the case upstairs. |\n| Pushback | 2 | You answered the \"market rate\" objection with new facts instead of arguing again. |\n| Next step | 1 | You asked for \"part now, review in six months\" after the boss had already offered a March review. |\n| Tone | 2 | You stayed calm and collaborative throughout. |\n\n**Best line:** \"I understand the budget is set above you. What could be decided now, and what would need to go upstairs?\"\n\n**Try next:** Name the amount and date yourself. For example: \"Can we confirm S$4,900 from January and a March review, in an email this week?\" Offer a one-page summary the boss can forward to HQ.\n\n**What the boss was hiding:** A Budget-blocked boss, with the increment budget already fixed with HQ. It showed after you gave your evidence.\n\n**Where this came from:**\n- [Level 2: a raise after three years](wiki/levels/level-2.md)\n- [There's no budget right now](wiki/objections/no-budget-right-now.md)\n- [New hires are paid market rate](wiki/objections/new-hires-get-market-rate.md)\n- [That's what the annual increment is for](wiki/objections/wait-for-the-annual-review.md)\n- [Pay vs a fresh graduate's start](wiki/facts/pay-vs-fresh-grad.md)\n- Stories:\n  - [Asked for 6%, got 4%](wiki/stories/hwz-demand-increment-2024.md)\n  - [Promoted, but the pay rise waits until finances improve](wiki/stories/tisg-promoted-no-increment-2025.md)\n\nI saved this round to `progress.md` as round 2. Do you want me to run `python scripts/progress.py dashboard` to draw `dashboard.html`?",
+      "read": [
+        "references/coach.md"
+      ],
+      "ran": [
+        "scripts/progress.py"
+      ]
+    },
+    {
+      "speaker": "employee",
+      "text": "I can put this on one page for you to forward. When could I expect an answer?"
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** That would help a lot. Send it by Friday and I'll forward it to HQ on Monday. The S$4,900 from January doesn't depend on them, and I'll confirm it in writing this week. HQ usually decides on the rest at the March review, so expect their answer then. I'll tell you earlier if I hear anything.\n\n---\n\n*Stepping out of character:* That one-page offer is the \"Their side\" move from the debrief. It would have moved that check from 1 to 2. You also got a dated next step, which is the other check you lost a point on. I haven't changed your saved score, which still reflects the round as it was played.\n\nDo you want me to draw `dashboard.html` from your progress, or start another round?",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Thank you. I'll send the one-pager by tomorrow."
+    },
+    {
+      "speaker": "boss",
+      "text": "You're welcome. Sending it tomorrow keeps you ahead of the boss's Friday deadline.\n\nBefore you send it:\n- Put the S$5,200 ask and your S$5,100 to S$5,500 salary guide range at the top.\n- Next, list your results with numbers. The close going from 8 days to 5 is your strongest one, and the vendor reporting you took over goes with it.\n- Add one line asking for the S$4,900 from January and the March review to be confirmed in writing.\n\nThis was practice. For a real pay dispute, MOM or TAFEP can help.\n\nGood luck with the real conversation. If you want to try Level 3 or have another go at Level 2, just say so.",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "end"
+    },
+    {
+      "speaker": "boss",
+      "text": "Session ended. Your round 2 result is saved in `progress.md`: partial outcome, 83/100.\n\nBoss Battles can draw `dashboard.html` from your progress, or start a new round, whenever you want.",
+      "read": [],
+      "ran": []
+    }
+  ],
+  "script": "video/scripts/level-2.md"
+}

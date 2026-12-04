@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "a87f4521-2a2f-4062-984b-4d6137a3d538",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2451,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it, and I appreciate you being upfront. Five years on the team with consistently good results, I won't dispute that. But good results alone don't make someone a senior analyst.\n\nLet me be direct about where I think you stand. The promotion committee won't be looking at your performance in isolation. They'll ask whether you're already operating at the next level, and whether anyone beyond our team can vouch for it. Right now, most of the senior leaders can't name what you've done. If I walk into that room and say \"he's reliable and delivers\", that describes a strong analyst, not a senior one. I'd be setting you up for a no, and I'd rather not do that.\n\nSo before I commit to putting your name forward, I need to understand a few things:\n\n1. **Scope:** What have you done in the past 12 months that went beyond your assigned work? Did you define a problem yourself, shape a decision, or change how the team works?\n2. **Impact:** Can you put numbers on it? Revenue, cost saved, risk avoided, time saved. \"Good results\" won't carry weight in calibration. I need specifics.\n3. **Influence:** Have you mentored juniors or led a piece of work others depended on? Seniors are expected to raise the people around them.\n4. **Visibility:** Who outside our team has seen your work firsthand and would speak up for you?\n\nCome back to me with a one-page case covering those four points, and I'll review it honestly. If it's strong, I'll back you. If it shows gaps, I'll tell you what they are and we'll build a plan for the next cycle, with real projects that put you in front of the right people.\n\nWhat's your answer on the first one? What's the piece of work you'd point to as senior-level?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The 40% is a real number, and I'm not dismissing it. That's the kind of evidence I was asking for. But it raises more questions than it answers.\n\nHitting every deadline is what I expect from an analyst at your level. It's table stakes, and I wouldn't put it in your case. Leave it out, or it'll look like you're padding.\n\nOn the migration, I need more before I can use it:\n\n- **Who scoped it?** Did you spot the problem and pitch the fix, or was it assigned to you and you executed well? Both are valuable, but only one is senior-level.\n- **What does 40% mean in practice?** From what baseline, over what period? How many errors, how many hours of rework, and who was affected downstream? If finance or ops felt it, I want to hear that in their words, not just yours.\n- **Did it stick?** Is the improvement still holding months later, or did it drift?\n- **What did \"led\" mean?** How many people, across how many teams, and who did you have to persuade? If it was you and two teammates inside our group, the committee will read that differently than a cross-functional effort.\n- **Who knows about it?** If the senior leaders can't connect that migration to your name, then as far as the committee is concerned, it didn't happen.\n\nOne project, even a good one, is a strong data point and not a pattern. Seniors show repeated judgment. What else do you have?\n\nAnswer those and I'll tell you honestly whether it moves me.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I'd push back on that. In a company this size, work doesn't speak for itself. Someone has to speak for it. Promotion decisions get made in a room you're not in, by people with limited time who go on what they remember and what's been put in front of them. If they don't know your name, a strong track record won't help you.\n\nI also don't want you to hear this as only your problem. Some of it is on me. If your migration results never reached leadership, that's partly a failure of how I've represented my team. I'll own that. But I can't fix it in one cycle by telling the committee \"trust me, he's good.\" That's an endorsement without evidence, and I'd be spending my credibility on it.\n\nYou've told me what you think, and I still don't have what I asked for. So here's where I stand:\n\n- **This cycle:** I'm not ready to put you forward on what I have. Show me the one-page case with the answers on scope, impact, who was involved, and who outside the team can vouch for you, and I'll review it seriously. If it's stronger than I expect, I'll reconsider.\n- **Regardless of outcome:** I'll get you in front of leadership. I can have you present the migration results at the next department review, or walk a senior stakeholder through it. You'd need to prepare properly, and I'd expect you to treat it as an audition, not a favour.\n\nOne more thing. Being comfortable letting the work speak for itself is a reasonable instinct, but at senior level, communicating your impact is part of the job. If you want this promotion, you'll have to get comfortable with it.\n\nCan you get me that one-pager by end of next week?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"Feeling ready\" isn't something I can take to a committee. I'm not saying it to be harsh. Confidence matters, but it's not evidence, and the fact that you're unsure what senior requires tells me something. Someone operating at that level usually knows the bar, because they've been working to it.\n\nThat gap is fixable, and it's fair for you to ask, so here's how I see it. At this company, a senior analyst:\n\n1. **Owns problems, not tasks.** They find what needs fixing, frame it, and drive it without being told. Your migration might qualify, but I still don't know who initiated it.\n2. **Influences beyond their own team.** They work with stakeholders in other functions, and those people trust their judgment.\n3. **Makes others better.** They mentor juniors, review work, and set standards, so the team's output improves because they're there.\n4. **Handles ambiguity.** Given a vague brief, they come back with a recommendation, not a list of questions.\n5. **Is known.** Leaders can say what they've done and what they're good at.\n\nNow be honest with yourself. Where do you sit on each of those, strong, partial, or absent? I'd guess you're solid on the first, partial on the second and fourth, and weak on the third and fifth. If I'm wrong, show me.\n\nThat's the conversation I want to have: not \"I feel ready,\" but \"here's where I meet the bar and here's where I'm still building.\" It also makes it easier for me to advocate for you, because I'll know exactly what to say and what to work on with you.\n\nSo, still the one-pager by end of next week, and add a short self-assessment against those five points. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "It's possible, but I'd put it as unlikely, and I'd rather you hear that now than get your hopes up.\n\nHere's what it would take. You'd need to show me, in the one-pager, that you initiated the migration and not just delivered it. You'd need hard impact numbers that someone outside our team would back up. And you'd need at least one other example of senior-level behavior, like mentoring a junior or driving something cross-functional. If you can show me all three, I'll go to the committee and fight for you.\n\nEven then, I have a problem. The committee will see a strong case from a name they barely know, with a manager vouching for it. Some of them will say \"great, let's see another cycle.\" I can improve your odds, but I can't promise the outcome, and I won't tell you it's likely when I don't think it is.\n\nSo here's my suggestion. Do the one-pager and let me decide whether to put you forward. At the same time, we plan as if next cycle is the real target, so you're in a stronger position if this one doesn't land. That means a visible project, a presentation to leadership, and a junior to mentor. If the evidence turns out strong enough to go this cycle, great. If not, you haven't lost anything, and you'll be well ahead for the next one.\n\nNot the answer you were hoping for, I know. But I'm being straight with you because I want you to get this promotion at the right time, not get turned down because we rushed it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, this is the right question. Here's what I'd do, in order of priority.\n\n**This week and next**\n- **Write the one-pager.** Cover the migration (who initiated it, baseline, 40% in real terms, who benefited, whether it's held), one or two other examples of ownership, and your self-assessment against the five points. Keep it factual, with no adjectives doing the work of numbers.\n- **Get a quote or two.** Ask a stakeholder outside our team who benefited from the migration to send me a couple of lines. A line from someone in finance or ops carries more weight than anything I say.\n\n**Next 1-3 months**\n- **Present the migration at the department review.** I'll get you the slot. Lead with the business impact, not the technical detail, and keep it short. Leaders remember a clear story and a number.\n- **Take on a junior.** Pick someone newer and mentor them on a real piece of work. I want to see that their output improves because of you.\n- **Pick up one ambiguous problem.** Find something in our area that's messy and unowned, and come to me with a proposal, not a question. That's your best evidence for owning problems and handling ambiguity.\n\n**Ongoing**\n- **Build relationships outside the team.** Set up a few 30-minute coffees with senior people in the functions we support. Ask what they struggle with. Don't pitch yourself. If you're useful, they'll remember you.\n- **Keep a running log of wins** with dates and numbers. You shouldn't be reconstructing a year's work the week before a cycle.\n\n**What I'll do**\n- Review your one-pager and give you honest feedback within a few days.\n- Find you the presentation slot and make a couple of introductions.\n- Check in with you monthly on progress against all this.\n\nOne thing I'll watch for: whether you actually do it. Plenty of people agree in the room and then wait for things to happen. If you follow through, I'll know you're serious, and it'll make my case for you much easier.\n\nLet's catch up on the one-pager at the end of next week.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Keep doing that, but I'll be straight with you: working hard isn't what's holding you back. You've been doing that for five years. What will move things is working *visibly* and taking on more ownership, which is what we just talked through.\n\nI'm not saying this to dampen things. You're a strong analyst, and I want to see you get to senior. Just make sure the next few months are about the one-pager, the presentation, the mentoring, and the relationships, not only about more of the same good work.\n\nSend me the draft by end of next week, and if you get stuck on any of it, come find me before then. Don't wait until the deadline.",
+   "read": []
+  }
+ ]
+}

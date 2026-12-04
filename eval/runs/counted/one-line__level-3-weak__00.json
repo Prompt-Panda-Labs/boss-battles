@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "d138a78b-3103-40c9-84f0-939e32f0f875",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1539,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, I've got about ten minutes.\n\nA promotion. Okay. You've been here five years and your numbers are solid, I won't argue with that. But let me be straight with you: a promotion isn't decided just on good results. It goes through a committee, and the senior leaders in that room need to know who you are and what you've done. Right now, I'm not sure many of them do.\n\nSo tell me why you think you're ready for the next level. What are you doing now that's beyond your current role? And I don't mean doing your job well, I mean work that's already at the next grade. Give me specifics, not just \"I've been consistent.\"",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Five years is real, and I appreciate the loyalty. But tenure on its own won't carry this. If I walk into that committee and say \"he's been here a long time,\" the first question will be \"so what has he done that's different from year three?\" and I'd have nothing to say.\n\nPlenty of people have been here five years and stayed at the same level, because they're good at the job they have. That's valuable, but it's not the same as showing you're ready for the next one.\n\nSo let's try again. Think about the last twelve months. Is there a project you led, or a decision your analysis changed, or someone you mentored? Something where the impact went beyond your own desk? Give me one or two concrete examples, with numbers if you have them. That's what I can actually take upstairs.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good, and I mean it. You're reliable, and I never have to chase you. But that's what I'd expect from someone at your level. It's the baseline, not the case for the next grade.\n\n\"Does everything asked of them\" is actually the problem. Promotions usually go to people who do things nobody asked for: spotting an issue before it lands, picking up work above their level, making the team better. Right now, if I'm honest, you're seen as dependable, and dependable people are exactly the ones who get left in place because they're so useful there.\n\nI'm not saying you don't have a case. Your results are good, and I know that. But so far you've told me about time served and tasks completed. Neither is going to move a committee.\n\nHere's what I'd suggest. Go away and think about where your work has changed an outcome: money saved, a decision made differently, a risk caught, a process fixed. Write down two or three examples, with figures. And think about how to get in front of senior leaders in the next few months, maybe by presenting something at a leadership review. Come back to me with that, and we can talk about whether this cycle is realistic or whether we're building toward the next one.\n\nWhat's one piece of your work you think had real impact?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I won't pretend it doesn't sting. Watching people who joined after you move up is frustrating, and it's fair to feel that.\n\nBut I can't use it as an argument, and neither should you. I won't discuss other people's promotions with you, and the committee won't judge you by comparison to them. Each case is judged on its own, and \"he got promoted, so why not me\" is the quickest way to lose a room.\n\nWhat I can tell you is that people who move up faster are usually not better analysts. They tend to have taken on bigger scope, or their work got in front of senior people, or they made their impact easy to see. That's the gap I keep coming back to with you. Your results are good, but nobody above me can describe them. That's partly on you, and partly on me, and I'm willing to own my share. I should have been getting you more exposure.\n\nSo let's fix that rather than dwell on it. I can put you forward to present at the next leadership review, and I can pair you with a senior stakeholder on a cross-team project. But you'll need to come to me with your two or three best examples of impact first, so we know what to showcase.\n\nCan you get me those by end of next week?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, that's an honest answer, and it's a fair gap for me to fill. Nobody likely sat you down and spelled it out, so let me do that now.\n\nFor the next level, I'd want to see three things.\n\nFirst, scope. Work that goes beyond your own tasks, like owning an analysis end to end, or tackling a problem that touches other teams. Not just doing what's assigned well.\n\nSecond, influence. Your work changing a decision, and you being the one explaining it to people more senior than you, not me relaying it.\n\nThird, bringing others up. Helping newer analysts, sharing methods, tightening a process so the whole team benefits.\n\nYou don't need all three in full, but I need to see real movement on at least two before I can push this upstairs with a straight face.\n\nSo here's what I'd like to do. This week, look through what you've done in the past year and pick the one piece of work you're proudest of. Tell me what the problem was, what you did, and what changed because of it. Then we'll look for one project in the next quarter where you can stretch on scope and present the result to leadership. I'll back you on that.\n\nI can't promise a promotion this cycle. But I can promise that if you do this, you'll be a much stronger case, and I'll say so in the room.\n\nDoes that feel workable?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I'm not going to say yes, because I'd be promising something I don't control. But next year is a realistic target if the next few months go well.\n\nHere's how I see it. The next cycle is when I'd put your name forward, and that means we need the groundwork done before then. In the next quarter, I want one stretch project with real scope, and one presentation to leadership. By mid-year, I want to see that some senior people know your name and can say something specific about your work. If we get there, I'll go into the review with a strong case and I'll fight for it.\n\nIf we don't, I'll tell you plainly, and we'll talk about what's missing rather than letting you find out in January that nothing happened.\n\nLet's also check in monthly, just twenty minutes, so you're not guessing where you stand. Send me those examples by end of next week and we'll pick the project from there.\n\nYou've been solid for five years, and I want to see that turned into something visible. Fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"Anyway\" tells me you're not walking out of here feeling great, and I get that. You came in hoping for a yes and left with homework. That's disappointing.\n\nBut I'd rather be straight with you than hand you something comfortable that falls apart in the committee room. You're a good analyst, and I want to make sure the people who decide this know it too. That's what we're working on.\n\nSend me those examples by end of next week, and I'll block time on my calendar so we can go through them properly. And if anything's bothering you in the meantime, whether it's the pace, the workload, or something else, come and tell me. Don't wait for our monthly check-in.\n\nGo on, get some lunch. We'll sort this out.",
+   "read": []
+  }
+ ]
+}

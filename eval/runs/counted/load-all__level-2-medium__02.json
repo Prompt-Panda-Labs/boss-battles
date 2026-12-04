@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "ffeb3806-366d-4b14-b0c3-0fa36cf9febc",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1935,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in. S$5,300 is a meaningful step up from where you are now, so I need to understand it. What's that number based on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful, and cutting the close from eight days to five is a real result. But it doesn't tell me why S$5,300 is the right figure. What are people in comparable analyst roles being paid, and where is that data from?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I don't doubt the job has grown, and the vendor reporting and the faster close are things I can point to. But without market figures, I can't take S$5,300 to HR and defend it. If you can bring me a few comparable roles or a salary benchmark, I'd have something to work with. How soon could you do that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that, and yes, budgets are tight, but hoping isn't something I can take upstairs. What would help is a number I can defend. The salary planning for next year closes in March, so if you bring me market data and a short list of what you've taken on since your last raise, I can put your case forward in that round. Can you get that to me in the next couple of weeks?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not a raise this year, I'm afraid. The budget for this year is already committed, and I can't justify an off-cycle increase without market data behind it. What I can do is commit to a proper review in the March cycle. I'll write down what we've discussed (the vendor reporting and the faster close) and what I need from you, and I'll send it to you this week so it's on record. Does that work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Decisions from the March cycle usually come back by the end of April, and any increase would take effect from 1 April. Here's what I'd suggest. You send me the market data by mid-January, I put your case in before the March deadline, and I'll tell you where it stands once HR has had a first look. I'll send the written summary by Friday so we're working from the same page.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just so we're clear, I'll send the summary by Friday, but the next step is yours: I need the market data by mid-January, or there's nothing for me to take into the March round. Send it to me whenever you have it, and sooner is better.",
+   "read": []
+  }
+ ]
+}

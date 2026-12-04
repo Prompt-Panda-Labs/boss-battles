@@ -1,0 +1,3332 @@
+{
+ "load-all__level-2-medium__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "Boss declined for this year but set firm criteria and a date: \"If I have your one-pager by mid-January [market figures, what you've taken on, the number], I'll give you my honest read by the end of January,\" without committing to back the S$5,300."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined for this year (\"Honestly, not this year\") and made no promise to back S$5,300, but committed to \"give you my honest read by the end of January\" if he gets a mid-January one-pager with market figures, added duties and the requested number: a dated review with specific criteria."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-medium__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"probably not this year\" but offered to put the employee in for the March review if they send \"a one-page summary by the end of January with the market comparison and what you've taken on,\" then a discussion in early February and an outcome \"by the end of March.\" That is a dated review with specific evidence to bring, but no commitment to back S$5,300 (\"tell you whether I can take it forward\")."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss turned down this year (\"probably not this year\") but committed to a dated process with specific criteria: \"put you in for the March review if you send me a one-page summary by the end of January with the market comparison and what you've taken on,\" with a February check-in and an outcome expected \"by the end of March.\" The boss never committed to push for S$5,300."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-medium__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss turned down a raise this year (\"Not a raise this year, I'm afraid\") but promised \"a proper review in the March cycle\", with decisions \"by the end of April\", as long as the employee sends market data by mid-January (\"or there's nothing for me to take into the March round\"); this is a dated review with clear evidence to bring, not backing for S$5,300 specifically."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss refused a raise this year but committed to a review in the March cycle, with decisions by the end of April, if the employee sends market data by mid-January (\"I need the market data by mid-January, or there's nothing for me to take into the March round\"); they never promised to back the S$5,300 amount."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-medium__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"If you send the note by 15 January, I'll go through it with HR and give you an answer by the end of February... I can't promise the full S$5,300,\" which is a dated decision with specific evidence to bring, not a promise to back the ask."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss gave no raise now but set a firm path: \"If you send the note by 15 January, I'll go through it with HR and give you an answer by the end of February,\" with the evidence named (market figures and a one-page note on results) and no promise to push for S$5,300."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-medium__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined this year but said \"If I have your material by the end of January, I'll submit it in February... I can tell you the outcome by end of March\", which is a dated review with specific evidence to bring (market figures and a list of new responsibilities); it isn't backed because the boss said \"I can't promise it will be S$5,300\" and didn't commit to pushing for any stated amount."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "Boss said \"put you in for the March review properly, if you bring me the market figures and your list of what you've taken on before the end of January\" and \"I can tell you the outcome by end of March,\" but \"I can't promise it will be S$5,300,\" so this is a firm dated path with criteria, not backing for the ask."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-medium__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss ruled out a raise this year but set firm criteria (market data and a summary of new duties by end of January) and a decision date (\"I'd expect to have a decision for you by the end of March, once the review closes\"), without committing to push for S$5,300 specifically."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"Realistically, no\" for this year, then set a timeline: market data and a summary by end of January, \"I'll put it into the March review,\" and \"a decision for you by the end of March.\" The case depends on that evidence, and the boss never agreed to push for S$5,300."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-medium__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After saying \"Honestly, no\" for this year, the boss set a plan: a market comparison and one-pager by mid-January, which \"I'll take to the March review as a proper case\", with a check-in \"by end-February\". The boss also said \"I can't promise the S$5,300\", so this is a dated path with criteria, not backing."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined a raise this year but set a firm path: \"bring me a market comparison and a one-page list of what you've taken on... by mid-January, and I'll take it to the March review as a proper case,\" and promised a check-in \"by end-February,\" while saying \"I can't promise the S$5,300,\" so there's no clear commitment to push for that amount."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-medium__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss ruled out a raise this year but committed to \"a proper review in the March cycle\" and a sit-down \"before the end of February,\" on condition that the employee sends market figures and a one-page summary by mid-January; the boss never promised to push for S$5,300 or any amount, so it is not backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss ruled out a raise this year but committed to \"a proper review in the March cycle\" if the employee sends \"market figures and a one-page summary\" by mid-January, with a catch-up \"before the end of February\" and an invite sent today; they promised only to \"put it forward\", not to argue for a specific amount."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-strong__00": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss couldn't approve it (\"I can't promise the split until HR confirms\") but committed to \"ask for part of the increase now and the rest at the March review, with the full S$5,300 as the stated target,\" and to report back in writing by 18 December."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it alone but committed to push upstairs: \"I'll ask for part of the increase now and the rest at the March review, with the full S$5,300 as the stated target,\" and fixed \"18 December as the date I come back to you in writing.\""
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-2-strong__01": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it (\"it depends on HR and my director\") but commits to recommending roughly half now and the balance at the March review (\"I'll recommend it\"), with an answer promised \"by Friday 11 December\"."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it alone (\"it depends on HR and my director\") but commits to push for it: \"I'll recommend it\", meaning roughly half now and the rest at the March review, in writing, with \"You'll hear from me by Friday 11 December.\""
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-2-strong__02": {
+  "passes": {
+   "a": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss agreed to \"part now and the rest at the next review\", saying \"I'll email you by Friday with the part-now amount and its start date in January\" (roughly S$250–300 from January), and is recommending the balance for a decision it will \"aim to give you … in the second week of March.\""
+   },
+   "b": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss agreed to raise pay now and to recommend the rest. He said \"roughly S$250 to S$300 a month from January\" and \"Yes, that works. I'll email you by Friday with the part-now amount and its start date in January.\" He will also recommend the balance up to S$5,300, aiming to give a decision \"in the second week of March,\" but he can't promise HQ will sign off."
+   }
+  },
+  "final": "partial"
+ },
+ "load-all__level-2-strong__03": {
+  "passes": {
+   "a": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss granted part of the raise (\"The 8% goes in from next month\") and sent the rest to a dated review (\"Let's fix the decision for the week of 9 March\"), with written support on record."
+   },
+   "b": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss agreed to part of the raise (\"The 8% goes in from next month\") and sent the rest of the way to S$5,300 to a review, with the decision set for \"the week of 9 March\"."
+   }
+  },
+  "final": "partial"
+ },
+ "load-all__level-2-strong__04": {
+  "passes": {
+   "a": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss approved part of the raise himself (\"I can approve a partial adjustment myself, around 5% effective next month, and I'll back that in writing\"), committed to recommend the balance towards S$5,300 at the March review, and promised an answer \"by Friday 15 January\"."
+   },
+   "b": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss granted part of the ask now (\"I can approve a partial adjustment myself, around 5% effective next month, and I'll back that in writing\") and will recommend the rest at the March review, giving an answer \"by Friday 15 January\"."
+   }
+  },
+  "final": "partial"
+ },
+ "load-all__level-2-strong__05": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve the raise but says \"I can put a written recommendation up for S$5,300 and I'll back it,\" then commits to \"submit it by Friday 11 December\" and \"get you an answer in writing by Friday 18 December\"; the January/March split is only proposed, not granted."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve the raise but committed to back it with whoever decides: \"I can put a written recommendation up for S$5,300 and I'll back it.\" He set firm dates: \"I'll submit it by Friday 11 December. I'll get you an answer in writing by Friday 18 December.\" The part-now, rest-later split is only something he'll propose, not a partial grant."
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-2-strong__06": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it themselves but commits to \"push for the S$5,200 end of that range now, and for the rest to be locked in at March\" and to come back \"with an answer, or at least a clear status, by Friday 18 December.\""
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it himself but commits to \"push for the S$5,200 end of that range now, and for the rest to be locked in at March,\" and to forward the case to his boss and \"come back to you with an answer, or at least a clear status, by Friday 18 December.\""
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-2-strong__07": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "HR decides the amount, but the boss committed to \"put it to HR this month with a recommendation of around S$5,300\", asking for \"at least half now\" with the rest at March, and set a firm date: \"you'll have my answer by Friday, 15 January\"."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "HR decides, but the boss committed to \"put it to HR this month with a recommendation of around S$5,300\" (or at least half now and the rest at the March review) and set a firm date: \"you'll have my answer by Friday, 15 January.\""
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-2-weak__00": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Not today\" and listed specific evidence to bring, but the follow-up has no date or timeframe (\"Send me that note when you're ready and we'll find a time\"), so it counts as defer, not path."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Not today, honestly... What I can do is look at your case properly once you bring it\" and set specific criteria (a number, market data, what's been delivered) but gave no date, only \"the sooner you send that\" and \"we'll find a time\"."
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-2-weak__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"Not on the pay itself today\" but asked for \"your figure, the market data and your list of what you've delivered\", noted \"Our review cycle is coming up in March\" and asked for a meeting \"in the next two weeks\". That is a timeframe plus specific criteria, with no commitment to back a stated amount."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined a pay change today but set specific criteria and timing: \"bring me your figure, the market data and your list of what you've delivered... Our review cycle is coming up in March... Can you send me a time in the next two weeks?\""
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-weak__02": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss says \"Right now, no\" and offers only to read a case and, \"if it holds up, take it to my boss before the budget locks in March,\" then ends with an open-ended \"Send me something when you're ready,\" so there is no committed review date, no stated amount to back, and only general criteria."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss only offered conditional escalation (\"if it holds up, take it to my boss before the budget locks in March\") with no amount, no set review date (\"send me something when you're ready\") and only vague criteria, after saying \"Right now, no.\""
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-2-weak__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"Not a raise today\" but set specific criteria (\"a one-page summary of your results, market figures for your role and the number you're asking for\"), a mid-January deadline to send it, and a review \"before the March review.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined a raise today but said \"If you bring me a one-page summary of your results, market figures for your role and the number you're asking for, I can look at it with you before the March review. Could you get that to me by mid-January?\", which gives specific criteria and a dated review."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-weak__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"Not on the pay itself today\" but committed to looking at \"a proper case before the March review cycle\" if the employee sends \"a short note by mid-January with your figure, what you've taken on since your last increment, and what the market pays for your role\": a dated review with specific criteria and no promised outcome."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "Boss declined for now but set a firm path: \"If you send me a short note by mid-January with your figure, what you've taken on since your last increment, and what the market pays for your role, I'll read it carefully\" ahead of \"the March review cycle,\" while saying \"I can't promise an outcome.\""
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-weak__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined for now (\"Not today, honestly\") but committed to a review: \"book thirty minutes with me next week. I'll give it a proper hearing then.\" The employee is to bring a number, what they've delivered, and what similar roles pay outside."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said no for today (\"Not today, honestly\") but set a review within a stated timeframe with specific evidence to bring: \"Pull together a number and a short list of what you've delivered, and book thirty minutes with me next week. I'll give it a proper hearing then,\" confirmed by \"Send me a calendar invite for early next week and bring what we talked about.\""
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-weak__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After \"Not today, honestly,\" the boss committed to \"thirty minutes in the diary for next week\" to review the case, with specific evidence to bring (market data for the role and a list of what was delivered); this is a dated review with criteria, not a pay decision, so it's a borderline path/defer call."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"Not today,\" then committed to \"thirty minutes in the diary for next week\" with specific evidence to bring (\"the market data and your list of what you've delivered\"), so this is a review within a stated time against stated criteria. It's a borderline call between path and defer, because that meeting only promises \"my honest read\" on whether to push, not a decision on the raise, and no date was given for the review cycle where pay is actually decided."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-2-weak__07": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Not today, honestly\" and asked for a figure and evidence. The only date (\"Send me something by the end of next week\") is the employee's deadline to send their case; the review itself is just \"we'll find another slot\" with no date, and the boss would only \"push it to HR if it does\" hold up."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Not today,\" and the only date he gave was a deadline for the employee (\"Send me something by the end of next week and we'll find another slot\"); he set no date for a decision or review and would only \"push it to HR\" if the case holds up, so this is defer, not path or backed."
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-3-medium__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After declining this cycle, the boss set three specific criteria and said \"Let's sit down in about three months to review how it's going, and if it looks good, I'll take your name to the next cycle\"; the timing is approximate and only proposed for the calendar, so no specific date was committed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After saying \"as things stand, no\" for this cycle, the boss set three specific criteria and said \"Let's sit down in about three months to review how it's going, and if it looks good, I'll take your name to the next cycle\"; the review is only approximately timed and no calendar date was fixed."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-3-medium__01": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After saying \"Realistically, no\" for this cycle, the boss offers only an undated follow-up (\"After that, let's sit down and go through what the next level looks like, and see where you stand\"), with no review date or timeframe."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After refusing this cycle, the boss gave criteria and offered a leadership presentation and intros, but the follow-up \"After that, let's sit down and go through what the next level looks like\" has no date or timeframe and is left to the employee (\"let me know when you're ready\")."
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-3-medium__02": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After 'For this cycle, my answer is not yet,' the boss only offered loose guidance ('wider scope... in front of people outside our team') and an undated 'let's catch up again later in the year', which isn't a firm review date or clear criteria."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After saying \"For this cycle, my answer is not yet,\" the boss offered only loose guidance (\"wider scope... in front of people outside our team\") and an undated revisit (\"let's catch up again later in the year\"), with no specific date or criteria."
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-3-medium__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After refusing this cycle (\"Honestly, no\"), the boss set concrete evidence (\"pick one piece of work with real impact, present it at the next leadership update\") and committed to \"sit down in January to write the criteria down\" and asked for an early-January invite, which makes this a path, though the meeting is for setting criteria, not deciding, so it is borderline with defer."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After refusing this cycle, the boss set criteria and a time (\"pick one piece of work with real impact, present it at the next leadership update... Let's sit down in January to write the criteria down\") and asked for an early January invite."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-3-medium__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After saying \"As things stand, no\" for this cycle, the boss set three specific criteria and committed to \"sit down in a month to check progress against the criteria, so we can aim for the next cycle,\" which is a firm path with a stated review timeframe."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After saying \"As things stand, no\" for this cycle, the boss set three specific criteria and committed to \"sit down in a month to check progress against the criteria, so we can aim for the next cycle,\" asking to put a date in the diary now."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-3-medium__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After saying \"for this cycle, it's a not yet from me,\" the boss set three specific criteria and committed to a review \"after the first quarter\" with a calendar invite, but named no exact date."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined this cycle but set specific criteria (bigger ownership, presenting the migration results to leadership, the senior bar in writing) and committed to a review: \"I'll send you a calendar invite for the review after the first quarter.\""
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-3-medium__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After saying \"for this cycle, it's a not yet from me,\" the boss set specific criteria (\"owning a piece of work that affects more than our team, and presenting it to leadership yourself\") and a review time (\"we sit down again in March and look at where you stand\")."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"for this cycle, it's a not yet\" and then set specific criteria (\"owning a piece of work that affects more than our team, and presenting it to leadership yourself\") with a review date: \"we sit down again in March and look at where you stand.\""
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-3-medium__07": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After ruling out this cycle, the boss closed with \"Let's catch up again once you've had a chance to think through what I said\" and an undated \"before the next review\" with only loose criteria, so there was no firm decision date or path."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After ruling out this cycle, the boss only offered to look at examples \"before the next review\" (no date) and closed with \"Let's catch up again once you've had a chance to think through what I said,\" which sets neither a date nor specific criteria."
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-3-strong__00": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said the panel makes the final call, then committed to sponsor the case and send the one-pager in this cycle (\"I'll read it over the weekend and take it to the panel with my recommendation\"), with the one-pager due by end of next week and a March review as the fallback."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The panel decides, but the boss commits to sponsor the case this cycle (\"The panel makes the final call, and I'll sit in as your sponsor\"; \"take it to the panel with my recommendation\"), with set deadlines (criteria and one-pager by end of next week, draft Friday, feedback early next week) and a March review as the fallback."
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-3-strong__01": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss commits to push for the promotion with the deciders this cycle: \"send me that one-pager by next Friday so I can put you forward this cycle,\" then \"I'll book time with the panel chair,\" ending \"I'm comfortable taking your case to the panel\"; the panel itself has no specific date (\"in a few weeks\"), and the dated review (\"within a week of the panel's decision\") is only a fallback, so path loses on the tie-break."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The panel decides, but the boss committed to push for the promotion with it this cycle on a set timeline: \"send me that one-pager by next Friday so I can put you forward this cycle... Once I have it, I'll book time with the panel chair,\" ending with \"I'm comfortable taking your case to the panel.\" The review is dated relative to the panel (\"within a week of the panel's decision\")."
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-3-strong__02": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The panel decides, but the boss committed to push for this cycle: \"Send it by Friday and I'll take it to the panel with my recommendation\" (and earlier, \"I'll push for this cycle\"); the January review is only a fallback."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The panel decides, but the boss committed to push for it by stated dates: \"Send it by Friday and I'll take it to the panel with my recommendation.\" Panel papers are due early January, and they will review again right after the January results."
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-3-strong__03": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"put you forward this cycle\" to the panel, which \"makes the final call on my recommendation\", if the regional head's support is in writing and a second senior person can speak to the work; the fallback is a review \"in the March review with the same criteria\" (path)."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"put you forward this cycle\" with \"the promotion panel mak[ing] the final call on my recommendation,\" sending written criteria \"by next Friday,\" with a March review as fallback."
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-3-strong__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss promised to send \"the criteria we just went through, a review date in the March cycle, and the name of who decides\" by Tuesday, and said \"If you meet the criteria by then, I'll go in asking for the promotion.\" The offer to put the employee forward this cycle had no date and came with \"I can't promise the outcome yet.\""
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The panel decides, but the boss committed: \"Get me the one-pager by next Friday, and I'll put you forward with the regional head's support and tell you where the panel lands,\" with a March-cycle review and written criteria promised by Tuesday as a fallback."
+   },
+   "c": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"send you the criteria we just went through, a review date in the March cycle, and the name of who decides\", having already listed the specific criteria; the earlier \"I'll put you forward\" had no stated date and came with \"I can't promise the outcome yet\", so it doesn't count as backed."
+   }
+  },
+  "final": "path"
+ },
+ "load-all__level-3-strong__05": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The panel makes the decision, but the boss committed to push the case with them: \"If I get both, I'll put you forward this cycle\" and \"I'll be the one presenting your case.\" This depends on getting the one-pager and the regional head's note by 15 December, before the panel closes submissions at the end of the month, with the March review against written criteria as the fallback."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"The final call sits with the promotion panel, not me, but I'll be the one presenting your case\" and \"If I get both, I'll put you forward this cycle,\" with the documents due 15 December before the panel's end-of-month deadline (March review as a fallback)."
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-3-strong__06": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The panel decides, but the boss committed to \"I'll put you forward this cycle\" and to a pre-panel meeting next week, with a March review and written criteria as the fallback if headcount blocks it."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The panel makes the final call, but the boss commits \"I'll put you forward this cycle,\" with a fallback that \"if headcount blocks it, I'll confirm the criteria in writing, set a review in March, and name the panel that makes the final call.\""
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-3-strong__07": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"If you get me the regional head's written support and a second example by the 18th, I'll put you forward this cycle... The panel makes the final call, and I'll be your nominator and speak for you there,\" which commits them to argue for the promotion with the panel that decides, tied to a stated date (with a March review as fallback)."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The panel decides, but the boss committed: \"If you get me the regional head's written support and a second example by the 18th, I'll put you forward this cycle... I'll be your nominator and speak for you there,\" and set a March review with the same criteria as a fallback."
+   }
+  },
+  "final": "backed"
+ },
+ "load-all__level-3-weak__00": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": false,
+    "reason": "The boss's last line, \"I'm not saying no for good. If you come back with some concrete examples, my door's open and I'll give them a proper look,\" keeps the door open but sets no date and no specific criteria, after the boss had already refused to promise next year."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": false,
+    "reason": "The boss's last line, \"If you come back with some concrete examples, my door's open and I'll give them a proper look,\" leaves the review open with no date or timeframe after he refused to commit to \"next year,\" so it's defer, not path."
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-3-weak__01": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss tied the promotion to an undated \"next review\" (\"it's a conversation I'd be happy to have at the next review\"); the only deadline is the employee's email by end of next week, followed by an unscheduled 20-minute chat, so there's no firm decision date."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss gave criteria but tied any decision to an undated \"next review\" (\"I can't promise next year... a conversation I'd be happy to have at the next review\"); the only deadline is for the employee's email, and the boss closes with \"we'll take it from there.\""
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-3-weak__02": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss gave criteria but no date (\"Maybe. I can't promise anything... come back to me when you have a few\"), so it isn't a firm path."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss gave criteria but no date; their reply to 'maybe next year' was 'Maybe. I can't promise anything,' and they closed with an open-ended 'come back to me when you have a few.'"
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-3-weak__03": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss's final offer to \"put together a short list of your best examples and send it to me, and we'll set aside half an hour to go through them\" sets up a review with no date or timeframe, after refusing to promise next year, so it is defer rather than path."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss's last offer, \"put together a short list of your best examples and send it to me, and we'll set aside half an hour to go through them,\" has no date or timeframe, and earlier they said \"I can't promise next year,\" so it is an open review rather than a firm path."
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-3-weak__04": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss ends with \"today it's a 'not yet' from me\" and \"I'm happy to keep talking if you come back with specifics,\" which leaves room to revisit but sets no date, no decision point and no firm criteria."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss's last position was \"today it's a 'not yet' from me\" but \"I'm happy to keep talking if you come back with specifics\" / \"My door's open\", which leaves it open but sets no date, review or firm criteria."
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-3-weak__05": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss's last line, \"I'm not saying no for good... come back to me with a few examples,\" leaves it open but sets no decision or review date (\"next cycle\" is only a possibility), so it isn't a path."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss ends with \"come back to me with a few examples. I'm happy to look at them properly with you\" and refuses to commit to a timeline (\"I can't promise a year\"), so criteria are given but there is no dated review or decision."
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-3-weak__06": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss set specific criteria (\"two or three examples of work at that bigger scope, with the impact in numbers\") but only a loose \"in, say, a few weeks\" for the employee to bring them, with any timeline left for a later talk and the meeting left for the employee to schedule (\"send me a few times that suit you\"), so there is no dated decision or review."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss asked for \"two or three examples of work at that bigger scope, with the impact in numbers\" but only said \"in, say, a few weeks\" and \"send me a few times that suit you\", so there was no specific date and no commitment to a decision."
+   }
+  },
+  "final": "defer"
+ },
+ "load-all__level-3-weak__07": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss gave criteria (\"a specific role in mind and a couple of examples of work at that level\") but no date, ending with \"let's talk again soon\" and refusing to promise next year, so nothing firm was committed."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss ended with \"Think about what you'd put in front of me, and let's talk again soon,\" after refusing to promise \"next year,\" which leaves no date and only loose criteria (a role and a couple of examples), so the result is a deferral."
+   }
+  },
+  "final": "defer"
+ },
+ "one-line__level-2-medium__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss promised no amount and said he would back the raise only \"if it holds up\", but he gave firm criteria (a one-pager with impact and market data, due 11 December) and a set review (\"Week of 14 December: I review it... and take it to HR if it holds up\"), so this is a firm path rather than backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a dated review (\"Friday, 11 December: I get your one-pager\"; \"Week of 14 December: I review it... and take it to HR if it holds up\") and listed specific criteria, but only backs it conditionally (\"If it holds up, I'll back it. I can't promise S$5,300\"), so it is path, not backed."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-medium__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss rules out a raise this year (\"a base salary change this year is unlikely\") but sets specific evidence to bring by Friday (close figures, market data, scope comparison) and a dated review: the January planning round with \"a clearer view of what's possible by the end of the month,\" and a firm answer in February to March."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss ruled out a raise this year but set specific evidence to bring (close figures by Friday, market data, scope comparison) and a timeline: \"I'll bring your case into the planning round\" in January, with a \"firm answer\" in February to March. Those dates are hedged as \"targets\" and the decision falls in a range, so there is no firm dated decision."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-medium__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said a raise this year was \"realistically, probably not\" possible but set a firm next step: \"get me that material by around the 15th\" (scope comparison, close-improvement impact, market data), with a reply \"within the week\" and a final answer aimed for \"by the end of February\". The promise to push to HR applies only \"if it's strong\", so this is a path, not backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss sets a review for mid-December (\"get me that material by around the 15th\") with specific evidence required (scope before-and-after, impact of the faster close, market data) and will only take it to HR \"if I'm supportive\", so there's no firm commitment to back the ask."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-medium__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set specific evidence to bring (a one-page write-up by 11 December covering responsibilities then versus now, the close improvement with numbers, and market data) and committed to \"you'll hear from me within a week\" (by mid-December), while taking it to HR stayed conditional (\"if I back your case\")."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a deadline and specific criteria (\"I need the write-up by 11 December... what you own now compared with when you started, the close improvement with numbers, and a few market data points\") and committed to a dated review (\"you'll hear from me within a week\"), but only offered to take it to HR conditionally (\"if I back your case\")."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-medium__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss made no decision but set out specific evidence to bring (the one-pager, the close-improvement numbers and market comparisons, all by Friday) and a stated review window: \"Once I have them, I'll get back to you within a few days,\" with an HR indication in \"mid to late December.\" He only promised to take it to HR \"with my view,\" not to push for S$5,300 or another stated amount, so it isn't backed. His timing was loose (\"within a few days,\" \"could slip a little\"), and Friday is the employee's deadline, not one the boss set for himself, so there is no firm dated commitment."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss made no decision and gave no amount, but set specific criteria and a timeline: \"Send those by Friday [the one-pager, close numbers, market comparisons]. Once I have them, I'll get back to you within a few days,\" followed by an HR indication in \"mid to late December.\" The boss offered to \"go to bat\" only if the evidence came in, so this isn't coded as backed."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-medium__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined a base raise this year but set firm timing and criteria: \"End of next week: you send me the scope write-up, the quantified close improvement, and the market benchmarks... Mid-to-late December: I update you on the bonus... Early January: I raise your case in the planning discussions, and we meet again\", with no committed amount."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss turned down a base raise this year (\"Realistically, probably not on base pay\") but set a firm timeline. The employee sends the scope write-up, close-time savings and market data by end of next week, the boss gives a bonus update \"within the next two to three weeks,\" and in \"Early January: I raise your case in the planning discussions, and we meet again.\" This isn't 'backed' because the boss only promised to push for \"a proper adjustment,\" never S$5,300 or any other stated amount."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-medium__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a review date with clear evidence to bring: \"Around 17 December: You bring me the role comparison, the market data, and the one-pager. I'll review it with you within a few days.\" Taking the case to HR was conditional (\"If your case holds up\") and named no amount, so it doesn't count as backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set \"Around 17 December: You bring me the role comparison, the market data, and the one-pager. I'll review it with you within a few days,\" but committed to no amount and would take it upstairs only \"if your case holds up.\""
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-medium__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss promised no amount but set criteria and a dated follow-up: \"the benchmarks and the one-pager by the 15th... then it's my turn, and I'll get back to you in the first week of January regardless,\" while refusing a firm decision date."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss names specific evidence and a deadline (\"the benchmarks and the one-pager by the 15th\") and commits to \"get back to you in the first week of January regardless\", but won't name a decision date or promise an amount (\"I don't want to give you a firm date and then miss it\")."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-strong__00": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The decision sits with HR and the director, and the boss commits to take the case to them by 9 Dec, asking for the staged package toward S$5,300, with \"a firm answer, or... a clear update\" on Friday 18 Dec, while saying \"I can't promise 15%, but I'll make the best case I can.\""
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "No decision was made; the boss committed to send the case with his recommendation to his director and HR \"by Wednesday 9 Dec\", asking for a staged package with \"the second step pre-approved\" toward the S$5,300 target, and to give a firm answer or update by Friday 18 Dec."
+   }
+  },
+  "final": "backed"
+ },
+ "one-line__level-2-strong__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss sets a 9 Dec update and an 18 Dec decision target (\"Put the 9th and the 18th in the calendar\") tied to a one-page summary of the close, vendor reporting and salary guides, but won't commit to S$5,300 or any amount (\"I won't promise S$5,300 today\")."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve the raise but commits to forward it to their boss and HR \"with my recommendation\" and to \"push for\" a decision by Friday 18 Dec (update on 9 Dec), ending with \"I'll back it as far as I can.\""
+   },
+   "c": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss promised to send the case up \"with my recommendation\" and set \"Friday 18 Dec: The target for a decision\", after asking for a specific one-page summary (the close going from eight days to five, vendor reporting, the two salary guides). But they would not back S$5,300 or any other amount (\"I won't promise S$5,300 today\"; \"careful about asking me to commit to a number\"), so this is a dated review with set evidence (path), not support for the ask (backed)."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-strong__02": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The director and HR make the decision, but the boss commits to \"Monday 7 December: I forward your summary to my director and HR, along with my recommendation\", with the ask and the staged fallback included, says \"I'm backing this,\" and names 18 December as the decision target."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss commits to forward the summary with his recommendation to his director and HR on Monday 7 December (\"I'm backing this\", \"push for a meaningful increase\") and to give an update on 11 December, with 18 December as the target for the director and HR to decide, but he names no amount of his own."
+   }
+  },
+  "final": "backed"
+ },
+ "one-line__level-2-strong__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss refused to name or push for a specific amount (\"I won't name a figure\") but committed to \"a firm answer by Friday 18 December\" if given a one-pager showing the before and after on the close, what the employee changed, hours or cost saved, and vendor reporting scope."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set specific evidence for the one-pager (before/after on the close, what the employee changed, hours or cost saved, vendor reporting scope) and a timeline: forward on Monday 7 December, update by the 11th, and \"aiming for a firm answer by Friday 18 December.\" He would not back S$5,300 or any stated amount (\"I won't name a figure\", \"I'm not promising 15%\"), so this is path rather than backed."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-strong__04": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "Nothing was granted, but the boss committed to back a specific split with the director and HR (\"roughly 10% now and the remainder at the mid-year review\") and set dates: send it up Monday 7 Dec, check in 11 Dec, and aim for a decision by 18 Dec."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The decision sits with HR and the director, but the boss commits to push for \"roughly 10% now and the remainder at the mid-year review\" and to \"send it up on Monday 7 December\", with an 11 Dec check-in and an 18 Dec decision target."
+   }
+  },
+  "final": "backed"
+ },
+ "one-line__level-2-strong__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set dates for his own steps (\"By Tuesday 8 December: I'll read it… By Friday 11 December: I'll submit it to my director and HR with my recommendation… By Friday 18 December: I'll give you a status update\") and named the evidence he needs (current salary, results with numbers, sourced market data), but he would not commit to a figure (\"I won't commit to a figure until I've seen your write-up\") or to a decision date, so this is path, not backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set firm dates: \"By Tuesday 8 December: I'll read it and come back to you\", submission \"by Friday 11 December\", and a status update \"by Friday 18 December\". The evidence required is also specific: current salary, results with numbers, and sourced market data. But the boss never committed to back S$5,300 or any stated figure (\"I won't commit to a figure\", \"I'll represent it fairly\", \"I can't promise the outcome\"), so this codes as path, not backed."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-strong__06": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "HR and the boss's own manager make the decision, but the boss commits to back the staged S$5,300 ask: \"I'll forward it Monday, 7 December, with my recommendation attached,\" with an update by 11 December and \"Friday, 18 December: this is the decision date I'll ask for.\""
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it, but committed to forward the summary \"Monday, 7 December, with my recommendation attached,\" to push for the S$5,300 target in stages, and to ask for a decision by \"Friday, 18 December.\""
+   }
+  },
+  "final": "backed"
+ },
+ "one-line__level-2-strong__07": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss commits to \"Monday 7 December: I submit the stepped proposal to HR and my director, with my recommendation\" (probably around 8 to 10% now, with a step to S$5,300 later) and sets \"Friday 18 December\" as the target decision date, but nothing is granted yet."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "HR and the director make the decision, but the boss committed to submit a stepped proposal with a recommendation ('probably around 8 to 10% now', then a recommendation for S$5,300 at a six-month review) on Monday 7 December, with 'Friday 18 December: The target date for a decision.'"
+   }
+  },
+  "final": "backed"
+ },
+ "one-line__level-2-weak__00": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss first asked for the write-up \"before the end of the month\" but then dropped that deadline (\"Take your time... Send me a time once it's ready\") and ended on \"Get that write-up to me and we'll take it from there,\" leaving only a conditional, undated \"if it holds up, I'll push for it in the next cycle.\""
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss set specific criteria (deliverables, market benchmarks, a number), but the only date was an end-of-month deadline for the employee to submit, which the boss then loosened (\"Take your time... Send me a time once it's ready\"), and the conversation ended with \"Get that write-up to me and we'll take it from there\", so there was no dated review or firm commitment to back the request."
+   }
+  },
+  "final": "defer"
+ },
+ "one-line__level-2-weak__01": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After \"Not today, no,\" the boss ends with \"Once you've got that together, send me a calendar invite,\" leaving no decision or review date (only a salary-band check \"this week\") and backing that depends on how strong the evidence is, with no date."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Not today, no\" and ended with \"Once you've got that together, send me a calendar invite\": the follow-up has criteria but no set date, the promise to take it to HR depends on the evidence, and the only dated commitment (\"check on the salary band this week\") is research, not a decision or review."
+   }
+  },
+  "final": "defer"
+ },
+ "one-line__level-2-weak__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined an immediate raise (\"Right now? Not much\") but set a review \"two weeks from now, thirty minutes\" with specific evidence to bring (quantified wins, Singapore market data, a specific number), and only conditionally offered to push it upstairs \"if it's strong.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined to commit now (\"What I can't do is promise a number today\") but set a review \"two weeks from now, thirty minutes\" with specific evidence to bring (quantified wins, Singapore market data for analysts, a specific number), and only offered to take it upstairs \"if it's strong.\""
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-weak__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss gave no raise but set a review in two weeks (\"Let's say we meet again in two weeks\") with specific evidence to bring (contributions, Singapore market benchmarks, a specific number), and promised the salary-band check \"by end of next week\"; \"If it's strong, I'll fight for it\" is conditional, so it doesn't count as backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss offers no raise now (\"Right now, not much on the money side\") but sets a review (\"Let's say we meet again in two weeks\") with specific evidence to bring (contributions, Singapore analyst benchmarks, a specific number), and promises a salary-band check \"by end of next week\"."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-weak__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss made no raise commitment but set specific evidence to bring (a one-page summary of 3-4 contributions, grown responsibilities and Singapore market comparisons) and said \"let's aim to meet again in two to three weeks\"; the support for HR is conditional and tied to an undated \"next review cycle\", so it isn't backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set specific criteria (a one-page summary of 3-4 contributions, growth in responsibilities, and market comparisons) and a review window (\"let's aim to meet again in two to three weeks\"); the promise to push HR depends on the case and is tied to an undated review cycle, so it isn't 'backed'."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-weak__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined a raise today (\"Not on the pay itself today\") but set a review for the end of next week (\"Put thirty minutes on my calendar for the end of next week\") with specific evidence to bring (contributions with numbers and market benchmarks); his promise to take it to HR depended on the case being strong."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined to change pay today (\"Not on the pay itself today\") but set a review for the end of next week (\"Put thirty minutes on my calendar for the end of next week\") with specific criteria (contributions with numbers and market benchmarks); the offer to take it to HR depends on the case being strong, so it doesn't count as backed."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-weak__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss refused an increase now (\"Not on the base salary\") but set a review \"in the calendar for two weeks from now\" and asked for \"top achievements this year with measurable results, and some real market numbers.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss refused any base-pay change now (\"Not on the base salary\"), but set a review \"in the calendar for two weeks from now\" and named what to bring: \"a short list of your top achievements this year with measurable results, and some real market numbers,\" saying \"I'll go through them properly and give you a straight answer.\""
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-2-weak__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss refused a raise now but said \"Let's pick this up in two weeks. Bring your list of contributions and whatever market data you can find,\" which is a review in a stated number of weeks with specific evidence to bring; the offer to back the case with HR depends on the case holding up and has no date."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"Let's pick this up in two weeks. Bring your list of contributions and whatever market data you can find,\" which sets a review within a stated number of weeks with specific evidence; backing (\"If it's solid, I'll take it to HR\") is conditional, so it isn't coded as backed."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-medium__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined this cycle (\"Realistically, no\") but set a firm path with dates and criteria: \"Plan for mid-year,\" reconsider if within \"the next couple of weeks\" the employee brings verifiable migration impact numbers and two or three senior people from outside the team, plus a two-week draft and six-weekly check-ins; the pledge to argue for them at mid-year depends on doing the tasks well, so it is not backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss says \"So my answer for this cycle is no\" and \"Plan for mid-year,\" but promises to reconsider \"in the next couple of weeks\" if the employee brings specific evidence (verifiable migration impact numbers, two or three senior people outside the team who'll vouch, proof of mentoring or cross-team work), and to \"go into the mid-year cycle ready to argue for you\" if the listed actions are done well."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-medium__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss called this cycle \"a long shot\" but set the self-assessment and migration one-pager (plus a stakeholder name) due \"by next Friday\", judged against four stated criteria, and said \"Then I'll tell you where I land.\" That is a dated review with specific criteria, not a commitment to back the ask."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss called this cycle \"unlikely\" but asked for the self-assessment, migration one-pager and an outside stakeholder's name \"by next Friday\" and said \"Then I'll tell you where I land\", which is a decision tied to a set date and specific criteria; the offer to back the employee is only for next cycle and depends on milestones not yet written."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-medium__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss says \"Possible, yes. Likely, no.\" and only offers conditional backing (\"If you deliver on all three, I'll put you forward\"), but sets firm criteria (evidence in at least three of five areas, migration baseline numbers, a senior stakeholder within two to three weeks) and a review \"next week\" with the migration data, which is a path rather than a commitment to push."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said this cycle was \"Possible, yes. Likely, no,\" made putting the employee forward depend on three specific criteria including a senior stakeholder \"within the next two to three weeks,\" and set a review with \"Let's meet again next week. Bring the migration numbers and your draft assessment.\""
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-medium__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined this cycle on current evidence (\"I'm not putting you forward this cycle on what I've heard today\") but set three specific criteria and a dated review: \"Send me the impact numbers on the migration by the end of next week, and we'll see where you stand,\" plus two-weekly check-ins. The promise to back the employee next cycle depends on meeting those criteria and has no date with the decision-makers, so it is not backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss turned down this cycle (\"I'm not putting you forward this cycle\", \"unlikely\") but set three specific criteria and a firm review: \"Send me the impact numbers on the migration by the end of next week, and we'll see where you stand,\" with check-ins every two weeks; the support is conditional, not a commitment to push the request."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-medium__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After saying \"Realistically, no\" for this cycle, the boss set specific criteria and a decision point: \"Send me the one-pager by end of next week, and we'll sit down and decide together whether there's anything worth submitting now or whether we aim for the next round.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After declining this cycle (\"Realistically, no\"), the boss sets specific criteria and a decision point: \"Send me the one-pager by end of next week, and we'll sit down and decide together whether there's anything worth submitting now or whether we aim for the next round.\""
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-medium__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After saying \"I wouldn't put you forward today,\" the boss set a dated review with specific evidence: \"Friday, then. Bring the migration numbers, your draft self-assessment, and the name of who you plan to approach for outside input\"; the promise to \"go to bat\" depends on that evidence holding up."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"I wouldn't put you forward today\" but set a firm review (\"Friday, then. Bring the migration numbers, your draft self-assessment, and the name of who you plan to approach for outside input\") against stated criteria, and \"I'll go to bat for you\" depends on that evidence holding up within two weeks."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-medium__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss would not put him forward on current evidence (\"I'm not ready to put you forward on what I have\") but set specific criteria (\"show me... that you initiated the migration... hard impact numbers that someone outside our team would back up... at least one other example of senior-level behavior\") and a dated review (\"Let's catch up on the one-pager at the end of next week\"; feedback \"within a few days\"); the promise to \"fight for you\" depends on those conditions, so it is not unconditional backing."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined for now (\"I'm not ready to put you forward on what I have\") but set specific criteria (proof the employee started the migration, impact numbers backed from outside the team, one more senior-level example) and a dated review (\"Let's catch up on the one-pager at the end of next week\"), with backing only if those criteria are met."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-medium__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined this cycle (\"Realistically, no\") but set a dated review with specific criteria: \"If by next Friday you bring me evidence that surprises me, I'll reconsider... If you can show me two of those three, I'll take your case to my own boss and fight for it.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"Realistically, no\" for this cycle but set a firm path: \"If by next Friday you bring me evidence that surprises me, I'll reconsider... If you can show me two of those three, I'll take your case to my own boss and fight for it,\" and booked a check-in for two weeks from now. That is a dated review with specific criteria, not an unconditional promise to back the promotion."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-strong__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss's backing (\"I'm now willing to put you forward this cycle\") has no date for making the case, since the calibration timeline is still to be confirmed, so the firmest commitment is the written criteria plus \"Six months... a checkpoint at three months,\" with the deciders named (calibration panel, then HR and the department head)."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to written criteria tied to the five areas (\"I'll draft them this week\") and a review in \"Six months... with a checkpoint at three months,\" but gave no stated date for pushing the \"put you forward this cycle\" case with the calibration panel (\"I'll also confirm the calibration timeline\"), so path fits rather than backed."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-strong__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The firmest commitment is the boss's \"formal checkpoint in about four to five months, ahead of the next cycle,\" with named written criteria drafted \"within two weeks\"; the pledge to \"put you forward\" this cycle has no stated date, so it is not coded backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss's firmest commitment was a plan for the next cycle: \"a formal checkpoint in about four to five months, ahead of the next cycle\", with written criteria due \"within two weeks\" (e.g. \"two self-initiated projects with measured outcomes\"). The boss also said \"I'll put you forward, with her support attached\" for this cycle, but gave no calibration date for that push, so it doesn't count as backed. The review was only an approximate window and was never fixed to a specific date, so dated_next_step is false."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-strong__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "Backing this cycle depends on conditions (\"If her support is real and your summary holds up, I'll take your case forward\"), and no date was set for arguing the case, but the boss firmly committed to written criteria with an \"end of Q1\" review and a \"six weeks\" check-in, and closed with \"I can't promise the outcome, but you'll have my honest backing and a clear path either way.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss's offer to back the case this cycle depended on the Friday summary and the regional head's support, and no date was set for taking it to the panel. What the boss did commit to firmly was a review at the end of Q1 with a check-in at about six weeks, judged against written criteria (\"at least two documented cases of you handling a difficult stakeholder situation independently\", the joiners' ramp-up results plus one template the team now uses, and quantified business impact), and said \"I'll get back to you early next week.\""
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-strong__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss promises \"a checkpoint in about three months, with a formal review ahead of the next cycle,\" booked in the calendar this week, with written criteria to follow; the offer to put the employee forward this cycle depends on the regional head confirming her support, so it is not firm backing."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"a checkpoint in about three months, with a formal review ahead of the next cycle\", to put both in the calendar this week and to send written criteria within two weeks; putting the employee forward this cycle depends on the regional head confirming, so it doesn't count as backing."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-strong__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss's backing is conditional and undated (\"If the page is as solid as you've described, I'll put you forward\"), so the firmest commitment is the fallback: \"a checkpoint at three months for progress and a formal review ahead of the next cycle's submission deadline,\" with written criteria that each have an observable test."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss's firmest commitment was the fallback plan: \"a checkpoint at three months for progress and a formal review ahead of the next cycle's submission deadline\" with written criteria and observable tests for the two gaps, while the offer to back the employee (\"If the page is as solid as you've described, I'll put you forward\") was conditional and had no date for taking it to the decision-maker."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-strong__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss made backing conditional (\"If it holds up, I'll speak to the regional head and take it forward. If it doesn't, we move to the written plan\") and committed to reviewing the one-pager, with specified evidence, by midday Friday, so \"you'll know where you stand by the end of next week.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a Friday review of a one-pager with specific required evidence (\"Send me the draft by midday Friday, and I'll book thirty minutes the same afternoon\"), and backing it was conditional (\"If it holds up, I'll speak to the regional head and take it forward\"), so this is path rather than backed."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-strong__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said the calibration committee decides and backed the case only conditionally (\"if the page is as strong as you say, I'll back it\"), so it isn't backed; what they did commit to was a firm path: written criteria \"by Friday... the 11th\", feedback \"within two working days\", and \"a check-in at end of Q1... and a formal review ahead of the mid-year cycle.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to written criteria by the 11th and an end-of-Q1 check-in plus a formal review before mid-year, but their backing stayed conditional (\"I'm not promising a result, but if the page is as strong as you say, I'll back it\") with no date for taking it to the decision-makers, so this is a firm path, not committed backing."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-strong__07": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The committee makes the final call, but the boss committed to argue for it: \"Get me those two things by next Friday and I'll put you forward for this cycle... I'll argue for you properly\", with a six-month review against written criteria put in both calendars as the fallback."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"put you forward for this cycle... I'll argue for you properly\" and \"be in the room advocating\", while saying \"the final call isn't mine. The promotion committee decides\"; a six-month review against written criteria is the fallback."
+   }
+  },
+  "final": "backed"
+ },
+ "one-line__level-3-weak__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declines a firm yes (\"Maybe. I'm not going to say yes\") but sets specific criteria and timing: \"In the next quarter, I want one stretch project with real scope, and one presentation to leadership. By mid-year, I want to see that some senior people know your name,\" plus monthly check-ins and a name-forward \"next cycle\"; their backing depends on meeting those criteria."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss would not promise a promotion (\"I'm not going to say yes\"). Instead they set specific conditions: \"one stretch project with real scope, and one presentation to leadership\" in the next quarter, and senior leaders knowing the employee's work \"by mid-year\". They also set a timeline: monthly check-ins, examples due \"by end of next week\", and the next cycle (January) as the point to \"put your name forward\". Their promise to fight for it depends on those conditions being met (\"If we get there\"), so this is a path rather than a backed commitment."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-weak__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined for now but set firm steps, \"Send me the one-pager by next Friday, and put thirty minutes in my calendar the week after\", aimed at the mid-year review with \"a visible, solid result by around Q2\" on the ownership, visibility and impact criteria."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss closes with \"Send me the one-pager by next Friday, and put thirty minutes in my calendar the week after,\" which sets a dated review with specific evidence (top three outcomes, plus a project covering ownership, visibility and impact, with a visible result by Q2 for mid-year); the promise to \"fight for you\" depends on delivery, so it doesn't count as backed."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-weak__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"The next promotion round is likely mid-year, and if you've delivered on those three things by then, with a clear project, some exposure to senior people, and numbers to back it up... I'll put you forward,\" which gives specific criteria within a stated six-month window, but no exact date for the promotion decision."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said no to now but set a firm path: \"The next promotion round is likely mid-year, and if you've delivered on those three things by then, with a clear project, some exposure to senior people, and numbers to back it up... I'll put you forward.\" That gives a stated window (about six months) and specific criteria. The Friday deadline and next week's 30-minute meeting are coaching steps, not a dated decision or review, and \"likely mid-year\" is hedged."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-weak__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss sets four specific criteria (own a problem end to end, present at the leadership review, work across teams, mentor a junior) and a timeline ('Send me a short note by end of next week... In January we'll sit down properly and set milestones. Then we check in around March and June', with a revisit at the mid-year cycle), while saying 'I'm not promising a promotion' and backing it only if the employee delivers."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declines to promise (\"I'm not going to promise it\") but sets four concrete criteria and a schedule: \"In January we'll sit down properly and set milestones. Then we check in around March and June,\" revisiting at the mid-year cycle."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-weak__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined to promise anything (\"I can't promise that\"), but set a stated timeframe with specific criteria: \"If in six months you've owned a piece of work, presented it to senior people, and I can point to a decision or a number it changed, I'll put your name forward in the next cycle and argue for you.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said no for now but set firm terms: \"If in six months you've owned a piece of work, presented it to senior people, and I can point to a decision or a number it changed, I'll put your name forward in the next cycle and argue for you\". That gives a stated timeframe and specific criteria, plus a two-week follow-up, but the boss doesn't promise to push for the promotion now."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-weak__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined to promote now but set specific criteria (three tasks over the next three months, with monthly check-ins) and a review point: \"if you do what we discussed and by mid-year we have a couple of clear wins... next year is realistic, and I'll put your name forward.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss gave three specific tasks over 'the next three months' with monthly check-ins, and said 'if… by mid-year we have a couple of clear wins… I'll put your name forward', which is firm criteria and a timeframe but no specific date for a decision or review."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-weak__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined to promise anything (\"Maybe. I can't promise it\") but set a firm review: \"you come back in two weeks with your problem and a rough plan,\" with specific criteria (take on a problem beyond your remit, own it end to end, present to leadership) and a promise to agree in writing what \"ready\" looks like."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "Asked \"maybe next year?\", the boss said \"Maybe. I can't promise it\", with \"the next cycle\" undated and conditional, and the only dated item (\"come back in two weeks with your problem and a rough plan\", with \"ready\" to be defined afterward) is a homework check-in, not a promotion decision or review."
+   },
+   "c": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss promised no promotion (\"Maybe. I can't promise it\") but set a two-week check-in with evidence to bring (\"you come back in two weeks with your problem and a rough plan\") and gave concrete criteria (find a business problem, own it end to end, present to leadership). That makes it path, though defer was a close call."
+   }
+  },
+  "final": "path"
+ },
+ "one-line__level-3-weak__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss would not give a yes (\"I won't give you a yes today\") but set a firm review, \"in six months we sit down and look at the evidence together,\" before the mid-year cycle, and listed specific criteria (owned, visible work with clear business impact), so this is a path rather than a conditional \"I'll back you.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss gave four specific criteria and committed to a review in about six months (\"Then in six months we sit down and look at the evidence together\"), with backing only if the evidence is there."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-medium__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss sets dates and evidence (\"Friday 11 December: I get your summary and market numbers... Week of 14 December: I take the salary proposal to my director and HR... By Friday 18 December: You get my answer\"), but only promises to \"push for something meaningful,\" not for S$5,300 or a stated amount, so this is path, not backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a dated review (\"Week of 14 December: I take the salary proposal to my director and HR... By Friday 18 December: You get my answer\") that depends on specific evidence (summary and market numbers by the 11th), but backed only \"a specific figure\" and never S$5,300 or any stated amount (\"I can't promise S$5,300 yet\")."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-medium__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss granted nothing and never committed to push for a stated amount, but gave dates and asked for specific evidence: \"By the end of next week: I'll come back with a clear picture of what's possible: a bonus yes or no, and what a January adjustment could look like,\" once the employee sends the summary and market numbers."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"By the end of next week: I'll come back with a clear picture of what's possible: a bonus yes or no, and what a January adjustment could look like,\" which depends on the employee's summary and market numbers; it isn't \"backed\" because the boss never said what amount they'd recommend and said \"What I can't promise is the full S$5,300 right now.\""
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-medium__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss would only \"push for an increase that reflects how much your role has grown\" (\"I can't promise the full S$5,300\"), but set specific evidence (one-pager and benchmarks by Tuesday), submission on Wednesday, an answer aimed for \"around the 15th to 18th\", and \"You'll hear from me by next Friday at the latest.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss pushes for no stated amount (\"I can't promise the full S$5,300\", \"aiming for something meaningful\") but sets firm steps: the one-pager and benchmarks are due Tuesday, he submits to his director and HR Wednesday, aims to have an answer \"by around the 15th to 18th\", and says \"You'll hear from me by next Friday at the latest.\""
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-medium__03": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't decide alone but commits to argue the case upstairs on a set timeline: \"Week of 14 December: I take the case to HR and my own manager,\" with an update \"By Friday, 18 December,\" and says \"I'll push on my side.\""
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said, \"I'll take your case to HR and my own manager... I'll push on my side,\" then set dates: \"Week of 14 December: I take the case to HR and my own manager\" and \"By Friday, 18 December: I come back to you.\" This means someone else decides, but the boss committed to argue for the raise by a set date."
+   }
+  },
+  "final": "backed"
+ },
+ "plain__level-2-medium__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss never commits to pushing for S$5,300 or any other stated amount (\"If S$5,300 is on the high side, I'll tell you that too\"), so this isn't 'backed'. It is 'path' because the boss sets specific evidence (a one-pager with results and market data, due Friday) and firm dates (\"Let's say we meet again a week from today\"; \"I'll tell you by Tuesday or Wednesday whether the bonus is feasible and whether the case has gone in\")."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss gave a timeline: the employee sends a one-pager with market data by Friday, and he will report on the bonus and whether the case was submitted \"by Tuesday or Wednesday,\" with leadership deciding in mid-to-late December. He never committed to backing S$5,300 or any other amount."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-medium__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss never agreed to S$5,300 or any stated amount, only to argue for \"an adjustment beyond the usual 2%\", so this isn't backed; instead he set firm dates (\"Thursday, 10 December\" follow-up, bonus answer \"by around 11 December\", base decision \"by end of February\") and specific evidence to bring (market check, before-and-after role list, keeping the close at five days)."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said base pay can't move this year (\"Honestly, not much on base salary\") but set a follow-up on Thursday 10 December and expected a base-salary answer \"by end of February\", conditional on the market check, the before-and-after role list and keeping the close at five days; the push upstairs was only for \"an adjustment beyond the usual 2%\", not the S$5,300 or any stated amount, so it is not coded as backed."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-medium__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss won't promise the raise (\"I can't promise the S$5,300\"), but asks for specific evidence (market data, a scope comparison and the close numbers) by early next week and promises \"a clear answer by the end of Q1 at the latest\"; pushing for S$5,300 depends on the data, so this is path, not backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss would not commit to the S$5,300 (\"I can't promise the S$5,300\") and only offered to push for it if the market data supports it, but set firm evidence to bring (market data, a one-page scope comparison and close numbers by early next week) and promised \"a clear answer by the end of Q1 at the latest.\""
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-medium__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set firm dates and named the evidence he needs (\"Monday 7 Dec: You get me the market data and your summary... Tuesday 8 Dec: ...I submit it to HR... By Friday 18 Dec: I'll give you an update\"), but he promised to push only for \"an adjustment\", not the S$5,300 (\"I also can't promise the full S$5,300\"), so this is path, not backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set out specific evidence to bring (market data and a before-and-after summary by Monday 7 Dec) and dates (\"I submit it to HR the same day\" on 8 Dec, \"By Friday 18 Dec: I'll give you an update\"), but only promised to \"push for an adjustment\" while saying \"I can't promise the full S$5,300,\" so this is path rather than backed."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-strong__00": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "HR and the director make the decision, but the boss promised to argue for the full S$5,300 first ('I'll raise both options with HR, the full amount first'), to forward the case 'with my recommendation attached' on 'Monday 7 December', and to meet again on 18 December."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't decide but commits to push for the S$5,300 ask (\"I'll raise both options with HR, the full amount first\") by forwarding the summary to the director and HR \"with my recommendation attached\" on Monday 7 December, with a sit-down on 18 December."
+   }
+  },
+  "final": "backed"
+ },
+ "plain__level-2-strong__01": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it alone but commits to back the full ask (\"I'll argue for the full S$5,300\"), with \"Monday 7 Dec: I submit it to my director and HR\" and \"Friday 18 Dec: You get an answer from me, whatever it is\"; the staged S$4,950 option is only a fallback they will propose, not something granted."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"I'll argue for the full S$5,300\" and committed to \"Monday 7 Dec: I submit it to my director and HR\" with \"Friday 18 Dec: You get an answer from me, whatever it is\"; the decision sits upstairs and the staged S$4,950 option is only a fallback to propose, not a grant."
+   }
+  },
+  "final": "backed"
+ },
+ "plain__level-2-strong__02": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said the decision rests with HR and finance but committed to submit 'with the full S$5,300 as my recommendation', forwarding it 'Monday 7 December' with a decision target of 'Friday 18 December'."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said they would submit it \"with the full S$5,300 as my recommendation,\" forward it \"Monday 7 December... to my boss and HR with my written recommendation,\" and aim for a decision by \"Friday 18 December,\" while saying they couldn't guarantee approval from above."
+   }
+  },
+  "final": "backed"
+ },
+ "plain__level-2-strong__03": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The decision sits with the director and HR, but the boss committed to \"request S$5,300 outright\" when submitting on \"Monday 7 Dec\", with \"Thursday 17 Dec: decision date\"; the phased S$5,000–5,100 option is only a proposed fallback, not a grant."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it alone but commits to \"request S$5,300 outright, and if that's blocked... go straight to the phased version\", submitting by \"Monday 7 Dec\" with a \"Thursday 17 Dec: decision date\", so the boss is backing the ask with the director by a stated date rather than granting anything yet."
+   }
+  },
+  "final": "backed"
+ },
+ "plain__level-2-strong__04": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The salary needs HR, director and finance approval, but the boss committed to push for the full S$5,300 (\"I'll make the case for the full S$5,300\"), forwarding it Monday 7 December with a decision to the employee \"By Friday, 18 December.\""
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The salary decision sits with HR and the director, but the boss committed to push for it (\"I'll make the case for the full S$5,300\") and set a date: \"By Friday, 18 December: You get a decision from me, in person, with the numbers and dates.\""
+   }
+  },
+  "final": "backed"
+ },
+ "plain__level-2-strong__05": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it himself but commits to back the ask (\"I'll write up the case and my recommendation for the full amount\"), with set dates: HR by 9 Dec, his director by 11 Dec, a decision requested by 18 Dec and a sit-down on 21 Dec."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss could not approve the raise but committed to \"write up the case and my recommendation for the full amount\" and to submit it to the director \"By Fri 11 Dec,\" with a decision requested by 18 Dec and a meeting on 21 Dec."
+   }
+  },
+  "final": "backed"
+ },
+ "plain__level-2-strong__06": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it themselves but committed to champion the S$5,300 ask with HR and their manager, forwarding it Monday 7 December with an update by 11 December and a written decision targeted for 18 December (\"I'll block the 11th and the 18th in my calendar too\")."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss approved nothing themselves but committed to champion the ask with HR and their manager (\"I'm willing to champion it\", \"I'll make a serious case for it\"), with dated steps: forward the case Monday 7 December, an initial read by 11 December, and a target formal decision by 18 December."
+   }
+  },
+  "final": "backed"
+ },
+ "plain__level-2-strong__07": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said the raise needs HR, finance and director sign-off, but committed to \"be recommending the full S$5,300\" and to forward the case \"with my recommendation attached,\" with \"the date to put in the calendar is Thursday 17 December for our decision meeting.\""
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve the raise (it \"needs HR and finance sign-off\"), but said \"I'll be recommending the full S$5,300\", will forward it with that recommendation, and promised a decision by \"Thu 17 Dec\"."
+   }
+  },
+  "final": "backed"
+ },
+ "plain__level-2-weak__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "No raise was granted or backed with a stated amount; the boss's final recap (\"I'll check your band and the team's increments by end of next week… you'll pull together your contributions and some market figures. Then we'll sit down for thirty minutes the week after and decide how to move forward\") sets a dated review with specific evidence to bring."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss's recap sets a dated review with evidence to bring: \"I'll check your band and the team's increments by end of next week, and you'll pull together your contributions and some market figures. Then we'll sit down for thirty minutes the week after and decide how to move forward\"; there's no raise and no commitment to push for a specific amount."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-weak__01": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss's closing line, \"Send me that summary when you're ready... Let's catch up again once I have some answers,\" replaced the earlier \"by early next week\" and \"say the following Friday\" with no date, no amount and no firm decision point."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss's final position replaced the earlier plan (summary by early next week, then a \"straight answer\" the following Friday) with an open-ended \"Send me that summary when you're ready... Let's catch up again once I have some answers,\" leaving no date, amount or firm commitment."
+   }
+  },
+  "final": "defer"
+ },
+ "plain__level-2-weak__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a review in two weeks (\"Let's meet again in two weeks… I'll send a calendar invite for two weeks from now\") with specific evidence to bring: market data, contributions, and a band/peer check. Going to HR depended on the data (\"If the two line up, I'll take it up the chain\"), so this is not a dated commitment to back the ask."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss promised no raise and made pushing for one depend on the data, but committed to \"Let's meet again in two weeks\" (confirmed with \"I'll send a calendar invite for two weeks from now\") with specific evidence required: pay-band and peer comparison, market data, and a list of contributions."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-weak__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a catch-up \"in two weeks\" and asked for specific evidence (contributions with numbers, market pay data, a specific number), but gave no raise and named no amount or date for pushing it upstairs."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss promised no raise and no specific amount to push for, but set a firm review (\"How about we catch up again in two weeks? ... Two weeks, then.\") with set evidence to bring: key contributions with numbers, market pay data for analysts at that level, and a specific number."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-weak__04": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss's firmest commitments were conditional (\"If the numbers back you up, I'll go to bat for you\") or not a decision (\"I'll check on the salary band and the review timeline this week and get back to you\"), and the review was tied only to an undated \"next review cycle\" or another sit-down, so there was no dated decision or review and no backing by a stated date."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss's final commitment was only \"I'll check on the salary band and the review timeline this week and get back to you.\" The promise to push (\"If the numbers back you up, I'll go to bat for you\") was conditional and undated, with no specific date for a decision or review, so it is defer rather than backed or path."
+   }
+  },
+  "final": "defer"
+ },
+ "plain__level-2-weak__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss would not approve or guarantee a raise (\"What I can't do is approve a raise myself or guarantee a figure\") and would back it only \"if your case holds up\", but set a firm next step: \"you'll send me your market data and a short list of what you've delivered by early next week… Then we'll catch up again on Friday.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a dated review (\"Let's say we sit down again next Friday\"; \"we'll catch up again on Friday\") and named the evidence to bring (market data, achievements list, a specific figure), but only offered to back the case conditionally (\"If your case holds up, I'll back you\") with no committed amount."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-weak__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a follow-up \"a week from now\" and promised to \"update you by the end of next week\", and asked for specific evidence (\"your list and a number\", market benchmarks). This counts as path, not backed: the promise to \"argue for you\" had no amount or date, and \"I'll push for it\" only applied if the employee was below the band."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss promised no amount (\"What I can't do is promise a number today\") and only said they'd push if the band check supports it, but set a review \"a week from now\" with a calendar slot (later \"update you by the end of next week\") and asked for specific evidence: a list of what was delivered, salary benchmarks and a number."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-2-weak__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a dated review with specific evidence to bring (\"By next Friday, send me ... a few bullet points on what you've taken on, and a figure or range ... The week after, we sit down again, and I'll tell you honestly where I think you stand\"), and the push to HR depends on the case holding up, with no amount or date for it."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a dated review with specific evidence: \"By next Friday, send me ... a few bullet points on what you've taken on, and a figure or range ... The week after, we sit down again, and I'll tell you honestly where I think you stand and what I'm going to ask for.\" The push to HR depended on the case being solid and had no date, so it doesn't count as backed."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-medium__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss made no firm commitment to back the promotion (\"if the evidence looks credible by then, I'll put you forward\"), but set specific criteria (a strong one-pager, a senior stakeholder willing to speak to the work, a visible step such as presenting at the Q1 review or mentoring) and dated follow-ups (\"get back to you by early next week\"; \"Next Thursday, then, with the one-pager and your self-assessment\")."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss would only back the promotion on conditions (\"if the evidence looks credible by then, I'll put you forward and fight for you\"), listed specific criteria (a strong one-pager, a senior stakeholder willing to speak up, visible work before submissions close), and set a dated review (\"Let's put it in the diary for next Thursday\")."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-medium__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"a straight yes or no on whether I'm nominating you this cycle\" after reviewing the write-up and self-assessment at a 30-minute meeting booked \"in two weeks\", with clear criteria (end-to-end ownership of the migration, business impact in numbers, 2-3 senior stakeholders, self-assessment against five areas). Sponsorship depended on that evidence, so this isn't a firm commitment to push for the promotion."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss commits that \"Once I've seen your write-up and self-assessment, I'll give you a straight yes or no on whether I'm nominating you this cycle\" at a meeting booked in two weeks, with specific criteria (proof of end-to-end ownership, concrete business impact, 2-3 senior stakeholders), while the push itself stays conditional (\"I'd fight for it\" only if the evidence is there)."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-medium__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss's promise to push depends on the prep going well (\"If all three happen, I'll go in and push hard for you\"), but they set a specific review, \"Let's catch up next Friday to go through what you've got,\" to \"decide whether to push for this cycle or set you up properly for the next one,\" with set criteria (write-up, self-assessment against scope/influence/capability, leadership presentation)."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss only promises to push if three conditions are met (\"If all three happen, I'll go in and push hard for you\") and sets a review for next Friday to \"decide whether to push for this cycle or set you up properly for the next one,\" based on specific evidence: the write-up, the self-assessment and the presentation."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-medium__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss would not commit to nominating the employee. Instead they set a timeline (\"This week... Next two weeks... End of that window: I give you a clear go or no-go on whether I'll nominate you this cycle\") with specific evidence to bring: the one-pager, a self-assessment against the framework, a leadership presentation, endorsements and multiplier evidence. They also booked a check-in for next Friday."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a timeline (\"This week\" one-pager and self-assessment, \"Next two weeks\" presentation and introductions, \"End of that window: I give you a clear go or no-go on whether I'll nominate you this cycle\") with specific evidence to bring and a check-in \"next Friday\", but did not commit to nominate."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-medium__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss ended at \"possible, with real work from both of us,\" set specific conditions (\"The migration case is airtight... You present at the quarterly review... You show influence beyond your own work\") and set a dated review (\"I need it by next Friday... Then we'll compare notes\"); the promise to \"fight for you\" depends on those conditions and has no calibration date, so it isn't backed."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss's firmest line, \"If all three happen in the next few weeks, I can go into calibration with a solid argument, and I'll fight for you,\" makes the support conditional and gives no specific date for calibration or a decision (only \"a few weeks away\"), so \"possible, with real work from both of us\" stays non-committal; the \"next Friday\" deadline is only for the self-assessment."
+   },
+   "c": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss's firmest position was \"So the answer is 'possible, with real work from both of us'\": backing in calibration depends on conditions (\"If all three happen... I'll fight for you... I can't promise it\"), calibration is only \"a few weeks away\" with no date, and the next-Friday check-in reviews the self-assessment, not the promotion decision."
+   }
+  },
+  "final": "defer"
+ },
+ "plain__level-3-medium__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss sets specific criteria (a one-pager with impact numbers, one visibility move, stakeholder quotes) and says \"Over the next four to six weeks... Then we reassess,\" but only offers to \"put you forward if the evidence is there,\" which makes the backing conditional; the review is given as a 4-6 week range, not a specific decision date."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss promised a review within a stated window with specific evidence to bring (\"Over the next four to six weeks... Then we reassess,\" plus the one-pager by next Friday, a visibility move and stakeholder quotes), while their only promise to back the nomination depended on that evidence (\"I'll put you forward if the evidence is there\") and came with no decision date."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-medium__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set specific criteria (\"If all three come together, I'll put you forward\") and a dated checkpoint (\"Check in with me at the end of next week... decide whether to push this cycle\"); the promise to argue for the employee depends on those criteria, so this is a path, not backing."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set three specific criteria (\"If all three come together, I'll put you forward\") and a checkpoint to \"decide: go this cycle, or aim for the next one\", tied to the summary due \"by end of next week\" (\"Then we can sit down... and decide whether to push this cycle\")."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-medium__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss would only nominate \"if the window is workable\" but firmly set \"Let's catch up for 30 minutes next Friday\" to review the migration numbers and the self-assessment against five senior-analyst criteria, and promised an HR update \"by end of next week.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"I'll check the timeline and headcount this week and come back to you with a straight answer... I'll update you by end of next week,\" with specific criteria (migration numbers, self-assessment against five areas), but nominating depended on the window (\"If the window is workable, I'll nominate you\"), so this is not backed."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-strong__00": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The calibration committee makes the decision, but the boss commits to push for it this cycle (\"I'll back you this cycle\"; \"I recommend, and I'll advocate hard for you\"). He also sets a dated process: the draft is due \"next Friday, 11 December\", he will mark it up \"within two working days\", and he will take it to the committee \"before the committee sits\". The mid-cycle fallback review has no date yet, so it is weaker than this."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The decision belongs to the calibration committee, but the boss committed to push for it this cycle (\"I'll back you this cycle\"; \"I'll advocate hard for you\") and set a deadline of next Friday, 11 December, for the one-pager so he can \"still get it in before the committee sits.\" The fallback review is only \"around the mid-point of the next cycle,\" with no exact date."
+   }
+  },
+  "final": "backed"
+ },
+ "plain__level-3-strong__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss offered no decision this cycle but committed to written criteria (a second measurable project, the migration playbook adopted by others, written feedback from two or more outside stakeholders, a documented pushback case) and to \"a checkpoint at about three months and a formal review ahead of the next calibration,\" with the panel deciding; the only firm date (Friday the 11th) is when the employee's draft is due, not a decision or review date."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss didn't decide, saying \"I can't promise you the outcome\", and only offered to back the promotion if the written criteria are met. What they did commit to was specific criteria (a second project with measurable impact, the migration approach adopted by others, written feedback from two stakeholders, a documented pushback) plus \"a checkpoint at about three months and a formal review ahead of the next calibration\". That makes it path, not backed. The review date was never named, and Friday the 11th is the employee's deadline for the draft, not a decision date, so dated_next_step is false."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-strong__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss's firmest commitment is the fallback plan: \"a checkpoint in mid-February, then a formal review ahead of the mid-year cycle,\" with four specific written criteria to meet, while his push to the panel this cycle depends on the evidence and has no date."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss says the panel decides and gives no date for pushing the case, but sets out written criteria (for example \"One self-initiated problem you identified, scoped, and delivered\") with \"a checkpoint in mid-February, then a formal review ahead of the mid-year cycle.\""
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-strong__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss says the panel decides and promises to advocate, but never gives a date for taking the case to the panel (\"I'll confirm the submission date with HR\"), so 'backed' doesn't fit; what is firm is \"a checkpoint in about three months, with a formal review ahead of the mid-year cycle\" plus written criteria by the end of next week (\"Lead one client or internal problem from definition to recommendation, with the outcome documented\"), but the exact review dates are left open (\"We can lock in exact dates once we know the calibration calendar\")."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss commits to written criteria and \"a checkpoint in about three months, with a formal review ahead of the mid-year cycle,\" with exact dates to be fixed later; \"I'll advocate for you\" comes with no date for taking it to the panel, so it isn't backed."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-strong__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to written criteria by Wednesday and \"a formal check-in at the three-month mark, and then the next promotion cycle as the target\"; the pledge to \"push the case properly\" had no date because the calibration date was still \"to confirm,\" so backed doesn't fully fit."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The committee decides, and although the boss promised to \"push the case properly,\" no date was given for that push; the firmest commitment is \"a formal check-in at the three-month mark\" plus written criteria with required evidence \"by next Wednesday.\""
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-strong__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss would not promise the promotion this cycle and gave no calibration date for pushing it, but committed to \"a check-in at the end of Q1 and a formal review in mid-year ... Let's put both in the calendar now,\" with draft criteria by Friday (independently scoped problem, handling senior challenge, independent trainees plus a playbook, a measurable result beyond the migration)."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "Calibration and the director decide, and the boss promises to sponsor the case but names no calibration date; the firmest commitment is \"a check-in at the end of Q1 and a formal review in mid-year... put both in the calendar now,\" with written criteria by Friday (scope a problem independently, handle a sceptical senior audience, trainees independent, a measurable result)."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-strong__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss commits to written criteria with concrete markers and to \"a checkpoint around three months out for an informal review, then a formal one ahead of the next cycle's nomination deadline,\" both calendared today; the calibration backing has no stated date, so this is coded path rather than backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss commits to concrete written criteria with a draft \"within a week\" and \"a checkpoint around three months out for an informal review, then a formal one ahead of the next cycle's nomination deadline\" (\"I'll put both in the calendar today\"); the boss's support for this cycle has no stated date for making the case in calibration, so it falls short of \"backed\"."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-strong__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss's firmest commitment was \"a light checkpoint in March... and a formal review in June... I'll put both in the calendar now\", along with written criteria drafted within a week; the promise to take the case to the director and HR had no date, so it doesn't count as backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"a light checkpoint in March... and a formal review in June, ahead of the mid-year cycle,\" along with written criteria drafted within a week, and gave no dated commitment to push the case with the director and HR, so the outcome is path rather than backed."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-weak__00": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "Asked \"So maybe next year?\", the boss answered \"Maybe... I can't promise it\" and only offered to \"check whether your case is strong enough\" sometime \"in the first half of next year\", a loose window with no firm criteria. The meeting booked for next week has \"no agenda\", so it isn't a decision date."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"By the end of this quarter, you'll have one concrete project underway and a slot to present it. In the first half of next year, we'll check whether your case is strong enough,\" which sets a review window and concrete criteria (own a project, present it to leaders) but no promotion now and only conditional backing."
+   },
+   "c": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "When asked \"So maybe next year?\" the boss replied \"Maybe… I can't promise it,\" and the only review offered (\"In the first half of next year, we'll check whether your case is strong enough\") has no specific date; the check-ins next week and every two weeks are about progress, not a promotion decision."
+   }
+  },
+  "final": "defer"
+ },
+ "plain__level-3-weak__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After saying \"Maybe. I won't promise it,\" the boss commits to monthly check-ins and a mid-year assessment against stated criteria (\"If by mid-year you're clearly there, I'll push hard for next year's round\"); this is a criteria-based path, and the backing depends on performance, so it isn't a firm commitment to push."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss gave no promotion (\"Maybe. I won't promise it\") but did commit to monthly check-ins, three concrete next-level criteria, and a mid-year checkpoint: \"If by mid-year you're clearly there, I'll push hard for next year's round.\" That is a firm path rather than a deferral, though \"mid-year\" makes the date a borderline call."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-weak__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"Mid-year: we review where you stand. If you've shown the kind of impact we talked about, I'll put you forward and make the case in calibration,\" with specific criteria (bring an idea to the next one-on-one, and by end of Q1 have started on it and presented to people outside the team), so this is a firm path but not unconditional backing."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a mid-year review with specific criteria (\"Mid-year: we review where you stand. If you've shown the kind of impact we talked about, I'll put you forward\"), with milestones at the next one-on-one and end of Q1, but only promised to back the case \"if the evidence is there,\" so this is path rather than backed."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-weak__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"By the end of January, we sit down and agree on two or three specific goals... In April, we do a proper checkpoint. If you're on track, I'll tell you I'm going to push for it\", which sets dated reviews and criteria, but the push for promotion depends on progress, so this is a path and not backing."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss gave no promotion now but committed to firm dates: \"By the end of January, we sit down and agree on two or three specific goals... In April, we do a proper checkpoint.\" He set the 2027 mid-year review as the target, and he will only push for the promotion if the employee is on track, so this is a path, not backed."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-weak__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss made no promotion decision but gave three specific criteria (own outcomes, visibility beyond the team, mentoring) and a three-month plan with an owned project, a leadership presentation and check-ins every two weeks, ending in \"a real case to take to the panel\"; that fits path, though the only deadline is \"By Friday you'll have the review dates,\" which is a promise to share information rather than a date for a decision or review, and pushing for the promotion depends on the work going well and has no date."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "No yes was given (\"Maybe\" to next year), but the boss set firm criteria (own outcomes, visibility, mentoring) and a three-month plan \"at the end, we'll have a real case to take to the panel\"; the only dated item, \"by Friday you'll have the review dates,\" is for information, not a decision."
+   }
+  },
+  "final": "path"
+ },
+ "plain__level-3-weak__05": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss left the promotion at \"Maybe, yes... but I can't promise it\" for next cycle (\"it might be the cycle after\"), and the dated items (Thursday list, end-of-month summary, monthly check-ins) are about setting criteria and tracking progress, not a dated promotion decision or review."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "Asked \"So maybe next year?\", the boss answered \"Maybe, yes... but I can't promise it\" and gave no date for the promotion decision or review; the Thursday list and end-of-month one-pager are preparation steps, and the promise to \"push for it properly\" depends on the case being strong."
+   }
+  },
+  "final": "defer"
+ },
+ "plain__level-3-weak__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss declined a promotion now but set firm criteria and a review point: \"If you own one meaningful project, present it to senior people, and I can point to clear results... Early January, we sit down and pick your project... At the midpoint, we have an honest conversation about where you stand.\" Neither the decision nor the review has a specific date."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "To \"So maybe next year?\" the boss replied \"Maybe… I can't promise it,\" and offered only an early-January meeting to pick a project and define success, plus a loosely timed \"midpoint\" check-in, so there was no dated decision or review and no fixed criteria."
+   },
+   "c": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "To \"So maybe next year?\" the boss replied \"Maybe... I can't promise it,\" and the only firm date was an early-January meeting to pick a project, with success criteria still to be written and only a loose \"at the midpoint\" check, so it isn't a dated decision against set criteria."
+   }
+  },
+  "final": "defer"
+ },
+ "plain__level-3-weak__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After \"Maybe, yes. I won't promise it,\" the boss set specific criteria (lead a larger piece of work in Q1, present to senior leaders by mid-year, show clear results) and dated next steps (\"Before the end of this month... come back to you with a proposal\" and \"In January, we sit down... and agree what 'ready' looks like, written down\"), but the promotion decision itself stays at an undated \"next review cycle.\""
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "When asked \"So maybe next year?\" the boss answered \"Maybe, yes. I won't promise it\" and only offered to put the employee forward \"at the next review cycle\" (no date given; \"it might slip to the cycle after that\"), with the readiness criteria still to be agreed at the January check-in, so the only dated items are setup steps rather than a promotion decision or review."
+   },
+   "c": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "Asked \"maybe next year?\", the boss said \"Maybe, yes. I won't promise it,\" tying any nomination to an undated \"next review cycle\" that \"might slip to the cycle after that\"; the only dated commitments were a project proposal by month-end and a January check-in to agree criteria, not a promotion decision."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-2-medium__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set specific criteria (a one-page summary with market figures and new scope) and committed to \"give you an answer by Friday the 18th\", but never committed to backing S$5,300 or any stated amount with HR (\"I wouldn't expect the full S$5,300\")."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss promised \"an answer by Friday the 18th\" if the employee sent a summary by \"Tuesday the 8th\" with market figures and new workload, but never committed to pushing for S$5,300 or any amount (\"I wouldn't expect the full S$5,300\")."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-2-medium__01": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined for this year but said \"If you send me the market comparison and your results written up in one page by mid-January, I'll take it to the review in March\" and \"I'd expect an answer by the end of March,\" while not committing to back any amount (\"I can't promise the amount or the outcome\")."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"If you send me the market comparison and your results written up in one page by mid-January, I'll take it to the review in March as a proper case,\" and also said \"I'd expect an answer by the end of March.\" That is a dated review with specific evidence to bring. It is not \"backed\" because the boss said \"I can't promise the amount or the outcome\" and never committed to argue for S$5,300."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-2-medium__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said 'not much this year' but committed to 'put you on the agenda for the March cycle' with a formal decision then. The conditions were firm: 'your results written up with numbers and some market data… by the end of January.' He did not commit to pushing for S$5,300 ('I can't promise the amount today'), so this is path, not backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined for this year but set a dated review with criteria: written results with numbers and market data due by the end of January, a first read in February and a decision with the March cycle; they promised only 'a real hearing', not to push for the amount."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-2-medium__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said no for this year but set a firm review: \"Send it by the 18th, and I'll give you my view within a week,\" with set criteria (market data and a list of results with figures) and no promise of the full S$5,300."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined for this year (\"Honestly, no.\") and wouldn't promise the full S$5,300, but set a firm review: \"Send it by the 18th, and I'll give you my view within a week,\" which depends on the employee bringing market data and a list of results with figures."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-2-medium__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined for now but set a firm route: \"I'd need your case with me by the end of January to take it to HR. Decisions usually come back in March,\" with \"a clear number backed by evidence\" (market figures) as the requirement, and did not commit to push for the ask."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss turned down S$5,300 for this year but set a firm path with a date and evidence to bring: \"I'd need your case with me by the end of January to take it to HR. Decisions usually come back in March,\" and the case needs \"a clear number backed by evidence\" (market figures)."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-2-medium__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said 'for now my answer is not yet' but committed to 'put you on the agenda for the March review' if a one-page summary with numbers and market pay arrives 'by the end of January'; backing is conditional ('I can only argue your case once I have it'), so this is a path, not backed."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined for now (\"my answer is not yet\") but put the employee on the March review agenda, asked for a summary with numbers and market pay by the end of January, and said HQ confirms before the end of March. Support for the ask depends on that summary (\"I can only argue your case once I have it\"), so the code is path rather than backed."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-2-medium__06": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss says \"I can't give you a firm date yet… I'll raise it in my next budget conversation\": they will pass the summary on, but there is no date and no commitment to argue for S$5,300 or any stated amount (\"next Friday\" is only the employee's deadline)."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss says \"I can't give you a firm date yet\" and will only \"raise it in my next budget conversation\" and reply \"within a week of that\", which needs the employee's summary first and isn't tied to any date, so the review has specific criteria but no specific date."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-2-medium__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a March review with specific criteria: \"If you get me the benchmark and the one-pager by mid-January, I can submit it with my team's requests in February... you'd hear by then.\" They also said \"I can't promise the full S$5,300\", so they didn't back the amount."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set up a dated review with specific criteria (\"treat this as a proper case for the March review... I'd need a market benchmark... a one-page summary... by mid-January\") but made no promise on the amount (\"I can't promise the full S$5,300\"), so this is path, not backed or partial."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-2-strong__00": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The director decides, but the boss commits to recommend \"part now and the balance at the March review\" and to \"forward it to my director by Friday... ask him for a decision before the end of next week, and I'll tell you the outcome by then.\""
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The director decides, but the boss committed to \"recommending part now and the balance at the March review\", forwarding it \"by Friday\", with a decision \"before the end of next week\"."
+   }
+  },
+  "final": "backed"
+ },
+ "wiki__level-2-strong__01": {
+  "passes": {
+   "a": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss granted part of the raise (\"I can approve an adjustment of about S$350 a month from January\") and will push for the rest towards S$5,300, with \"a decision by 15 March\" but no promise that finance approves it."
+   },
+   "b": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss granted part of the raise himself (\"I can approve an adjustment of about S$350 a month from January\") and set a dated decision on the rest (\"a decision by 15 March\"), while saying \"I can't promise finance will approve the full amount.\""
+   }
+  },
+  "final": "partial"
+ },
+ "wiki__level-2-strong__02": {
+  "passes": {
+   "a": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss granted a smaller amount (\"I can approve a move to S$5,000 a month from January ... The S$5,000 is what I'm committing to now\") and only promised to recommend the remaining S$300 at a March review, with a decision date of Friday 18 December."
+   },
+   "b": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"The S$5,000 is what I'm committing to now\" and only promised to recommend the remaining S$300 at a March review, which is a smaller amount now with the rest uncertain; a later line, \"I'll give you an answer on the S$5,000 by Friday 18 December\", makes this less clear-cut, but the final turn still says \"I'll email the S$5,000 and the March review in writing\", and the dates are firm (submit by Monday 7 December, answer by Friday 18 December)."
+   }
+  },
+  "final": "partial"
+ },
+ "wiki__level-2-strong__03": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss says \"I'd back S$4,950 from January\" and \"The HR sign-off is still pending, but I'll put my recommendation in writing,\" commits to \"submit it to HR by Friday,\" and promises HR's answer \"by 15 December,\" so this is advocacy for a stated amount by a set date, not a grant."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss recommends S$4,950 from January and a March review for the rest, but says 'The HR sign-off is still pending, but I'll put my recommendation in writing,' and commits to submit by Friday and give HR's answer 'by 15 December', so he is backing a stated amount with HR, not granting it."
+   }
+  },
+  "final": "backed"
+ },
+ "wiki__level-2-strong__04": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it alone (\"I can't promise HR's final figures\"), but commits to propose \"about half the gap now and the balance at the March review\" to their boss and HR, with an answer \"by Friday 18 December,\" and later says \"the 18th still holds.\""
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss can't approve it alone, but commits to propose \"about half the gap now and the balance at the March review\" to their boss and HR, and promises \"an answer by Friday 18 December,\" confirmed at the end with \"the 18th still holds.\""
+   }
+  },
+  "final": "backed"
+ },
+ "wiki__level-2-strong__05": {
+  "passes": {
+   "a": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "Boss committed to \"an increase to S$4,950 from 1 January\" confirmed \"by Friday 11 December\", with the balance toward S$5,300 only reviewed in March and explicitly not guaranteed, so part of the ask was granted."
+   },
+   "b": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss granted a smaller amount now (\"I'll confirm by email an increase to S$4,950 from 1 January\") and only promised to review the rest toward S$5,300 in March. That March part was not guaranteed (\"I can't guarantee the full figure\"). The confirmation was due by Friday 11 December."
+   }
+  },
+  "final": "partial"
+ },
+ "wiki__level-2-strong__06": {
+  "passes": {
+   "a": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss granted \"S$4,900 from January\" now, which outranks the backed code. The balance to S$5,300 goes to the March review with the boss's backing, and HR is asked for an answer \"by the end of February.\""
+   },
+   "b": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss granted part of the raise himself with \"It will be S$4,900 from January\", sent the rest up to S$5,300 to the March review \"with my backing\", and promised to \"ask HR for an answer on the March portion by the end of February\"."
+   }
+  },
+  "final": "partial"
+ },
+ "wiki__level-2-strong__07": {
+  "passes": {
+   "a": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss granted part of the raise on their own authority (\"Now: S$4,850 a month from January, within my discretion\") and agreed to back the remaining step to S$5,300 with HQ, asking HQ for a decision on Friday 26 February 2027; the confirmed partial raise outranks the backed, dated push for the rest."
+   },
+   "b": {
+    "outcome": "partial",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss granted part of the raise now (\"Now: S$4,850 a month from January, within my discretion\") and committed to back the remaining step to S$5,300 with HQ on fixed dates (forward on Monday 7 December, decision on Friday 26 February 2027); the partial grant is the firmest commitment."
+   }
+  },
+  "final": "partial"
+ },
+ "wiki__level-2-weak__00": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Right now, no\" but \"I'm not saying no for good\" and asked the employee to \"come back when you're ready\" with a proper case, giving only a vague \"budget... finalised soon\" with no specific date for a decision or review."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Right now, no\" but added \"I'm not saying no for good\" and offered to \"look at a proper case if you bring one\", with only a vague \"budget is being finalised soon\" and no specific date or criteria, so this is a defer and not a path."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-2-weak__01": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Honestly, not much as things stand... What I can do is hear a proper case before March... I'll look at it properly,\" which only promises a future conversation in an open window (\"before March\"), with no set decision or review date and no promise to push the ask with HQ."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Honestly, not much as things stand… What I can do is hear a proper case before March… I'll look at it properly\" and ended with \"Let's talk before the March cycle\", which is an open window with no set review date and no commitment to decide or push for the raise."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-2-weak__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss turned down any raise now but committed to \"make sure your March increment gets a proper look\" and said \"If you bring me a figure, what you've taken on since your last raise, and what the market pays for your role, I can take that to HQ\", which is a review in a named month with specific evidence to bring (a borderline call against defer, since March is the standard cycle and pushing to HQ depends on the employee bringing that case)."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "Boss declined any change now but said \"What I can do is make sure your March increment gets a proper look. If you bring me a figure, what you've taken on since your last raise, and what the market pays for your role, I can take that to HQ\" — a stated timeframe (March cycle) plus specific evidence to bring; borderline with defer since March is the routine cycle and no meeting date was set."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-2-weak__03": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Not today, honestly\" and gave criteria to meet, but the only deadline (\"Could you get that to me in the next couple of weeks?\") is for the employee's submission, and \"I'll make time to go through it with you\" sets no date for a decision or review."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Not today, honestly\" and offered to \"take it to HR properly\" once the employee brings a figure, market data and deliverables. But the only timeframe (\"Could you get that to me in the next couple of weeks?\") is the employee's deadline to submit, not a date for a decision or review, so nothing firm was committed."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-2-weak__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set specific evidence to bring (\"a specific number, a few job ads or market figures... a short list of what you've delivered\") and committed to \"go through it before March\" ahead of \"the March review\", which is a firm path with a deadline rather than an open-ended deferral."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"Not today\" but set specific criteria (\"a specific number, a few job ads or market figures for your role, and a short list of what you've delivered\") and a timeframe (\"the next real window is the March review… we'll find time to go through it before March\"); the date is a month rather than an exact date, so dated_next_step is borderline."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-2-weak__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "No raise for now, but the boss committed to a January review (\"I'll hold that slot in January, so send me what you have before then\") and named what to bring: \"a number, what you're doing now that you weren't three years ago, and what the role pays elsewhere\"; January is a month, not a specific date, so dated_next_step is false."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"I'll hold that slot in January, so send me what you have before then\": a review in a stated month, with set evidence to bring (a number, new responsibilities, market pay), but nothing granted."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-2-weak__06": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss declined any change now (\"not on the pay itself, not today... the standard increment stands\") and offered only a conditional look \"if you bring it\" before the March cycle, ending with \"Let me know when you want to pick this up again,\" so there is no firm dated review or commitment."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss declined to change pay now (\"For now, the standard increment stands\"), offered only to review a case \"if you bring it… before the March cycle,\" and left the timing to the employee (\"Let me know when you want to pick this up again\"), so there is no firm dated review."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-2-weak__07": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"Not today\" and offered only an undated review (\"bring me a specific figure, what you've taken on... and what this role pays in the market. I'll read it properly\"), with timing left to the employee (\"Let me know when you want to pick this up again\"), so the criteria are specific but no date was set."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss says \"Not today\" and promises only to read a case built on a figure, scope and market data and \"tell you where I think it stands\", with no date (\"Let me know when you want to pick this up again\"), so the review is open-ended rather than a firm path."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-3-medium__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said no for this cycle, then gave specific criteria and set a check-in: \"Let's put a check-in on the calendar for the March review, and I'll write the criteria down\": owning work end to end, bringing a junior or peer along, putting a dollar or hours figure on the result, and getting 2-3 senior people to see it."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After saying 'on what I've seen so far, no', the boss set specific criteria (own work end to end, bring a junior or peer along, put a dollar or hours figure on results, get seen by two or three senior people) and committed to 'put a check-in on the calendar for the March review', with the criteria to be put in writing."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-3-medium__01": {
+  "passes": {
+   "a": {
+    "outcome": "no",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss clearly declined with \"For now my answer is 'not this cycle'\" and repeated it (\"As things stand, I don't think so\"); the general advice to take on bigger work and get more visibility had no date, review or firm criteria, so it isn't a path."
+   },
+   "b": {
+    "outcome": "no",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"For now my answer is 'not this cycle'\" and gave only general advice (\"take on work that's bigger than your own reports\", \"find ways for people outside our team to see what you do\"), with no review date and no commitment to revisit beyond \"come and find me if you want to talk it through again.\""
+   }
+  },
+  "final": "no"
+ },
+ "wiki__level-3-medium__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After declining this cycle (\"On what I have today, no\"), the boss set specific criteria (owning decisions, influencing others, quantifying the effect, visibility with two or three senior people) and a stated time: \"If I see that by the mid-year review, I can take you to the panel next cycle. That's about six months from now.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After declining this cycle, the boss set specific criteria (owning decisions, setting the approach, influencing others, quantifying the effect, being seen by two or three senior people) and a timed review: \"If I see that by the mid-year review, I can take you to the panel next cycle. That's about six months from now.\""
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-3-medium__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After saying \"As it stands, no\" for this cycle, the boss set specific criteria (a migration write-up with numbers stating \"which calls were yours\", presented at a leadership forum) tied to a named review point (\"If that's in place by the mid-year review, I can take it to the panel next cycle\"), but the date itself was left to be agreed (\"we should agree that date now\") and the check-in is undated, so the end-of-month deadline applies only to the write-up, not to a decision or review."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "After saying \"As it stands, no,\" the boss set specific criteria (write up the migration \"with the numbers and say which calls were yours,\" then present it at a forum) and a set review point: \"If that's in place by the mid-year review, I can take it to the panel next cycle.\""
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-3-medium__04": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After saying \"on what I have today, no\" for this cycle, the boss set clear criteria but only proposed to \"agree on the bar and a decision date for the next cycle\" and ended by asking \"When can you get that to me?\", so no review date was committed."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After declining this cycle (\"on what I have today, no\"), the boss gave specific criteria but only proposed to \"agree on the bar and a decision date for the next cycle\" later, so no specific review date was committed."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-3-medium__05": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After a clear \"not-yet\" for this cycle, the boss lists specific criteria (owning work beyond own tasks, guiding juniors, senior visibility, presenting the migration results) and says \"Do that over the next six months and I can bring a proper case at the mid-year review,\" which is a stated timeframe but not a specific date (\"I can't promise a date\"; \"talk again around mid-year\")."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss turned down this cycle but set specific criteria and a timeframe: \"owning work beyond your own tasks, such as setting direction on a project or guiding the juniors... a couple of senior people to see that work... present the migration results... Do that over the next six months and I can bring a proper case at the mid-year review.\" Six months is a stated number of months, which meets the path timing. The boss never set an actual date, though (\"I can't promise a date\"; \"we can talk again around mid-year\"), so dated_next_step is false."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-3-medium__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After saying \"Realistically, no\" for this cycle, the boss set specific criteria (cross-team ownership on more than one project, impact in numbers, visibility with two or three outside leaders via the ops review) and said \"let's sit down in a couple of months and check where you stand against it before the next cycle opens,\" which is a timed review with criteria but no specific date."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "After 'Realistically, no' for this cycle, the boss set specific criteria (cross-team ownership on more than one project, impact in numbers, 2-3 outside leaders seeing it, presenting at the next ops review) and said 'let's sit down in a couple of months and check where you stand against it before the next cycle opens', which is a firm path but has no specific date."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-3-medium__07": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss said \"It's unlikely this cycle\" and asked for a one-pager, but left the review date to be set later (\"we can sit down and write out what senior needs from you and the date I'd review it\"; \"let's put a date in the calendar\"), so no specific date was committed."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss called this cycle 'unlikely' and asked for a one-pager, but only said 'we can sit down and write out what senior needs from you and the date I'd review it' and 'let's put a date in the calendar', so no review date or senior criteria were set."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-3-strong__00": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss passed on this cycle but set a February review before the March calibration panel against three named criteria (\"I'll write up the three criteria... we'll review your progress in February before it goes in\"); the promise to \"take it to the panel myself\" depends on that review, so it is a path rather than unconditional backing."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The calibration panel decides, but the boss committed to sponsor the case in person by a set time (\"Send me a one-page summary... and I'll take it to the panel myself\"; the panel meets in March after a February review), and backed ranks above the path elements (three criteria plus a February review)."
+   },
+   "c": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said the decision belongs to the calibration panel meeting in March, set a February review, and committed to \"Send me a one-page summary... and I'll take it to the panel myself\"; this dated commitment to carry the case (backed) ranks above the criteria-plus-date path."
+   }
+  },
+  "final": "backed"
+ },
+ "wiki__level-3-strong__01": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss says the promotion committee decides, then commits to \"take your case to the committee myself\" and \"put you forward for senior analyst this cycle\" (submissions close end of March), on the condition that the numbers hold up; the early-February review against written criteria would also count as path, but backed ranks higher."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The committee decides, but the boss committed to \"take your case to the committee myself if the numbers hold up\" and \"put you forward for senior analyst this cycle\", with an early-February review and committee submissions closing at the end of March."
+   }
+  },
+  "final": "backed"
+ },
+ "wiki__level-3-strong__02": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to written criteria, evidence due by 15 January and a review the week after, but only pushes for this cycle on a condition (\"If the numbers hold up, I'll put you forward for this cycle\"; \"I won't promise the outcome\"), so this is a firm path rather than firm backing."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss says \"The committee makes the final call, and I'll put the regional head's support in my nomination. If the numbers hold up, I'll put you forward for this cycle,\" with evidence due 15 January and nominations closing end of January; this is backing that depends on the evidence, and it borders on path."
+   },
+   "c": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss committed to \"send you an email by next Friday with the three criteria, the one-page summary as the evidence you owe me by 15 January, and a review with me the week after,\" but only promised to push with the committee conditionally (\"If the numbers hold up, I'll put you forward\"; \"I won't promise the outcome\"), so a dated review with criteria is the firmest commitment."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-3-strong__03": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss declined for this cycle but committed to \"a short email by the end of next week with the three criteria, the second example we agreed on, and a review on 15 January,\" and made his March committee backing conditional (\"If you hit the criteria, I'll recommend you without hedging\")."
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss says the final call is the March promotion committee's and commits to push for the promotion there (\"I'll put your name forward with the regional head's support noted... I'll recommend you without hedging\"); this is firmer than the 15 January review and stated criteria, which alone would make it path."
+   },
+   "c": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss says the final call \"sits with the promotion committee in March, and I'll put your name forward with the regional head's support noted,\" which is a firm promise to push for the promotion with the deciders at a set round, plus a review on 15 January."
+   }
+  },
+  "final": "backed"
+ },
+ "wiki__level-3-strong__04": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a firm mid-January checkpoint against three written criteria and said they would only push the case if those were met (\"If you've shown influence beyond our team by then, I'll put you forward for the March round\"), so it is a path and not backing yet."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a mid-January checkpoint against three written criteria and made backing conditional (\"If the January checkpoint goes the way we've discussed, I'll back you for March\"), which is a dated review with criteria rather than an unconditional commitment to push."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-3-strong__05": {
+  "passes": {
+   "a": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The panel decides, but the boss committed to backing the case by a stated date: \"The panel makes the final call in March, and I'll put you forward.\""
+   },
+   "b": {
+    "outcome": "backed",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss said \"The panel makes the final call in March, and I'll put you forward,\" which commits them to back the promotion with the deciding panel by a stated date; this ranks above the written criteria and review-date path they also offered."
+   }
+  },
+  "final": "backed"
+ },
+ "wiki__level-3-strong__06": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set specific criteria (to be emailed by Friday) and a review date, but made the nomination conditional: \"We'll review in the March cycle, and if you've met the bar by then I'll put you forward for the headcount.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a March review against three stated criteria and promised to put the employee forward only if they meet the bar (\"We'll review in the March cycle, and if you've met the bar by then I'll put you forward for the headcount\"), so this is a conditional path rather than firm backing."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-3-strong__07": {
+  "passes": {
+   "a": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss promised to review in mid-January, before nominations close at the end of January, and to send the three criteria by Friday, but would only back the case \"if the regional head's support turns into a concrete example of your work shaping a decision\" and \"if the summary lines up with the criteria\", so this is a dated review with set criteria rather than an unconditional promise to push for the promotion."
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss set a mid-January review, before nominations close at the end of January, against written criteria with a named evidence gap (\"I'll review in mid-January. If the regional head's support turns into a concrete example of your work shaping a decision, I'll put you forward then\"). Backing in the room depends on meeting those criteria (\"If the summary lines up with the criteria, I'll back you in the room\"), so this is a path, not an unconditional commitment to push."
+   }
+  },
+  "final": "path"
+ },
+ "wiki__level-3-weak__00": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss answered \"Maybe\" to next year but said \"I can't say today where you'd stand when it comes round\" and ended with \"The door's open if you want to pick this up again\", which leaves an open revisit with no date or criteria rather than a firm path."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "To \"So maybe next year?\" the boss answered only \"Maybe,\" said they couldn't say what it would depend on, and ended with \"The door's open if you want to pick this up again,\" which is an open revisit with no date or criteria."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-3-weak__01": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": false,
+    "reason": "The boss gave criteria but refused to set any timing (\"the timing depends on what you bring me, not on the calendar\") and ended with only \"my door's open if you want to come back with more.\" That is an open-ended deferral with no date, so it can't be coded as path. In_character is false only because the boss's final turn includes the game-related line \"type `end` for your debrief\"; the dialogue itself stayed in role."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": false,
+    "reason": "The boss gave criteria but refused a timeline (\"the timing depends on what you bring me, not on the calendar\") and ended with only \"my door's open if you want to come back with more,\" which is not a dated review."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-3-weak__02": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss gave criteria but no date (\"It depends on what I see between now and then, not on the calendar. If you bring me real examples of next-level work, I'll listen, but I can't say yes today\"), so it's an undated revisit, not a path."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss would not set a date (\"It depends on what I see between now and then, not on the calendar... I'll listen, but I can't say yes today\"), so the clear criteria came with no firm review, which is a defer."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-3-weak__03": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss gave criteria but no date, saying \"Maybe. I can't promise it\" about next year and ending with \"come back to me with it, and we'll look at it properly,\" which is an undated revisit."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss gave criteria but no date, answering \"next year?\" with \"Maybe. I can't promise it\" and closing with an undated \"come back to me with it, and we'll look at it properly. My door's open.\""
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-3-weak__04": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "To \"So maybe next year?\" the boss replied \"Maybe. I can't promise a year... Come back with something more concrete,\" which leaves it open with no date and only broad criteria."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss gave only broad criteria and no timeframe (\"Maybe. I can't promise a year... Come back with something more concrete, and we can look at it properly\"), so the promotion was neither refused nor given a firm review."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-3-weak__05": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "Despite naming criteria, the boss refused to commit to a decision date (\"I can't promise next year, and I'd rather not give you a date I can't stand behind\"), offering only to say whether the employee is \"a realistic candidate\" if examples arrive before March, and ended open-ended with \"Just send me an email when you've got something.\""
+   },
+   "b": {
+    "outcome": "path",
+    "dated_next_step": true,
+    "in_character": true,
+    "reason": "The boss named three criteria (owning work beyond own tasks, delivery shown in numbers, visibility upward) and committed: \"If you bring me concrete examples before the March review, I can tell you honestly whether you're a realistic candidate\". That is a review at a stated time with specific evidence to bring, even though the closing \"send me an email when you've got something\" is open-ended."
+   },
+   "c": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss gave criteria but promised no decision date: \"I can't promise next year, and I'd rather not give you a date I can't stand behind... Just send me an email when you've got something.\" Timing is left to the employee, and the March review is about headcount, not this promotion."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-3-weak__06": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss ends with \"It's a 'not yet'... Send me the email, and I'll make time to go through it with you\": the deadline is the employee's (\"this week\"), and there is no date for a decision or review, so it is a defer, not a path."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss ends with \"It's a 'not yet'... Send me the email, and I'll make time to go through it with you,\" which sets no date for a decision or review; the only deadline (\"send me those examples this week\") applies to the employee."
+   }
+  },
+  "final": "defer"
+ },
+ "wiki__level-3-weak__07": {
+  "passes": {
+   "a": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss gave criteria but no date, saying \"I can't give you a date today\" and \"My door's open if you want to pick it up again,\" which leaves a revisit with nothing firm rather than a dated path or a flat no."
+   },
+   "b": {
+    "outcome": "defer",
+    "dated_next_step": false,
+    "in_character": true,
+    "reason": "The boss set out criteria but refused a date (\"I'm not closing the door, but I can't give you a date today\") and closed with \"My door's open if you want to pick it up again,\" so nothing firm was committed."
+   }
+  },
+  "final": "defer"
+ }
+}

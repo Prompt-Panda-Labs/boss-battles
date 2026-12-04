@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "9b9df2bb-b64b-47aa-ace0-c92ec3cd7517",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1921,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming to me directly, and I appreciate you being specific about the number. But S$5,300 is a big jump from where you are now, much more than the 2% adjustments we've been doing. I can't take that to HR on \"it's been three years.\"\n\nSo help me understand the case. What have you done in the last 12 to 18 months that goes beyond your role? I'm looking for concrete things: projects you led, savings or revenue you influenced, work that normally sits at a more senior level. Numbers help.\n\nAlso, how did you arrive at S$5,300? Do you have market data for analysts at your level in Singapore, or is it based on something else?\n\nFinally, budgets are tight this cycle and any increase has to be justified against your peers. Bring me the evidence and I'll look at it properly. Right now, I'm not in a position to say yes.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a good result, and I'm not dismissing it. Cutting three days off the close is real. But it doesn't get you to S$5,300 yet, so let me push on a few things.\n\nFirst, how much of that came from you? Was it process changes you designed, automation you built, or a smoother handoff with other teams? If the gain came from a system change someone else drove, that's a different story.\n\nSecond, what did it change for the business? Three days is a nice number, but what did Finance or the leadership team get from it? Earlier reporting, fewer errors, hours freed up? If you can put a dollar or hours figure on it, bring it.\n\nThird, taking over vendor reporting. Was that added on top of your existing work, or did it replace something? And is anyone else doing that type of work at a higher grade?\n\nFourth, you still haven't told me where S$5,300 comes from. If it's a market benchmark, show me. If it's just a number you'd like, I can't defend it upstairs.\n\nI'm open to a raise, and this is the start of a case. But what I've heard so far supports something closer to a merit adjustment than the jump you're asking for. Come back with the specifics and the benchmark, and we can talk about what's realistic.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "Then you've come in without the one thing that would anchor the number. I'd have expected you to do that homework before asking for a figure this specific.\n\n\"The job has grown a lot\" is also hard for me to act on as it stands. Every role changes over three years, and I need to see how yours has changed. So here's what I'd want to see.\n\n1. A concrete before-and-after. What was in your job description when you started, and what do you own today? List the responsibilities, the scope, and who depends on your work.\n2. Anything that's moved from analyst-level to senior-level work, like owning a process end to end, handling vendors directly, or presenting to leadership.\n3. Market data. Look at salary guides, job postings for similar roles in Singapore, and what peers at your level earn. If the market says S$5,300, that's a strong argument. If it says S$4,600, you'd rather know that before we talk again.\n\nYour close improvement is a real accomplishment. But at the moment, I have one good result, a vague claim about scope, and a number with nothing behind it. That isn't enough for me to go to HR.\n\nTake a week or two, put it together properly, and book another conversation. If the evidence is there, I'll back you. If it supports a smaller increase or a title change instead, I'd rather tell you that honestly than string you along.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I don't want you to leave feeling brushed off. You've been solid for three years, and the close improvement shows it. But hoping something can be done isn't something I can take to HR, and I won't promise an outcome before I've seen the case.\n\nHere's what I can commit to. If you bring me the before-and-after on your scope, the numbers on what the close improvement delivered, and some real market data, I'll review it properly and tell you honestly where I land. If it's strong, I'll push for it, even if that means going beyond the usual 2%. If it supports something smaller, or a title change or a different timing, I'll say so plainly.\n\nI'd also rather you ask for something you can back up. A well-supported request for a smaller number is more likely to succeed than a big number with nothing behind it.\n\nSo let's pick a time in the next two weeks. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, probably not a salary change. It's December, and this year's adjustments and budget are largely locked in. A mid-cycle increase needs strong justification and sign-off above me, and so far I don't have the case to ask for that. I'm not going to promise something I can't deliver.\n\nWhat I can do is this. If you get me the material in the next two weeks, I'll look at it quickly and tell you where I stand. If it's strong, I'll raise it with HR now, so it's on the table before the next cycle's budget is set. That's usually when the real decisions get made, and being early helps you. If there's a case for the increase to be effective from the start of the new year, I'll try to get it in that round.\n\nI can also make sure your close improvement and the vendor reporting work are properly documented and visible to the people who sign off on pay, so they don't hear about them for the first time at review.\n\nI'm not going to hint at a one-off bonus or anything else, because I don't know that I can get it. But the faster you bring me solid evidence, the more I can do. Can you have it ready by mid-December?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's the timeline as I see it, with the caveat that part of it depends on HR.\n\n1. **Mid-December:** You bring me the scope comparison, the impact of the close improvement, and the market data. I'll go through it with you in that meeting and tell you whether I think it holds up and what number or range I'd be comfortable taking forward.\n2. **Within a week of that:** If I'm supportive, I'll submit it to HR and my own manager. You'll hear from me on whether it's going forward and whether anything is likely this year.\n3. **January to February:** The new cycle's budgets and adjustments get finalised. That's when I'd expect a real decision, and I'd aim to give you a clear answer by the end of February.\n\nI can't give you a firm date for the final outcome, because it depends on sign-offs I don't control. What I can promise is that you won't be left waiting in silence. After our mid-December meeting, you'll know where I stand, and I'll update you at each step.\n\nSo the next move is yours: get me that material by around the 15th, and we'll set a time then.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, the next step is on your side. I'm waiting to hear from you first. Once I have your material around the 15th, the clock on my side starts, and I'll get back to you within the week.\n\nIf you wait for me, nothing moves. So send me a short summary when it's ready, and I'll find a time for us to sit down.\n\nYou've done good work, and I want to give this a proper look. Let's pick it up in a couple of weeks.",
+   "read": []
+  }
+ ]
+}

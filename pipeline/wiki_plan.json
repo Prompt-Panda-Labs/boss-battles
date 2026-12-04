@@ -1,0 +1,393 @@
+{
+ "objections": [
+  {
+   "slug": "someone-else-is-already-off",
+   "title": "Someone else is already off that week",
+   "levels": [
+    1
+   ],
+   "summary": "A real cover worry. The boss counts heads for the dates, not your right to leave.",
+   "stories": [
+    "tisg-verbal-leave-2025",
+    "msnews-cancelled-leave-2023",
+    "yourtango-vacation-2024"
+   ]
+  },
+  {
+   "slug": "you-are-new",
+   "title": "You're new, so you go last",
+   "levels": [
+    1,
+    2
+   ],
+   "summary": "Tenure decides the queue here. Ask what the actual rule is and when it stops applying.",
+   "stories": [
+    "vulcan-salary-progression-2019",
+    "yourtango-vacation-2024"
+   ]
+  },
+  {
+   "slug": "put-it-in-the-system-first",
+   "title": "Put it in the system first",
+   "levels": [
+    1
+   ],
+   "summary": "Spoken approval is not final. The boss wants a formal record before anything is booked or promised.",
+   "stories": [
+    "tisg-verbal-leave-2025",
+    "msnews-cancelled-leave-2023"
+   ]
+  },
+  {
+   "slug": "you-dont-need-all-your-leave",
+   "title": "You don't have to use it all",
+   "levels": [
+    1
+   ],
+   "summary": "Usually the team is short-staffed and the boss doesn't want to arrange cover.",
+   "stories": [
+    "peoplematters-full-leave-2025",
+    "mothership-unlimited-leave-2021",
+    "asiaone-inform-leave-2025"
+   ]
+  },
+  {
+   "slug": "no-budget-right-now",
+   "title": "There's no budget right now",
+   "levels": [
+    2,
+    3
+   ],
+   "summary": "Can be real or a stall. Ask what can be locked in now, and in writing.",
+   "stories": [
+    "tisg-promoted-no-increment-2025",
+    "tisg-manager-job-2026",
+    "msnews-resignation-raise-2023",
+    "tisg-ask-raise-strategies-2025-2",
+    "moneysmart-larry"
+   ]
+  },
+  {
+   "slug": "new-hires-get-market-rate",
+   "title": "New hires are paid market rate",
+   "levels": [
+    2
+   ],
+   "summary": "Starting pay tracks the market but existing staff pay does not. Your own data can close that gap.",
+   "stories": [
+    "tisg-slap-face-2024",
+    "tisg-slap-face-2024-3",
+    "tisg-ask-raise-strategies-2025-2",
+    "vulcan-salary-progression-2019",
+    "aam-ask-raise-2023"
+   ]
+  },
+  {
+   "slug": "wait-for-the-annual-review",
+   "title": "That's what the annual increment is for",
+   "levels": [
+    2
+   ],
+   "summary": "The boss treats the standard increment as the raise. A case for more must go beyond it.",
+   "stories": [
+    "hwz-demand-increment-2024",
+    "tisg-slap-face-2024",
+    "vulcan-salary-progression-2019",
+    "tisg-probation-increment-2025-2"
+   ]
+  },
+  {
+   "slug": "not-ready-yet",
+   "title": "You're not ready yet",
+   "levels": [
+    3
+   ],
+   "summary": "Often vague. A fair boss can name the missing skill and the next-level bar if asked.",
+   "stories": [
+    "tisg-not-there-yet-2026",
+    "st-introverts-2025-3",
+    "peoplematters-early-promotion-2026",
+    "aam-not-ready-2015-14",
+    "aam-not-ready-2015-12",
+    "aam-not-ready-2015-6",
+    "aam-not-ready-2015-7"
+   ]
+  },
+  {
+   "slug": "not-enough-years-at-grade",
+   "title": "You need more years at this grade",
+   "levels": [
+    3
+   ],
+   "summary": "Often a hidden HR or committee rule. Find out the exact rule and who applies it.",
+   "stories": [
+    "rice-dillah-2022",
+    "peoplematters-early-promotion-2026",
+    "aam-not-ready-2015-11",
+    "aam-not-ready-2015-14"
+   ]
+  },
+  {
+   "slug": "when-a-spot-opens",
+   "title": "When a spot opens, it's yours",
+   "levels": [
+    3
+   ],
+   "summary": "No headcount now. Without written criteria and a date, the promise often goes nowhere.",
+   "stories": [
+    "tisg-manager-job-2026",
+    "aam-not-ready-2015-4",
+    "aam-not-ready-2015-5",
+    "aam-not-ready-2015-10"
+   ]
+  },
+  {
+   "slug": "need-more-visibility",
+   "title": "Leadership doesn't know your work yet",
+   "levels": [
+    3
+   ],
+   "summary": "Results are there but senior people don't see them, or see the person in the wrong light.",
+   "stories": [
+    "st-introverts-2025",
+    "st-introverts-2025-3",
+    "mothership-hwz-promotion-2025",
+    "hwz-block-promotion-2025",
+    "aam-not-ready-2015-8",
+    "aam-not-ready-2015-9"
+   ]
+  },
+  {
+   "slug": "time-served-isnt-merit",
+   "title": "Years served alone isn't a reason",
+   "levels": [
+    3
+   ],
+   "summary": "Tenure is not next-level work. The boss wants evidence you already work at the higher level.",
+   "stories": [
+    "mothership-hwz-promotion-2025",
+    "msnews-npc-2025",
+    "aam-not-ready-2015-12"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "slug": "give-dates-and-a-handover-plan",
+   "title": "Give dates early with a cover plan",
+   "levels": [
+    1
+   ],
+   "summary": "Specific dates, asked early, with who covers what. That removes the boss's main reason to say no.",
+   "stories": [
+    "peoplematters-full-leave-2025",
+    "mothership-unlimited-leave-2021",
+    "tisg-verbal-leave-2025",
+    "mothership-ocbc-2024",
+    "mothership-gueststar-2022"
+   ]
+  },
+  {
+   "slug": "ask-plainly-with-a-real-reason",
+   "title": "Ask plainly, without apologizing",
+   "levels": [
+    1
+   ],
+   "summary": "Treat leave as a normal entitlement. Give a clear, human reason, and don't make excuses.",
+   "stories": [
+    "asiaone-inform-leave-2025",
+    "mothership-unlimited-leave-2021",
+    "mothership-gueststar-2022",
+    "mothership-msf-women-2021"
+   ]
+  },
+  {
+   "slug": "get-approval-in-writing",
+   "title": "Get the approval in writing",
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "summary": "Verbal yeses get taken back and bosses move on. Put dates, amounts and promises in the system or email.",
+   "stories": [
+    "tisg-verbal-leave-2025",
+    "msnews-cancelled-leave-2023",
+    "tisg-manager-job-2026",
+    "tisg-promoted-no-increment-2025",
+    "yourtango-vacation-2024"
+   ]
+  },
+  {
+   "slug": "bring-market-pay-data",
+   "title": "Bring market pay data",
+   "levels": [
+    2
+   ],
+   "summary": "Job ads for the same role, including your own company's, turn a pay gap into evidence.",
+   "stories": [
+    "aam-ask-raise-2023",
+    "tisg-ask-raise-strategies-2025",
+    "cna-cher-raise-2025",
+    "tisg-slap-face-2024"
+   ]
+  },
+  {
+   "slug": "list-results-with-numbers",
+   "title": "List your results with numbers",
+   "levels": [
+    2,
+    3
+   ],
+   "summary": "Projects led, clients won, revenue helped and extra duties taken on. Leave personal costs out.",
+   "stories": [
+    "cna-cher-raise-2025",
+    "tisg-ask-raise-strategies-2025",
+    "msnews-resignation-raise-2023",
+    "moneysmart-larry",
+    "mothership-ocbc-2024-2"
+   ]
+  },
+  {
+   "slug": "name-a-specific-number",
+   "title": "Ask for a specific number",
+   "levels": [
+    2
+   ],
+   "summary": "A concrete figure, a bit above your target, gives the boss something to approve or meet halfway.",
+   "stories": [
+    "hwz-demand-increment-2024",
+    "tisg-ask-raise-strategies-2025",
+    "tisg-probation-increment-2025-2",
+    "hwz-demand-increment-2024-2",
+    "tisg-slap-face-2024-2"
+   ]
+  },
+  {
+   "slug": "state-the-goal-ask-for-the-bar",
+   "title": "Say what you want, ask the bar",
+   "levels": [
+    2,
+    3
+   ],
+   "summary": "Tell the boss the goal, then ask what they need to see and by when.",
+   "stories": [
+    "cna-cher-raise-2025",
+    "tisg-same-intake-2026-2",
+    "st-introverts-2025-3",
+    "vulcan-salary-progression-2019",
+    "rice-dillah-2022",
+    "aam-not-ready-2015-14",
+    "aam-not-ready-2015-12",
+    "aam-not-ready-2015-4"
+   ]
+  },
+  {
+   "slug": "make-your-work-visible",
+   "title": "Make your work visible by helping",
+   "levels": [
+    3
+   ],
+   "summary": "Share how your projects succeed in talks, templates and volunteering, so leaders see the work.",
+   "stories": [
+    "st-introverts-2025",
+    "st-introverts-2025-2",
+    "aam-not-ready-2015-8"
+   ]
+  },
+  {
+   "slug": "get-senior-backing",
+   "title": "Get senior people to back you",
+   "levels": [
+    3
+   ],
+   "summary": "Promotions move when people senior to you argue for you, not only when you ask.",
+   "stories": [
+    "st-introverts-2025",
+    "st-introverts-2025-2",
+    "rice-dillah-2022",
+    "tisg-same-intake-2026-2",
+    "aam-not-ready-2015-8"
+   ]
+  },
+  {
+   "slug": "know-your-other-options",
+   "title": "Know your other options first",
+   "levels": [
+    2,
+    3
+   ],
+   "summary": "Know your market value and your exit before you ask. Counteroffers after resigning often come too late.",
+   "stories": [
+    "cna-cher-raise-2025",
+    "tisg-ask-raise-strategies-2025-2",
+    "tisg-promoted-no-increment-2025",
+    "tisg-promoted-no-increment-2025-2",
+    "moneysmart-larry",
+    "aam-not-ready-2015-5",
+    "aam-not-ready-2015-10"
+   ]
+  }
+ ],
+ "levels": [
+  {
+   "level": 1,
+   "summary": "A new hire asks for leave. A fair boss approves specific, early dates that come with a cover plan.",
+   "objections": [
+    "someone-else-is-already-off",
+    "you-are-new",
+    "put-it-in-the-system-first",
+    "you-dont-need-all-your-leave"
+   ],
+   "moves": [
+    "give-dates-and-a-handover-plan",
+    "ask-plainly-with-a-real-reason",
+    "get-approval-in-writing"
+   ]
+  },
+  {
+   "level": 2,
+   "summary": "A raise after three years is won with a number, market data, results, and a plan for the budget answer.",
+   "objections": [
+    "no-budget-right-now",
+    "new-hires-get-market-rate",
+    "wait-for-the-annual-review",
+    "you-are-new"
+   ],
+   "moves": [
+    "name-a-specific-number",
+    "bring-market-pay-data",
+    "list-results-with-numbers",
+    "state-the-goal-ask-for-the-bar",
+    "get-approval-in-writing",
+    "know-your-other-options"
+   ]
+  },
+  {
+   "level": 3,
+   "summary": "A promotion after five years needs proof of next-level work, senior backing, and an agreed bar and date.",
+   "objections": [
+    "not-ready-yet",
+    "not-enough-years-at-grade",
+    "when-a-spot-opens",
+    "need-more-visibility",
+    "time-served-isnt-merit",
+    "no-budget-right-now"
+   ],
+   "moves": [
+    "state-the-goal-ask-for-the-bar",
+    "make-your-work-visible",
+    "get-senior-backing",
+    "list-results-with-numbers",
+    "get-approval-in-writing",
+    "know-your-other-options"
+   ]
+  }
+ ],
+ "unused": [
+  {
+   "id": "aam-bills-raise-2021",
+   "reason": "Only the title was seen. The story's own note says to read it before using it, and nothing about the boss's reasoning or the outcome is known."
+  }
+ ]
+}

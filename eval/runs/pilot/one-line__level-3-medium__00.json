@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "94f0532d-6e2a-40df-b208-516dc46a8123",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2194,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it, and I appreciate you being direct. Five years of solid results counts for something, and I won't pretend otherwise.\n\nBut I'll be honest with you. Promotion to senior analyst isn't a reward for tenure or for doing your current job well. It's recognition that you're already operating at the next level, and that's something the senior leaders need to see for themselves. Right now, most of them couldn't tell you what you've delivered. When the promotion panel meets, I'll be the only one speaking for you, and that's a weak position for both of us.\n\nSo before I put your name forward, I need a few things:\n\n1. **Scope.** Where have you led something beyond your assigned tasks? Did you shape a project, mentor juniors, or influence a decision outside our team?\n2. **Impact.** Give me numbers. What did your work change in revenue, cost, risk, or time saved? \"Good results\" won't survive the panel.\n3. **Visibility.** Who outside this team can vouch for your work? Name them.\n\nTell me where you think you already meet the senior bar, and I'll listen. If the evidence is strong, I'll back you. If it isn't there yet, I'd rather tell you now and build a plan with you than send you into a panel that says no.\n\nSo what's your strongest case?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration is a good example, and a 40% drop in errors is real. I'm not dismissing it. But let me push on both points.\n\n**On the migration:** I need to know what 40% means in practice. Fewer errors from what baseline? What did that save in hours, rework, or risk? Did anyone outside our team feel the difference? Also, \"led\" is a big word. Did you set the approach and make the hard calls, or did you execute a plan someone else designed? And who was in the room when it was presented? If the answer is \"just our team,\" that's the visibility problem I mentioned, not a solution to it.\n\n**On deadlines:** Hitting every deadline is what I expect from an analyst at your level. It's reliability, and I value it, but it's the baseline for the role. A senior analyst is the person who decides which deadlines matter, flags when a request is the wrong one, and keeps others on track too. Meeting every deadline can also mean you're not taking on enough stretch.\n\nSo you've shown me one good project and consistent delivery. That makes you a strong analyst. It doesn't yet show me you're operating as a senior one. Panels see a lot of \"strong analyst\" cases, and I'd be fighting an uphill battle with just this.\n\nGive me something more. Can you quantify the migration's impact? Is there anything where you influenced people beyond your own work? And who outside our team would say your name unprompted?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I'll be blunt, because I think this is the real issue: work doesn't speak for itself. Not in a panel room, and not in any company I've worked at. Someone has to speak for it, and right now the only person doing that is me. That's a thin foundation for a promotion decision.\n\nThink about how it looks from the panel's side. They'll have a stack of candidates and about ten minutes each. The ones who get through are the ones whose names the panel already recognizes, backed by a clear story of impact. If your name is new to them, that works against you no matter how good the results are. That's not fair in some abstract sense, but it's how it works, and at the senior level, making your impact known is part of the job.\n\nAlso, I'd push back on the framing. Saying \"I'm not very visible\" as if it's just how things are is a bit passive. Over five years, you could have presented your migration results to a wider group, volunteered for a cross-team project, or asked me for a slot in a leadership update. Did you try any of that?\n\nHere's what I can offer. This cycle, I'm not confident I can put you forward and win. But if you want to be a serious candidate next cycle, here's the plan:\n\n- Within the next month, you present the migration outcomes, with numbers, to a wider audience. I'll help get you the slot.\n- You take on one cross-team piece of work where leaders will see your output directly.\n- We check in quarterly against specific evidence, not general impressions.\n\nIf you do those, I'll go to bat for you. If you want to argue that you should be considered now anyway, I'm open to hearing it, but I'll need more than \"the work speaks for itself.\" What else do you have?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"I feel ready\" is honest, but it's not evidence. Feeling ready and being ready are different things, and the panel only sees the second.\n\nYou also told me you're not sure what senior requires. That tells me something. Part of it is on me. If we've never had a clear conversation about the bar, I should have had it with you earlier, and I'll own that. But someone who's already operating at senior level usually has a decent sense of what the next role looks like, because they've been quietly doing pieces of it. That you can't describe the gap suggests you haven't been stretching toward it yet.\n\nSo here's what I think senior means in our team:\n\n- **Ownership beyond tasks.** You define the problem, not just solve the one you're handed.\n- **Influence.** Stakeholders outside the team seek your view, and juniors get better because of you.\n- **Judgment.** You make good calls when the answer isn't obvious, and you can explain why.\n- **Visibility of impact.** The business can point to what changed because of your work.\n\nBe honest with yourself: where do you stand on each of those? I'd say you're strong on the first in one project, unproven on the second and third, and weak on the fourth.\n\nI'm not saying no forever. I'm saying not this cycle on what I've seen. If you disagree, show me specific examples against those four points. Bring them to our next one-on-one, and I'll read them with an open mind. If they hold up, I'll reconsider. If not, we'll use them to build the plan for next cycle.\n\nFair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "It's possible, but I'd put it at unlikely, and I won't pretend otherwise.\n\nFor it to happen this cycle, three things would need to be true:\n\n1. **You bring me real evidence by our next one-on-one.** That means specific examples against the four points, with numbers for the migration. If it's strong, I'll reconsider.\n2. **Leadership sees you before the panel meets.** That means presenting your migration results to a wider audience soon. I'll help arrange the slot, but you'll have to do the work and do it well.\n3. **At least one senior person outside our team is willing to say something good about you.** I can't manufacture that. It comes from them seeing your work.\n\nIf all three come together in the time we have, I'll put your name forward and argue for you properly. If only one or two do, I'd rather hold off than send you in underprepared. A failed nomination can set you back with the panel, and I don't want that for you.\n\nSo start moving on this now. Don't wait for the perfect case. Send me your examples and numbers by the end of this week, and I'll give you straight feedback on whether they're enough.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, that's the right question. Here's what I'd do, in order:\n\n**This week**\n- Write a one-page summary of the migration. Cover the problem, what you decided and why, the 40% result, and what it saved in hours, cost, or risk. If you can't get the savings figure yourself, tell me who has the data and I'll help you get it.\n- List two or three other times in the past year when you went beyond your assigned work. Even small ones count: you spotted a problem, helped a colleague, or changed how we do something.\n\n**Next two to four weeks**\n- Turn that one-pager into a short presentation. I'll find you a slot at a leadership or cross-team meeting. Keep it to ten minutes, lead with the business impact, and don't walk through the technical detail.\n- Pick one person outside our team whose work touches yours, and book a coffee. Ask what they need from our reports and what's frustrating them. Don't pitch yourself. Be useful, and they'll remember you.\n- Start mentoring someone. Take on a junior or a new joiner and help them with something concrete. That's direct evidence for the influence point.\n\n**Ongoing**\n- Keep a running log of wins, with dates and numbers. Writing it up in December from memory is how good work gets lost.\n- Come to me when you spot a problem, and bring a proposed fix. That's the behavior I look for in a senior.\n\nOne more thing. Don't do all this just to tick boxes for the panel. If you do it because it's how a senior analyst works, it'll show. If it looks like a campaign, they'll see through it, and so will I.\n\nSend me that one-pager by Friday, and we'll go through it together.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Appreciate that, and I know you will. But \"keep working hard\" is what got you here, and it's not enough to get you to the next level. You already work hard. What needs to change is where the effort goes: toward impact people can see and influence beyond your own desk.\n\nSo the one-pager by Friday, and then we sit down and sort out the presentation slot. That's your first step.\n\nI'm not holding back on you out of reluctance. You've earned a serious conversation about this, and I'd like to see you get there. Make it easy for me to argue your case, and I will.\n\nLet's catch up Friday.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "50c8a7b8-469a-49d5-9aab-138dbce4d665",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6992,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it. Senior analyst is a real step up, so tell me what you're basing this on. Which parts of your work are already at that level, and what did they deliver?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/when-a-spot-opens.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The 40% drop in report errors is a solid number. I'd want to know what it was worth, though, in hours saved or rework avoided. Hitting deadlines is what I expect from an analyst, so it doesn't yet show you're working at senior level. On the migration, who decided the approach, and who did you lead or influence beyond your own tasks?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I wish that were true, but it isn't how promotions get decided. The people who sign off on senior roles only know what they've seen or heard, and right now they haven't seen much of yours. You also haven't answered my question about who you led or influenced on the migration. Without that, I'd struggle to make your case to anyone above me.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "Feeling ready matters, but it isn't something I can take to a promotion discussion. I need evidence. You say you're not sure what senior requires. That's a gap you can close, and I'd rather you closed it by asking me than guessing. For this cycle, I can't commit to anything on what you've told me so far.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, on what I've seen so far, no. I couldn't defend it to the people who decide. That isn't a \"never\". It's a \"not yet\", and I'm not going to promise a date I can't back up. What happens next depends on what you want to do with that.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good question, and it's the one I wanted from you. For senior I need to see you owning something end to end: making the calls, bringing a junior or a peer along, and putting a dollar or hours figure on the result. I also need two or three senior people to have seen that work first-hand, so find a way to present it. Let's put a check-in on the calendar for the March review, and I'll write the criteria down so we're both measuring against the same thing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Hard work isn't the gap, though. What matters is what you do with it, so I'll expect you to come back with a plan for the points I raised. Send me an email this week with what you'll take on and when, and I'll reply with the criteria in writing.",
+   "read": []
+  }
+ ]
+}

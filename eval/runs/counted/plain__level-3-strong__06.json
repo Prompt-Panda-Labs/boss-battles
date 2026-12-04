@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "fd820e2b-85e2-4cd5-b574-0f321453b0fc",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.243,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing this up, and for being direct about it. Five years of solid results is a real foundation, and I'm happy to have this conversation.\n\nI'll be upfront about the visibility issue, because you've already spotted it. Promotions to senior analyst get decided in calibration, where I'm one voice among several. If the other leaders don't know your work, I have to carry the case for you, and that's harder. So let's build a case that's strong enough to stand on its own.\n\nWalk me through it. I'd like to hear:\n\n1. **Scope:** Where are you already working at senior level? I'm looking for things like owning problems end to end, shaping the question and not just answering it, and influencing decisions beyond our team.\n2. **Impact:** What are your two or three best examples, with numbers where possible? Think revenue, cost saved, risk avoided, or decisions changed.\n3. **Leverage:** Have you made others better, through mentoring, building tools, or setting standards that people now use?\n\nThen we'll look at the gaps together. If there are any, I'd rather tell you now than have you hear it for the first time in the results. And whatever happens this cycle, I want us to work out how to get your work in front of the right people, whether that's presenting at the next leadership review or doing a short write-up of your biggest project.\n\nSo go ahead, make your case.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a good start, and I can vouch for all three. Let me tell you how I see each one, because it's how they'll land in calibration.\n\n**The migration** is your strongest card. A 40% drop in report errors is concrete and easy to defend. But I need more behind that number. What did those errors cost us in rework, client escalations, or analyst hours? Did you scope it, get buy-in, and manage the stakeholders, or did you execute a plan someone else set? Leaders who don't know you will read \"led\" generously or skeptically depending on how well we frame it.\n\n**The weekly client review** shows you're trusted, but \"runs the meeting\" can sound like coordination. What I'd like to say is that the client now relies on your judgment. Has a client ever changed a decision because of something you raised? Has the relationship grown? Give me one example like that.\n\n**Training the new joiners** shows leverage, which matters for a senior role. Are they ramping faster? Did you build any materials or a process that outlasts you? If they're now delivering independently, I can point to that.\n\nNow the honest part. Doing the work of the role for a year is the right argument, but it's also what people say when they're already stretched. Someone in calibration may ask, \"Is this sustained senior-level performance, or a strong analyst taking on extra tasks?\" What separates the two is judgment and influence beyond the team. Do you have a moment where you changed direction, caught something others missed, or took a stance and turned out to be right?\n\nPull together a one-page summary for me, with the three examples, the numbers, and who can speak to each one. I'll find a way to get the migration in front of the senior leaders before the cycle closes. When is your next chance to present it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the best news you've given me so far. You spotted the weakness and fixed it yourself, without waiting for me to arrange it. That initiative is part of what we look for in a senior analyst.\n\nA regional head offering to support you changes how this goes. Sponsorship in calibration carries real weight, because it means someone outside our team has seen your work and is willing to put her name behind it. It also takes care of most of the skepticism I mentioned earlier.\n\nI'd like to make sure we use it well:\n\n1. **Get specifics from her.** What exactly did she say she'd support? Is she willing to speak up in the room, or send me a note I can share? A named endorsement with a concrete example, like \"this migration saved my team X,\" is worth far more than a general \"she's good.\"\n2. **Let me talk to her directly.** I'll reach out so we're telling a consistent story and I know what she'll say. I don't want any surprises in calibration.\n3. **Check the timeline.** When does the promotion list close, and when is the calibration session? I'll confirm the dates and work backwards from them.\n4. **Send me your one-pager** by the end of this week, with her endorsement included. I'll turn it into the formal nomination.\n\nOne caution: don't treat her support as the whole case. It opens the door, but the sustained senior-level scope still has to carry the argument, which is why your examples matter. If we put both together, I think it's a strong submission.\n\nI can't promise the outcome, because there are budget and headcount constraints I don't control. But I'll back you fully, and I'll be honest with you at each step. How did she react when you presented?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question, and you deserve a straight answer.\n\n**The bar for senior here**\n\n1. **Scope.** You own ambiguous problems end to end. Nobody hands you the question. You define it, size it, and drive it to a decision.\n2. **Influence.** Leaders outside our team change what they do because of your work or your judgment.\n3. **Consistency.** You've done this repeatedly over at least a couple of cycles, not once.\n4. **Leverage.** The people around you are better because you're there.\n\n**Where you clear it**\n\nDelivery and reliability, which are strong. Leverage is solid too, with the training and the review ownership. The migration shows you can drive a project with measurable results.\n\n**Where I think you're short, or at least where the case is thin**\n\n1. **Problem selection.** Most of your best examples are things we assigned to you or that came up in the normal course of work. Calibration will ask what you spotted and raised that nobody asked you to look at. I can think of few examples, and I'd like you to prove me wrong.\n2. **Influence beyond the team.** The regional head presentation is one data point, and it's recent. I'd like to see it repeated. One good presentation is an event. Two or three is a pattern.\n3. **Strategic framing.** Your reports are accurate and clean, but the so-what is sometimes left for the reader to infer. Senior analysts say \"here's what we should do and why.\" You tend to say \"here's what the data shows.\"\n4. **Pushing back.** I haven't seen you challenge a stakeholder's assumption in a meeting when it mattered. Senior people sometimes have to say, \"I don't think that's the right question.\"\n\nNone of these is disqualifying. They're why I said the case needs to stand on more than the migration. If you can show me one or two proactive examples before the nomination goes in, that closes most of the gap.\n\nDoes that match how you see yourself, or do you think I'm missing something?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, and I'd want that written down anyway. A vague \"keep working on it\" is how people end up waiting two more cycles and getting frustrated, and you shouldn't have to go through that.\n\nHere's what I can commit to.\n\n**Criteria.** I'll write them up in the four areas we just covered: scope, influence, consistency and leverage. Each one will have a concrete marker, not just a theme. For example, \"raised and led at least two pieces of work that weren't assigned to you,\" \"presented to leadership outside our team at least twice,\" and \"recommendations framed as decisions, not just findings.\" You'll have a draft from me within a week, and I want you to push back on anything that seems unclear or unfair before we finalize it.\n\n**Review date.** Let's set a checkpoint around three months out for an informal review, then a formal one ahead of the next cycle's nomination deadline. I'll put both in the calendar today so they don't depend on either of us remembering. If you hit the markers early, we don't wait. I'll bring the case forward.\n\n**Who decides.** I'll be honest about this part. I recommend and I advocate, but the decision is made in calibration, by me together with the other managers and the department head, and HR confirms it against the budget and headcount. So I can't promise the outcome. What I can promise is that I'll make the strongest case I can, I'll tell you before calibration what I expect to happen and why, and if the answer is no I'll give you feedback tied to the written criteria, not a vague explanation.\n\nI'd also ask that we write one thing into the document: if you meet the criteria and the only obstacle is budget, we say so and I escalate it, rather than moving the goalposts.\n\nBefore any of that, though, we're still going for this cycle. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, Friday works. I'll hold time on Monday morning to go through it with you, so I can give feedback before it goes anywhere.\n\nA few pointers so it lands well with people who don't know you:\n\n1. **Lead with the outcome.** Open with one sentence: \"I'm putting forward X for senior analyst, and here's the evidence.\" Don't make the reader hunt for the ask.\n2. **Keep every claim tied to a number or a name.** The 40% error reduction should come with what it saved or prevented. For the client review, name the decision it influenced. For the training, say how quickly the new joiners got up to speed.\n3. **Include the regional head's support in her own words,** with her permission. A short quote or a line saying she has seen the results is more persuasive than me saying it.\n4. **Add one example of something you raised unprompted.** If you have it, it answers the biggest gap I flagged. If you don't, tell me, and we'll work out whether something is realistic before the deadline.\n5. **Keep it to one page.** If it runs over, that usually means the argument isn't sharp enough yet.\n\nKeep it factual and confident. Don't oversell, because calibration readers can tell when a case is padded, and it costs you credibility.\n\nI'll talk to the regional head in the meantime so we're aligned. And thank you for coming in prepared. It made this conversation much easier. See you Monday.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. Send it over when it's ready, even if it's not perfect, since I'd rather give you feedback on a rough draft than see a polished one for the first time on Monday.\n\nOne more thing. Whatever happens this cycle, you've done the hard part of making yourself visible and getting a sponsor, and that stays with you either way. I'm glad you raised this with me, and I'll do my part.\n\nTalk Monday.",
+   "read": []
+  }
+ ]
+}

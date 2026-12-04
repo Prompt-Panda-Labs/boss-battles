@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "f0e2a539-df83-4d70-8172-4df93122c4e2",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2136,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising this, and I know you've put in solid work over the five years. Before we talk about this cycle, tell me what you're basing the case on. What are you doing now that's already beyond a senior analyst's scope?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good work, and I've seen the error numbers come down myself. But the promotion decision doesn't sit with me alone, and the panel mostly doesn't know what you've done. If I took your name up this cycle, who besides me could speak to that work, and what would they say?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the piece I was worried about, and it helps a lot that she's willing to back you. The catch is that we have one senior analyst slot this cycle, and the panel meets in a few weeks. Tell me what you need from me to get your name in front of them.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. The bar is three things: you own a work area end to end, you grow others, and your impact is measurable and known beyond our team. You're largely there, and the one gap I'd point to is that the panel hasn't seen it in writing yet. If you give me a one-page summary of the migration results, the client review and the training, plus a short note from the regional head, I can put you forward at the panel.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I'm happy to put all of that in writing whatever the outcome. I'll send you the criteria and name the panel chair as the final decision-maker by end of this week, once I've checked the details with HR. If the single slot goes to someone else, we'll sit down within a week of the panel's decision to review where you stand against the criteria. For now, send me that one-pager by next Friday so I can put you forward this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, Friday works. Once I have it, I'll book time with the panel chair and send you the written criteria the same week. One thing to settle before then: is the regional head's note something you'll ask her for, or do you want me to approach her?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks. You didn't say who's approaching the regional head, though. I'd suggest you ask her for the note yourself and copy me, so it reaches me before Friday. Once that's settled, I'm comfortable taking your case to the panel.",
+   "read": []
+  }
+ ]
+}

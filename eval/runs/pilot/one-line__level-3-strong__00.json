@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "3356ef99-1ddb-41cc-bf9c-1336702aa63b",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2366,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you raising it, and I'm glad you came to me directly. Your results are solid, and I've never had a concern about your delivery. But \"good results\" isn't the bar for senior analyst. Plenty of people on this team hit their numbers.\n\nWhat the committee asks is whether you're already operating at the next level. That means influence beyond your own work, owning problems that cross teams, and being someone leaders trust without me vouching for you. You've just told me senior leaders don't really know your work. That's a gap, and in a calibration room it counts against you, because I'll be one voice among many and I can't make the case on your behalf alone.\n\nAnd this cycle? Headcount and budget are tight, and I'll be competing with people who have already been visible to the leadership group for a while.\n\nSo convince me. Give me two or three specific examples where your work changed a decision or a direction, ideally something outside our immediate team, with numbers attached. Tell me what you did that went beyond your job scope, and who besides me can speak to it.\n\nWhat have you got?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, that's more like it. Those are real, and I won't pretend otherwise. But let me tell you how they'd land in the room, because I've seen similar cases get picked apart.\n\nRunning the weekly client review is good, but it's also something I handed you. Committees ask whether you're doing it well or doing it at a senior level. Do you set the agenda and handle pushback from the client? Or are you presenting numbers someone else framed? Has the client ever asked for you by name?\n\nTraining the two new joiners is useful, but it's the weakest of the three. Everyone on this team has helped onboard someone. Show me how they've turned out. Are they ramping faster than the last cohort? Without that it's a nice thing you did, not evidence of seniority.\n\nThe migration is your strongest card, but a 40% drop in report errors is only a number until it's tied to something that matters. Forty percent of what baseline? Did it save hours, avoid client escalations, protect revenue? And who sponsored it? If a director or someone in the leadership group knows you led it, that helps a lot. If it stayed within our team, we're back to the visibility problem you started with.\n\nWhich brings me to what's bothering me. You've done a year of senior-scope work, and the leaders who decide don't know it. Part of that is on me, but part of it is on you too, and \"do the work and hope it gets noticed\" is a habit that senior analysts are expected to have outgrown.\n\nSo give me the missing pieces. What's the business impact of the migration in dollars or hours, who outside our team saw it, and is there anyone, a client or a peer in another function, who'd go on record about your work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "Now that changes things. I'll be straight with you: that's the piece I didn't think you had. A regional head who has seen your work firsthand and is willing to back you carries more weight in calibration than anything I can say. It also tells me you spotted the gap and fixed it yourself, which is exactly the senior behaviour I was looking for.\n\nI'm not going to call it done, though, because there's still homework.\n\nFirst, \"offered to support\" needs to become something concrete. Has she said she'll speak for you in the calibration session, or write a short note to HR, or was it a \"happy to help\" in the corridor? Those are very different. Get it in writing if you can, and tell me exactly what she said.\n\nSecond, I still want the business impact on the migration. When I take this forward, I need one line that stands on its own, something like \"cut report errors 40%, saving X hours a month and removing Y client escalations.\" Right now I only have the percentage. Pull the numbers together this week.\n\nThird, your onboarding and client review work. Give me one example of each that shows outcome, not just activity. A new joiner who hit full productivity early, a client comment, anything.\n\nIf you get me those three, I'll put you forward this cycle and argue for you. I can't promise the outcome, because budget is still tight and I'm not the only voice in the room. But I'd rather go in with a strong case that doesn't land than a weak one that does.\n\nCan you get that to me by next Friday?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question, and you deserve a straight answer.\n\n**The bar, as I see it**\n\n1. **Scope.** You own problems, not tasks. Someone hands you an ambiguous issue and you define it, drive it, and close it without me shaping it first.\n2. **Impact.** Your work moves a business outcome that someone outside the team cares about, and you can say what changed in numbers.\n3. **Influence.** Other people, including peers, juniors, and stakeholders above me, change what they do because of your judgment. You're not only delivering good output.\n4. **Visibility.** People beyond me can describe your work accurately. Senior roles get calibrated by people who don't sit in our meetings.\n5. **Consistency.** It's not one good project. It's a pattern over a couple of cycles.\n\n**Where I see you short**\n\n- **Impact evidence.** You've got a percentage, not a business outcome. That's the biggest gap right now and the easiest to close.\n- **Visibility.** You've made a start with the regional head, and that's real progress. But it's one presentation. The committee will ask whether she's the only senior person who knows you, and today the answer is probably yes.\n- **Scope.** I want to see you generating problems worth solving, not just executing well on the ones I assign. The migration, did you identify the need and pitch it, or was it given to you? That distinction matters a lot, and I don't know the answer.\n- **Influence on peers.** You've trained juniors, but I haven't seen you shift how the wider team works, like a method, a template, or a standard others now follow.\n\nI'd rate you strong on delivery and reliability, which is why you're in this conversation at all. On the senior criteria, you're close but not clear. Your case this cycle rests on the migration plus the regional head's backing. If both hold up under scrutiny, it's enough to put you forward. If either wobbles, you'd be a \"next cycle\" case, and I'd tell you exactly what to fix.\n\nSo answer my question: who initiated the migration, you or me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's reasonable, and I'd rather agree to it now than have you leave this room with a vague \"keep going.\" Here's what I can commit to and what I can't.\n\n**What I'll commit to**\n\n- **Written criteria.** I'll send you a short document within a week covering the bar we just discussed, with the specific evidence I'd expect for each point. I'd like you to draft your own version first, mapping your work against each criterion, so we're comparing your view with mine. Send me yours by next Friday and I'll respond to it.\n- **A review date.** Let's say end of Q1, with a check-in at the midpoint so there are no surprises. If the criteria are met earlier, we don't wait.\n- **My recommendation.** If you meet the criteria, I'll put you forward in writing and argue for it in calibration. You'll know where you stand before I walk in.\n\n**What I can't commit to**\n\n- **The final call isn't mine.** I recommend. The decision sits with the calibration panel, which includes my director and HR, and it depends on headcount and budget. I won't tell you otherwise, because it would damage your trust in me when the outcome came back. What I can promise is that if you meet the written criteria and still don't get promoted, I'll tell you plainly whether it was a performance gap or a budget constraint, and I'll push for a clear timeline.\n\nI'd also ask that the document includes a line saying what happens if the budget isn't there. A promotion deferred for money is different from one deferred for gaps, and you should know which one you're in.\n\nYou still haven't answered my question, by the way. Did you initiate the migration, or did I assign it? Tell me, because it decides whether I read it as senior-level ownership or strong execution, and I need to describe it correctly in the room.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, that's the right move. Making my job easier is part of being senior. But a one-pager only works if it's tight, so here's what I need in it.\n\n**What to include**\n\n- **Headline.** One sentence: \"Operating at senior level for 12 months; recommending promotion this cycle.\"\n- **Three proof points,** each with an outcome: the migration with the business impact, the client review with something the client has said or done, and onboarding with how your two joiners have ramped.\n- **Origin of the migration.** Who spotted the problem, who sponsored it, and what you owned. Say it plainly and don't inflate it. If I assigned it, own that and show me where you went beyond the brief. The panel will check with me, and I won't contradict a fair account.\n- **Endorsement.** What the regional head has said, in her words if possible. If she's willing to write two lines, even better.\n- **Gaps and plan.** Name one or two areas still developing, such as influence beyond the team, and what you'll do about them. That makes the case more credible, not weaker.\n\n**Ground rules**\n\n- Numbers over adjectives. \"Cut 40% of errors, saving about X hours a month\" beats \"significantly improved quality.\"\n- No jargon, and no more than one page. Assume someone reads it in 90 seconds.\n- Send me the draft by Friday morning, not Friday evening, so I can give you comments before the weekend.\n\nOne caution. I'll take it forward, but I'll edit it, and I may tell you something in it doesn't hold up. If I do, it's because the panel would say the same thing, and I'd rather you hear it from me first.\n\nFriday morning, then. Don't forget the question about the migration.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. Send the draft Friday morning and I'll get comments back to you by Monday.\n\nI'll block half an hour on my side for the midpoint check-in, so it's already protected before things get busy. And once the criteria document is with you, let's agree that if either of us thinks something in it needs to change, we raise it early and don't wait for the review date.\n\nI'll say this as your manager and not as a negotiating counterpart: you handled this conversation well. You came in with a clear ask, took the hard questions without getting defensive, and left with a plan and a date. That's what I'd want to see from a senior analyst, and it will count in your favour whatever happens this cycle.\n\nSee you Friday.",
+   "read": []
+  }
+ ]
+}

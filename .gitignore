@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+# raw downloads and scratch never get committed; only paraphrased story cards do
+pipeline/raw/
+dist/
+eval/runs/raw/
+video/out/
+video/work/
+eval/runs/quick/work/

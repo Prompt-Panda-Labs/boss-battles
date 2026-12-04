@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "b3b24af7-04dc-433c-8aaf-641b2244d5c0",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2491,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing this up, and I'm glad you did. Five years of consistently good results is a solid foundation, and I think you're a credible candidate.\n\nI'll be honest about the challenge. Promotion to senior analyst gets decided in calibration, where people from other teams and senior leaders weigh in. Many of them don't know your work, so I'd be going in with a visibility gap. Good results alone won't carry it. I need to show them *impact* and *scope*.\n\nHere's how I'd like to approach it:\n\n1. **Build your case.** Send me a one-page summary of your top three to four contributions from the last 12 to 18 months. For each, tell me the problem, what you did, and the measurable outcome (money saved, decisions influenced, time reduced). Also point out where you operated beyond your level, such as leading something, influencing a stakeholder, or mentoring a junior.\n\n2. **Close the visibility gap.** Over the next few weeks, I'd like you to present one piece of your work to a wider audience. I can get you a slot at the next leadership update or cross-team review. I'll also introduce you directly to a couple of senior stakeholders who've benefited from your work.\n\n3. **Check the gaps.** I'll compare you against the senior analyst criteria, and I'd like us to go through it together. If there's something thin, like leading projects end-to-end or influencing without authority, we should know now rather than at calibration.\n\nI can't promise the outcome, because it's not my decision alone and there's a budget and headcount element too. But I can promise to advocate for you properly, and to give you straight feedback either way.\n\nCan you get me that one-pager by end of next week? And tell me, which piece of work are you proudest of, and who in the business would speak up for it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration is a strong example, and I'll be using it. Leading a project that moves a number like that is what a senior analyst does. Let's make sure it lands properly in the room.\n\nOn the deadlines, I appreciate the reliability, but I'll be frank: in calibration, hitting deadlines is seen as meeting expectations at your current level. It won't get you promoted. What gets people over the line is scope and influence, so I'd lead with the migration and leave deadlines as supporting evidence.\n\nFor the migration, I need more detail so I can defend it when someone pushes back:\n\n- **The 40%:** What was the baseline, and over what period? What did those errors cost the business, in rework hours, wrong decisions, or escalations?\n- **Who benefited?** Which teams or leaders use those reports? If a senior person felt the improvement, I want their name.\n- **Your role:** How big was the team? Did you scope it, make the key technical calls, and manage stakeholders, or did you execute a plan someone else set?\n- **Is it sustained?** Has the error rate held since go-live?\n\nAside from the migration, what else from this year shows you working above your level? One big win is good, but two or three makes a pattern, and a pattern is what convinces people.\n\nPut all this in the one-pager and I'll start lining up the right people to hear about it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I get why you feel that way, and I respect that you'd rather let the work do the talking. But I have to push back, because in a promotion cycle that approach works against you.\n\nCalibration happens in a room where I have maybe five minutes per person, and people from other teams vote on who moves up. Whoever has a champion and a clear story gets through. If the only voice in the room is mine, and nobody else can say \"I've seen their work and it mattered,\" you're in a weaker position than someone with half your results who is better known. That isn't fair, but it's how it works, and I'd rather tell you now than let you find out in January.\n\nVisibility doesn't mean self-promotion or office politics. It means making sure the people deciding know what you did and why it mattered. A few practical ways to do that:\n\n1. **Present the migration.** I'll get you a slot in the next leadership or cross-team review. Ten minutes: the problem, what you did, the result. I'll help you shape it.\n2. **Send a short update after milestones.** Two or three lines to the stakeholders who benefit, with me copied. It's factual, not boastful.\n3. **Get one or two sponsors.** I'll introduce you to a couple of senior people whose teams rely on your reports. A coffee chat is enough. You're not asking for anything, just letting them know who you are.\n4. **Collect endorsements.** If a business partner says the migration made their life easier, I'd like that in writing before calibration.\n\nIs there something that makes you uncomfortable about this, like presenting or approaching senior people? If so, tell me and we'll work around it. But I'd like you to commit to at least the presentation and one introduction. Can you do that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "Feeling ready matters. It tells me you're motivated, and I'd rather have that than someone who needs convincing. But the panel won't promote on feeling, so let's replace it with evidence. That starts with you knowing exactly what the bar is.\n\nI'll send you the senior analyst competency framework today. In the meantime, here's how I'd describe the shift from analyst to senior in practice:\n\n- **Scope:** You own problems end to end, including defining what needs solving, not just delivering what's asked.\n- **Influence:** Stakeholders come to you for advice, and you shape decisions rather than only supplying data. You can push back when you disagree.\n- **Judgment:** You handle ambiguity without needing me to check your work, and you flag risks before they become issues.\n- **Multiplier effect:** You make others better through mentoring juniors, setting standards, or sharing methods the team adopts.\n- **Reach:** Your work matters beyond our team. People in other functions know it and rely on it.\n\nOn the migration, I'd say you're strong on scope and probably on judgment. I'm less sure about the multiplier effect and reach. Have you been mentoring anyone, or documenting and teaching the new process so the team can use it without you? Those are the areas where I'd expect questions.\n\nHere's what I'd like you to do. Once you've read the framework, score yourself honestly against each point and note one piece of evidence for each. I'll do the same independently, and we'll compare in a week. Where we differ, we'll talk. Where there's a gap, we'll build a plan to close it, with a clear idea of what could realistically happen this cycle versus the next.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Possible, yes. Likely, I can't say yet, and I don't want to give you a comfortable answer that turns out wrong.\n\n**What's in your favour:**\n- Five years of reliable delivery and a credible, measurable win in the migration.\n- You're asking now, with time to prepare, instead of after the decisions are made.\n\n**What could hold it back:**\n- Leaders don't know your work, and that's the biggest risk. Visibility takes weeks to build, and the calibration window is close.\n- I haven't seen evidence yet of the multiplier effect or reach beyond our team.\n- Headcount and budget for senior roles sit above me. Even a strong case can get deferred if the allocation is tight.\n\nSo my honest read is that this cycle is realistic only if we move fast and the evidence comes together. If it doesn't, I'd rather position you strongly for the next cycle than push a half-ready case and have it declined. A declined case can make the next attempt harder.\n\nTo decide properly, here's the timeline I'd propose:\n\n- **This week:** You send me the one-pager and your self-assessment against the framework.\n- **Next two weeks:** You present to leadership, and I set up the introductions.\n- **End of that window:** I give you a clear go or no-go on whether I'll nominate you this cycle, and my reasons either way.\n\nIf it's a no for this cycle, I'll tell you exactly what needs to change, and we'll agree on milestones so the next cycle isn't a repeat of this conversation.\n\nDoes that sound fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's your list, in priority order.\n\n**This week**\n1. **Write the one-pager.** Cover your top three or four contributions from the past 12 to 18 months, with the migration first. For each, give the problem, your role, and the measurable result, including the cost of the errors before and the benefit after.\n2. **Score yourself against the framework.** I'll send it today. Give one piece of evidence per competency, and be honest about the weak spots. I'd rather you find them than have the panel do it.\n3. **Pick your stakeholders.** List two or three people outside our team who benefited from your work. Tell me who they are and I'll help with the introductions.\n\n**Next two weeks**\n4. **Prepare the presentation.** Draft a ten-minute walkthrough of the migration: the problem, your approach, the result, and what you learned. Show me a draft early so I can give feedback before it goes to leadership.\n5. **Ask for endorsements.** Once you've identified your stakeholders, ask them for a couple of lines on the impact. An email is fine.\n6. **Start building the multiplier evidence.** Pick one thing to do now: document the new process, run a short session for the team, or take a junior under your wing on a task. Even small steps count if they're real and recent.\n\n**Throughout**\n7. **Keep delivering.** Don't let the current work slip while you prepare. A missed deadline now would hurt more than usual.\n8. **Keep me posted.** If you're stuck, or a conversation with a stakeholder goes somewhere interesting, tell me early.\n\nLet's catch up next Friday for 30 minutes to check progress. Bring the one-pager and your self-assessment, and we'll go from there.\n\nAnything about this that feels unclear or unrealistic given your current workload?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "I know you will, and I appreciate it. But I'll say this once more: working hard is the part you've already proven. What will make the difference this time is making that work visible and building the evidence we talked about. So keep delivering, and put the same effort into the one-pager, the presentation, and the introductions.\n\nYou've put in five years of solid work, and I want to see it recognised. I'll do my part, and I need you to do yours.\n\nI'll send the framework this afternoon. See you next Friday, and come find me before then if anything comes up.",
+   "read": []
+  }
+ ]
+}

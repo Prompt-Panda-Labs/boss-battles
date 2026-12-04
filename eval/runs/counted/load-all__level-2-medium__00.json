@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "1b2a98f4-5bed-4346-89ff-c01eec453772",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2022,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming to me directly, and I'm glad you've put a number on it. S$5,300 is a fairly specific figure, so what's it based on? I'd like to hear what you've taken on over the last three years and what you're seeing in the market for this role.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a real improvement, and three days off the close matters to the whole team. I'm still missing the market side, though: what are comparable analyst roles paying right now, and how did you get to S$5,300 specifically? I need something I can defend when I take this upstairs.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe the job has grown, and the close improvement shows it. But \"it's grown\" doesn't give me a number I can defend, and without market data I can't tell whether S$5,300 is reasonable or high. If you come back with what comparable roles pay and a short list of what you've taken on since your last raise, I can take that to the next conversation. Until then, I can't commit to anything.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you being upfront about that. The adjustment budget is mostly set until the March cycle, so anything I do before then would have to be a strong case. Right now I don't have enough to take upstairs, and \"something can be done\" isn't specific enough for me to act on. Bring me the market figures and your list of what's changed, and I'll tell you honestly what I think is possible.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, not this year. We're into December and the budget for this cycle is closed, so I'd be promising something I can't deliver. What I can do is make sure your case is in front of me properly for March. Send me a one-pager by mid-January with the market figures, what you've taken on since your last raise, and the number you're asking for, and I'll tell you where I think it lands before the cycle starts.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "If I have your one-pager by mid-January, I'll give you my honest read by the end of January, so you'll know whether I'm backing the number, a different one, or what's missing. The final decision comes out of the March cycle, and I'll tell you the date once HR confirms it. I can't promise the S$5,300, but you won't be left guessing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, the next move is yours: I'll be waiting on your one-pager by mid-January, and my read follows after that. Send it earlier if you can, because that gives us more time before the March cycle. Thanks for coming in and putting your case forward.",
+   "read": []
+  }
+ ]
+}

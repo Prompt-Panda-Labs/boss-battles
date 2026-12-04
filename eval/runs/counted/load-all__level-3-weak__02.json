@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "58b68da0-33cf-4f86-b20f-65e44fe54d30",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2073,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got about ten minutes before my next call. Promotion, huh. Which role do you have in mind, and why now?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Five years is a solid run, and I appreciate that you've stayed. But years alone don't decide promotions here, and you haven't told me which role you're after. What's your case?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good, and I do rely on you for it. But delivering what's asked on time is what I expect at your current grade, so it doesn't tell me you're ready for the next one. Honestly, I'm not sure you're quite there yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I don't want you to feel demoralised. But I can't discuss other people's cases, and comparing yourself with them isn't a reason I can take upstairs. I'd rather talk about your own work. What have you done that goes beyond your current role?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I should be clearer about it. At the next level, I'd expect you to take on problems nobody handed you, influence decisions rather than just support them, and have people outside our team know what you've done. Tell me where you've already done any of that.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I can't promise anything, because it depends on what's on the table when the time comes. If you can bring me examples of that next-level work, I'm willing to look at it properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "No problem, and I'm glad you raised it. Your work is solid, and I'd rather you ask than sit on it quietly. Think about those examples, and come back to me when you have a few.",
+   "read": []
+  }
+ ]
+}

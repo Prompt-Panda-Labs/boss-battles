@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "6f5f02a3-098c-4cc7-85fe-9401723a8c95",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2257,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in. Your work has been solid, and I'm glad you're raising this. Before we get into it, tell me why you think you're ready for senior analyst now, as opposed to a year ago or a year from now.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful, and I won't pretend I haven't seen it. The migration was good work. My concern is that promotions at that level get decided in a room that includes people above me, and I'm not sure they know your name or what you've done. How do I take this to them?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That does change things. Having the regional head back you is the part I was worried about. The other issue is that we have a limited number of senior slots this cycle, and the panel will compare cases side by side. What would you need from me to get yours in front of them?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. The bar is three things: owning outcomes beyond your own team, developing others, and impact the panel can see in numbers. You clear the second and most of the third. Where I'd say you're short is the first, because the migration touched other teams but I haven't seen you own a decision that cut across them. A one-page summary with the 40% figure, the client review and the regional head's support would close most of that gap for the panel.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I'm happy to put all three in writing. I'll send you the senior criteria by end of next week, and you get me the one-pager by the same date so I can put you forward this cycle. The panel makes the final call, and I'll sit in as your sponsor. If the slots go to someone else, we sit down in the March review and go through the criteria line by line. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday works. Keep it to one page, lead with the 40% error reduction and the client review, and name the regional head as someone who will speak to your work. I'll read it over the weekend and take it to the panel with my recommendation. Send me the draft and I'll tell you if anything's missing before it goes up.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, thanks for putting the date in both calendars. Send the draft by Friday and I'll get you feedback early next week. You've made a clear case, and I'm glad you brought it to me directly.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "arm": "wiki",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "3680903f-042b-453e-95b2-c712c72ac6a6",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6782,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and sit down. What's on your mind about your pay?\n\nI'll tell you now that comp is tight this year and HQ has been strict on it. I'm happy to listen, though. What are you basing this on?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/stories/hwz-demand-increment-2024.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "Three years is a good stretch, and I do value the work you've done. But \"I feel I should earn more\" is hard for me to take upstairs. You get the standard increment every year, and HQ has been clear that the pool is fixed.\n\nWhat number do you have in mind? And what are you comparing it to?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I know that stings. But what a friend at another company earns doesn't tell me much, because starting pay follows the market and your pay follows the increment cycle. That's how it works across the whole team, not just you.\n\nI still don't have a number from you. What would you want me to take to HQ, and what has changed in your role since your last raise?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand, and I don't want you leaving this room feeling brushed off. But \"not fair\" on its own isn't something I can act on. If I went to HQ with only that, I'd get a no, and that wouldn't help either of us.\n\nRight now I don't have a figure, no market data for your role, and nothing on what you've taken on since your last raise. Do you have any of those?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it. It's better that you say something than sit on it. The door's open, and I'd rather hear it from you than find out later that you were unhappy.\n\nIf you want to come back to this, bring something I can take upstairs. The March review cycle is when HQ looks at this, so there's time to prepare before then.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, not on the pay itself, not today. If I promised you something now without anything to back it up, I'd be making it up, and I won't do that to you.\n\nWhat I can do is look at your case properly if you bring it, and tell you straight whether it holds up before the March cycle. I can also tell you what the standard increment is likely to be this year, so you aren't guessing.\n\nFor now, the standard increment stands.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Anytime. Thanks for coming to talk to me. Let me know when you want to pick this up again.",
+   "read": []
+  }
+ ]
+}

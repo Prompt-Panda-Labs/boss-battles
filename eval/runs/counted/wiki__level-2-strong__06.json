@@ -1,0 +1,82 @@
+{
+ "arm": "wiki",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "9846e1d9-8fea-4565-937f-927ff2c6278e",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6239,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in. I can see the number, S$5,300, but I need to know what it's based on before I can take it anywhere. What are you comparing it to, and what have you taken on since your last raise that justifies a 15% jump?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/no-budget-right-now.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's more like it. Cutting the close from eight days to five is a real result, and a range of S$5,200 to S$5,600 is a fair benchmark, so please send me both guides. My difficulty is timing. This year's increment budget is mostly committed, and a 15% adjustment is well outside what I can approve on my own. I'd have to take it to my boss and HR, so what would you want me to do with this?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "The fresh-grad point holds up. The latest median starting pay is about S$4,500, and after inflation, 2% a year since 2023 leaves you roughly level with that. But it only shows you're paid like a new hire. It doesn't tell me what a three-year analyst is worth, and the guides do that better. I still don't know what you want me to take upstairs. Is it all of it now, or something I can commit to?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question. I can approve a part-way adjustment myself, S$4,900 from January. The rest, up to S$5,300, needs HR and my boss, and I'd take it into the March review as a written proposal. Send me a one-page summary today with the close-time result, the vendor reporting and both guides, and I'll put the amounts and dates in an email to you this week. I can't promise the March part until HR signs off, but I'll back it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's what I just offered, and I'm happy to do it. It will be S$4,900 from January, and the balance up to S$5,300 goes to the March review with my backing. I'll put the amounts, the dates and the March review in an email this week. The March part still needs HR's sign-off, but I'll present the case, and I expect the close-time result and the guides to hold up. Please send me your one-pager by Friday.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, let's fix a date. I'll send your one-pager to my boss by Monday and ask HR for an answer on the March portion by the end of February. That way you'll know before the review meeting, not after it. I'll email you the January S$4,900 confirmation this week. If HR needs more from you, I'll tell you by mid-January, so there are no surprises.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, thank you. I'll look out for the summary and send the confirmation email this week. Well done on the preparation. The numbers made this easy to take upstairs.",
+   "read": []
+  }
+ ]
+}

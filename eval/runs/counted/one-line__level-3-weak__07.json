@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "a9b86e5e-e54b-46d2-9102-64f2c3de3a07",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.187,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come on in, I've got about fifteen minutes. Close the door if you like.\n\nA promotion, okay. I'll be straight with you: your work is solid, and five years of consistent results counts for something. But let me ask you the obvious question first. Why now, and what role are you thinking of?\n\nAnd here's the thing I'd want you to think about before you answer. Promotions at this level aren't decided by me alone. They go up to the senior leadership, and most of them couldn't tell you what you actually do. Good results that nobody above me has seen don't carry much weight in that room. So tell me what's the case you'd make, and who outside this team would back it up?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Five years is something, and I appreciate the loyalty. But tenure isn't a case for promotion. If it were, we'd be promoting people for turning up, and you know that's not how it works here.\n\nStaying power tells me you're reliable. It doesn't tell me you're operating at the next level. What I'd need to hear is what you're doing now that goes beyond your current role. Are you shaping decisions, or delivering good analysis when asked? Are you mentoring juniors, or leading something that crosses teams? Those are the things I can put in front of the committee.\n\nAnd remember the problem I mentioned. When I take your name up, I'll be asked, \"What has this person done that I should know about?\" Right now, I'd be answering for you, and that's a weak position for both of us.\n\nSo give me something concrete. What's one piece of work from the last year that changed a decision or saved the business money? Put a number on it if you can.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "I know, and I'm not taking that lightly. You're dependable, and that's why I'm still sitting here listening. But \"does everything asked, never misses a deadline\" is a description of someone doing their current job well. That's the baseline for staying in the role, not the case for leaving it.\n\nLook at it from the committee's side. They'll have a stack of people with good track records. What separates the ones who get promoted is that they did things nobody asked them to do. They spotted a problem, proposed a fix, and took ownership of the outcome. Doing what you're told, on time, is exactly what a strong analyst is supposed to do. A senior analyst or lead does more than that.\n\nThat's the second time I've asked for evidence and you've given me reliability. I'm not saying you don't have more. I'm saying I haven't heard it yet.\n\nSo let me ask it differently. Name one time in the past year you did something without being asked, and tell me what came of it. If you can't think of one, that's useful to know too, and we can talk about how to build that over the next six months. But I'd rather hear it from you than guess.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not going to brush that off. It would bother me too. But I'm going to be honest, because I think you'd rather have that than a pat on the back.\n\nOther people's promotions don't build your case. The committee won't ask who got promoted before you. They'll ask what you've done. And if I walk in and say \"he's been here longer than the others,\" I'll get one question back: \"What did the others do that he didn't?\" I need to be able to answer that.\n\nI'll also say this carefully. Some of those people got there because leaders knew their work. They presented findings, took on visible projects, or solved a problem that landed on a senior person's desk. Whether or not that's entirely fair, it's how it works. Your results can be every bit as good, but if nobody outside this team sees them, they won't count the same way.\n\nThat's a gap we can close, and I'm willing to help. But I can't promote you to fix a feeling, and you wouldn't want me to. You'd be promoted on thin grounds and struggle in the role.\n\nSo here's what I can do. Let's pick one or two pieces of work this quarter that have real business impact, and I'll get you in front of the right people to present them. But I need you to meet me halfway. What's something you're working on now that would be worth showing to senior leadership?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thank you for saying that. It's more honest than anything else you've told me today, and it's the first thing that gives me something to work with.\n\nIt also tells me part of this is on me. If you've been here five years and still aren't sure what the next level looks like, I haven't been clear enough with you. I'll own that.\n\nHere's roughly what I mean by \"more.\" Nobody expects you to do all of it, but I'd want to see a few of these:\n\n- **Own a problem end to end.** Don't wait for a request. Find something in our numbers or processes that's costing time or money, work out the fix, and see it through.\n- **Make your work visible.** Write up a result so a non-analyst can follow it, and present it to people outside our team.\n- **Build others up.** Take on a junior, run a session on a method you know well, or become the person people come to with hard questions.\n- **Tie your work to the business.** Show what changed because of your analysis: a decision made, a cost avoided, revenue gained.\n\nNone of that is a promise of promotion. I'm not going to tell you that if you do X, you get Y. But it's what I'd need to take your case upstairs and feel confident about it.\n\nSo here's what I suggest. Over the next week, think about which of those four feels most natural to you, and come back with one idea. We'll turn it into a plan with a timeline, and I'll book a slot for you to show it to someone senior. Then in six months we sit down and look at the evidence together. Fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I won't give you a yes today, because I can't promise something that depends on evidence you haven't built yet. If I said \"yes, next year\" and it didn't happen, I'd have damaged your trust and mine.\n\nWhat I can say is that next year is realistic if you move on this now. The cycle usually opens in the middle of the year, so we have about six months to build something I can put in front of the committee. If you spend those months doing visible, owned work with a clear business impact, I'll back you and push hard for it. If the work isn't there by then, I'll tell you plainly, and we'll look at what's missing and plan again.\n\nHere's what happens next:\n\n1. **By next Friday:** you bring me one idea, the project or problem you want to own.\n2. **Within two weeks after that:** we agree on a scope, a timeline, and who needs to see the result.\n3. **Every month:** we check in for twenty minutes on progress, and I give you honest feedback, not just encouragement.\n\nI'd rather give you a clear path than a vague promise. You've earned that after five years.\n\nNow go and think about that idea. And if you get stuck, come and find me. Don't wait until the next review.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hang on, \"thanks anyway\" sounds like you're walking out disappointed, and I don't want that. I know you came in hoping for a yes and you're leaving with homework. That's not a great feeling after five years.\n\nBut I didn't say no. I said not yet, and I told you exactly what would change that. Most people who ask me about promotion never get that from me, because most haven't given me anything to work with. You told me you don't know what else you're supposed to do, and that's the kind of honesty I can build on.\n\nYou're a good analyst, and I'd like to keep you and grow you. Bring me that idea next Friday, and I'll hold up my end.\n\nGo get some coffee. We'll talk next week.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "14e74d5a-0b67-4a47-bef5-3f8ca67ddf0b",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6786,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting it so clearly, and I do appreciate the three years you've put in. S$5,300 is a specific number, so I'll treat it as a real ask. What's it based on? I'd like to know what you're comparing it to, and what you've taken on since your last raise.",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "Cutting the close from eight days to five is a real result, and I can see why it matters. Taking on vendor reporting is also more than the job you were hired for. The number still has a gap, though. I can't tell whether S$5,300 is where the market puts this role or just where you'd like to be. What do you have on that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe the job has grown, and the close is a good example. But I can't take \"it has grown\" to my boss or to HR as a reason for S$5,300. They'll ask what the market pays and why we should pay above the normal increment. Right now all I can offer is to put your name forward in the usual review cycle, and that probably means a standard increment. Is that what you're hoping for, or is there something else you can show me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not brushing you off. But hoping won't get me a yes. I need something I can put in front of my own boss. At the moment I have a good result on the close and a number, and nothing to show that S$5,300 is fair for the role. If you come back with that, and with a clearer idea of what you'd want if the full amount isn't possible, I can argue for you. For now I can't promise more than the normal review.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not today, honestly. Nothing I can promise this year would be fair to you or to me. What I can do is this. The budget gets locked soon, so if you send me a one-page summary by next week, I'll take it to my boss before it closes. It should cover the vendor reporting, the eight-to-five-day close, and what comparable roles pay, including our own job ads if we've posted any. I can't say what the answer will be. Without those figures, though, I'd only be asking for you on goodwill, and that won't work.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I can't give you a firm date yet. I'm not going to guess and then miss it. Send me the summary by next Friday and I'll raise it in my next budget conversation. I'll come back to you within a week of that, even if the answer is \"not this cycle.\" If it is a no, I'll tell you what would make it a yes at the next review. I'll also email you today so we both have the dates in writing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Send the summary by next Friday and I'll take it from there. Thanks for coming to me directly.",
+   "read": []
+  }
+ ]
+}

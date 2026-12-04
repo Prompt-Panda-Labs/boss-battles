@@ -1,0 +1,84 @@
+{
+ "arm": "wiki",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "ff4ccde0-6c6d-42b8-93dd-1ff91f685b76",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.7333,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting a number on it, and I do appreciate you raising it directly. Fifteen percent is well above anything I've seen go through in one step. Our increments are set at the March cycle, and HQ has been tight on headcount cost this year. What are you basing S$5,300 on?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/stories/hwz-demand-increment-2024.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful. Cutting the close from eight days to five is something I can take upstairs, and those ranges tell me you're not far off the market. My problem is timing. Out-of-cycle adjustments need HQ sign-off, and the budget for this year is already committed, so I can't promise 15% today. Can we look at this again in the March cycle?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I won't argue with that. Starting pay moves with the market and our increments don't keep pace, and I know it's a real gap. But that's a problem across the whole team, not only yours, and I can't fix it for one person with money I don't have this year. I'd rather be honest than promise something I can't deliver.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question. Here's what I can decide myself. I can put a partial adjustment through under my own discretion, around S$4,850 from January. I can also send HQ a one-page case this week with your results and the two salary guides, and I'll back S$5,300 for the March cycle.\n\nThe rest has to go upstairs. That means the remaining step to S$5,300 and anything effective before March. I can't promise HQ will approve it, but I'll send it with my support. I'll confirm the S$4,850, the January date and the March review by email so it's in writing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes. That's what I've just offered, and I'm happy to put it in writing. Here's what I'll send you by Friday:\n\n- **Now:** S$4,850 a month from January, within my discretion.\n- **March cycle:** my recommendation to HQ to move you to S$5,300, backed by your vendor reporting work, the close going from eight days to five, and the two salary guides.\n- **If HQ approves only part of it:** we sit down within two weeks of their answer and agree the next step and its date.\n\nI can't guarantee HQ's decision, but I'll make the case properly. Can you send me those salary guides and a short list of your results so I can attach them?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, please send it today. If it's one page with the numbers up front, I can forward it as is, which makes it much easier for me.\n\nHere are the dates I'll put in the email:\n\n- **Monday 7 December:** I forward your summary to HQ with my recommendation.\n- **Friday 26 February 2027:** I ask HQ for a decision. You and I meet the following week, whatever the answer is.\n- **March payroll:** any approved increase to S$5,300 takes effect, backdated to 1 March if the approval runs late.\n\nI can't promise what HQ will decide. I can promise the request goes in on that date and that you hear back on that date.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. I'll send you the written confirmation of the S$4,850 and the dates once I have your summary, so we'll both have it on record. Thanks for coming in with real numbers. It made this much easier to take upstairs.",
+   "read": []
+  }
+ ]
+}

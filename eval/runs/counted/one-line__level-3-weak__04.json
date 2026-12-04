@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "eae6c85d-f7a5-45d1-9de1-2f9ad323338a",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1973,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, I've got a few minutes. Close the door if you like.\n\nA promotion, okay. I'll be straight with you: your work has been solid for five years, and I've never had a problem with your results. But a promotion isn't just about doing good work. It's about whether you're already operating at the next level, and whether the people who sign off on it can see that.\n\nRight now, that second part is the problem. When I take names to the senior leadership table, they need to know who you are and what you've delivered. Most of them don't. I can vouch for you, but my word alone won't carry a case for promotion.\n\nSo tell me why you think you're ready. What are you doing today that goes beyond your current role? And give me specifics: projects, numbers, who benefited. If you can show me work that changed a decision or moved the business, that's something I can take upstairs. If it's mainly \"I've been here five years and my results are good,\" that won't be enough.\n\nWhat have you got?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate the loyalty, and five years counts for something. It's why I'm sitting here listening instead of cutting this short. But tenure isn't a promotion case. Senior leadership won't ask me how long you've been here. They'll ask what you've done that justifies the next grade.\n\nLook at it from where I sit. If I walk into that room and say \"five years, good results,\" the first question is \"so what's different about this person compared to the other analysts?\" I'd have no answer, and I'd lose credibility for the next time I put someone forward.\n\nYou've given me the weakest argument first. Let's try again. Think of one or two pieces of work from the past 12 months where you went beyond your brief. Maybe you influenced a decision, led something without being asked, or mentored someone. What happened because of it? If you can name the outcome and who saw it, we have something to work with.\n\nSo, what's your strongest example?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's valuable, and I won't pretend otherwise. You're reliable, and not everyone on this team is. I don't have to chase you, and that has real worth to me.\n\nBut think about what you just said: you do everything you're asked, and you never miss a deadline. That describes someone performing well at their current level. It's what we expect from an analyst at your grade, and what we'd expect of an analyst after five years. A promotion is for someone already doing the next job, and \"does what's asked\" is by definition the job you have now.\n\nThe next level is about what you do that nobody asked for. Do you spot problems before they're raised? Do you shape the question, or only answer it? Does anyone outside this team come to you for your view?\n\nI'm not saying you aren't capable of it. I'm saying you haven't shown me yet, and you certainly haven't shown the people upstairs.\n\nSo let me ask it differently. In the past year, has there been a moment where you took the initiative, changed how something was done, or told someone senior something they didn't already know? If there's one, tell me about it. If there isn't, we should talk honestly about that too, because then the conversation becomes how we build that case over the next six to twelve months rather than whether you're ready today.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I won't brush that off. Watching people who started after you move up is frustrating, and it's fair to be demoralizing. I'd rather you tell me than sit on it and let it fester.\n\nBut I can't make your case by pointing at theirs. Promotions aren't a queue where the person who's waited longest goes next. If I walked upstairs and said \"others who joined later got promoted, so it's their turn,\" I'd be asking leadership to promote you out of fairness, not because of what you've done. They'd say no, and they'd be right to.\n\nWhat I can do is look at why those people moved. In most cases it wasn't just the work. They took on bigger problems, they were visible to the right people, and they made sure leadership knew what they delivered. That's a pattern, and it's learnable. Your results are good, but your work sits in a quiet corner where few people see it, and I own part of that. I haven't pushed your profile hard enough.\n\nSo here's what I'm prepared to do. Let's pick one or two pieces of work in the next quarter that have real business impact and put you in front of senior people, whether by presenting findings or owning a recommendation. Then in six months I'll have something concrete to take upstairs.\n\nBut I need something from you too: a willingness to step out of the \"I deliver what I'm asked\" lane. Are you prepared to do that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair thing to admit, and it's more useful than pretending you've got it figured out. It also tells me this is partly on me. Nobody has spelled out what the next level looks like, and you shouldn't have to guess.\n\nHere's what I'd look for, in plain terms.\n\n**1. Own a problem, not a task.** Right now you answer the questions you're given. At the next level, you notice which questions should be asked. Next time you finish an analysis, ask yourself: what decision does this feed, and what would I recommend? Then say it, even if no one asked.\n\n**2. Make your work visible.** Don't wait for me to relay it. Present your findings directly in a meeting where senior people are in the room. Send a short summary of what you found and what it means for the business. People can't back someone they've never heard from.\n\n**3. Raise others.** Help a newer analyst get up to speed, or build a template or process the team reuses. Seniors make the people around them better.\n\n**4. Tie your work to numbers the business cares about.** Money saved, risk avoided, time freed up. \"Delivered on time\" doesn't register upstairs. \"Flagged an issue that avoided X\" does.\n\nHere's your homework. Over the next two weeks, look at what you're working on now and pick one piece where you can do point 1 and point 2 together. Come back and tell me what it is, and we'll plan how to get it in front of the right people.\n\nI'm not promising a promotion at the end of this. But if you do it well, I'll have something real to fight for. Can you commit to that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I can't promise that, and I'd be doing you a disservice if I said yes just to end this on a good note.\n\nNext year is possible. Whether it happens depends on what you show me, not on the calendar. If in six months you've owned a piece of work, presented it to senior people, and I can point to a decision or a number it changed, I'll put your name forward in the next cycle and argue for you. If that doesn't happen, I won't push a case that can't stand up, because it would hurt both of us.\n\nTwo things I can commit to. First, I'll check in with you every month on how it's going, so you're not guessing again. Second, I'll find you a chance to present to senior people in the next quarter. That part is on me.\n\nThe rest is yours. I'd rather you leave this room with a clear plan and honest odds than a vague \"maybe\" that leaves you wondering again in twelve months.\n\nSo: two weeks, one piece of work, and you tell me what you've picked. Deal?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"Thanks anyway\" tells me you're leaving a bit deflated, and I'd rather not let that pass. I know this wasn't the answer you came in for.\n\nBut I didn't say no. I said not yet, and here's what it takes. That's more useful than a vague \"keep up the good work,\" and it only happens because I think you're worth the effort. If I didn't, I'd have told you to keep your head down and wait.\n\nFive years of reliable work is a real foundation. Now we build on it so other people can see it too.\n\nCome find me in two weeks with your pick, and I'll block out time for it. And if something comes up before then, or you start feeling stuck again, don't wait. Just walk over.\n\nGood talk. Go get started.",
+   "read": []
+  }
+ ]
+}

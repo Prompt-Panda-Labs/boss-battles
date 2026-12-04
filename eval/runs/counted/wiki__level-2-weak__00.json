@@ -1,0 +1,84 @@
+{
+ "arm": "wiki",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "f2bf0495-b14b-42de-8d19-04c11d191e8d",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6769,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and take a seat.\n\nWhat did you want to talk about? Is this about the increment, or something else?",
+   "read": [
+    "wiki/index.md",
+    "references/boss-types.md",
+    "references/levels.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/stories/cna-cher-raise-2025.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "Three years is a good run, and I'm glad you've stayed. But \"I feel I should be earning more\" is hard for me to act on. What are you basing that on, and what number do you have in mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and that can't be a nice thing to find out. But I can't set your pay by what one friend at another company gets. I don't know their role, their degree or what they're really paid.\n\nWhat's your own case? What have you taken on in the last three years, and what do people in your role earn on the market?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I do understand it feels that way. But \"fair\" on its own doesn't give me anything to take to HR or to finance, and I can't change anyone's pay on a feeling.\n\nIf you want me to push for this, I need something concrete to work with. What number are you asking for, and what have you done since your last raise that supports it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being open about it. It isn't an easy conversation to start, and I'd rather you raise it with me than sit on it.\n\nI'm not saying no for good. I'm saying I can't act on what I have right now. If you want to come back to this, my door's open.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Right now, no. I don't have enough to take upstairs, and I don't want to promise something I can't deliver.\n\nWhat I can do is look at a proper case if you bring one. Timing matters too, because the budget for this cycle is being finalised soon. If you want to be considered, don't leave it too long.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Anytime. Thanks for coming to me. Think about what you'd want to put in front of me, and come back when you're ready.",
+   "read": []
+  }
+ ]
+}

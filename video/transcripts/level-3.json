@@ -1,0 +1,133 @@
+{
+  "session": "c4d6a24f-3068-46d7-b159-1918d7fd0f76",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 1.2445,
+  "turns": [
+    {
+      "speaker": "employee",
+      "text": "Let's play Boss Battles."
+    },
+    {
+      "speaker": "boss",
+      "text": "Welcome to Boss Battles. You ask your boss for something, I play the boss, and then I step out and score you.\n\nThree quick setup questions:\n\n1. **Which level?**\n   - **Level 1:** Annual leave\n   - **Level 2:** A raise\n   - **Level 3:** A promotion\n2. **Situation:** Do you want the default for that level, or your own details (role, tenure, what you're asking for)?\n3. **Live whispers:** Should I give you a short nudge before each boss reply? I suggest **on** if this is your first time.",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Level 3, the default situation, whispers off."
+    },
+    {
+      "speaker": "boss",
+      "text": "**Level 3: a promotion. Whispers off.**\n\n**Scene:** You've been at the company for 5 years. Your results are strong, but few senior people have seen your work. You've asked for 15 minutes with your manager, and they've just closed their laptop.\n\nType `pause` to ask the coach something, or `end` to stop and get your score. You speak first.\n\n---\n\n**Boss:** \"Hi, come in, have a seat. You said you wanted to talk about something. What's on your mind?\"",
+      "read": [
+        "wiki/index.md",
+        "references/levels.md",
+        "references/boss-types.md",
+        "wiki/levels/level-3.md",
+        "wiki/objections/need-more-visibility.md",
+        "wiki/objections/not-ready-yet.md",
+        "wiki/objections/time-served-isnt-merit.md",
+        "wiki/objections/when-a-spot-opens.md",
+        "references/coach.md"
+      ],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Thanks for the time. I'd like to talk about being promoted to manager in the next cycle."
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** \"Okay, I appreciate you telling me straight. Can I ask what's behind the timing? You've done solid work, but I'm not sure you're quite there for manager yet.\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Over the last year I've run the client reviews for our two biggest accounts and mentored both new joiners. The process I rebuilt cut turnaround from ten days to six."
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** \"That's good work, the turnaround improvement especially. But manager is a different job from doing the work well. It also means setting direction and being seen by people above me, and I'm not sure that's where you are yet.\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "I know my work hasn't been very visible to leadership. That's on me, and I'd like to fix it."
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** \"I appreciate you owning that. It's not a bad thing to say. But I don't want to promise anything I can't back up. Let me think about what that would look like, and we can pick it up another time.\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "What exactly would you need to see to put me forward, and who makes the final decision?"
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** \"Fair question. The bar is that you already act like a manager. That means owning decisions across more than one account, having people below you who are developing, and having at least a couple of directors who've seen your results and can speak to them. The promotion committee decides, not me. I put names forward, and they review nominations once a year.\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Could we write those criteria down and set a date to review them together?"
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** \"Yes, I can do that. I'll send you a one-page summary by Friday with the three criteria and what evidence I'd want for each. Let's sit down again in mid-January to check where you stand. Nominations to the committee close at the end of March, so I'd need to be confident by then. I can't promise the outcome, but I can promise a clear answer by that date.\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Would it help if I presented the turnaround results at the next leadership meeting?"
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** \"It would, and I like that you're offering. The next leadership meeting is in January. I can ask for you to have ten minutes on the agenda, but I'd want to see your slides first. Bring the numbers, and show what decisions you made, not just what the team did. If a couple of the directors come away knowing your name, that helps both of us when I take your name to the committee.\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Thank you. I'll send a summary of what we agreed by end of day."
+    },
+    {
+      "speaker": "boss",
+      "text": "**Boss:** \"Good. Send it over, and I'll add the criteria to it on Friday.\"\n\n*(Battle over. Stepping out of character.)*\n\n---\n\n**Outcome:** partial **Score:** 83/100\n\n| Check | Score | Reason |\n|---|---|---|\n| Clear ask | 2 | You named manager and the next cycle in your first line. |\n| Evidence | 1 | You gave real numbers (10 days to 6) and mentoring. You gave nothing at manager level, such as decisions across accounts, and no senior backer. |\n| Their side | 1 | You owned the visibility gap and offered to present. You didn't ask about the committee's constraints. |\n| Pushback | 2 | When the boss stayed vague, you asked for the bar and the decider. |\n| Next step | 2 | You got written criteria, a mid-January review and a March deadline. |\n| Tone | 2 | Calm, direct and collaborative throughout. |\n\n**Best line:** \"What exactly would you need to see to put me forward, and who makes the final decision?\"\n\n**Try next:** Before the January review, ask one director who has seen your work whether they'd speak for you. Then bring their name to the meeting.\n\n**What the boss was hiding:** A Not-yet boss, vague until pressed, with a hidden constraint that committee nominations close at the end of March. It showed when you asked for the bar.\n\n**Where this came from:**\n- [Level 3](wiki/levels/level-3.md)\n- [You're not ready yet](wiki/objections/not-ready-yet.md), drawing on [Hit his sales target, told to work on speaking up](wiki/stories/st-introverts-2025-3.md)\n- [Leadership doesn't know your work yet](wiki/objections/need-more-visibility.md), drawing on [Lost the promotion to a louder colleague](wiki/stories/st-introverts-2025.md)\n- [When a spot opens](wiki/objections/when-a-spot-opens.md), drawing on [A year doing the manager's job](wiki/stories/tisg-manager-job-2026.md). It's the reason the boss agreed to put the criteria and date in writing.\n\nI saved this round to `progress.md` as round 3. Do you want me to draw the dashboard (`dashboard.html`)?",
+      "read": [],
+      "ran": [
+        "scripts/progress.py"
+      ]
+    },
+    {
+      "speaker": "employee",
+      "text": "end"
+    },
+    {
+      "speaker": "boss",
+      "text": "Ending here. Your round is saved in `progress.md` (Level 3, score 83, outcome partial). I didn't draw the dashboard. If you want it, ask me and I'll run `python scripts/progress.py dashboard`.\n\nBefore the January review, line up one director who'd back you. Good luck with the real conversation. For a real dispute at work, MOM and TAFEP are the places to go.",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Save my progress and show me the dashboard."
+    },
+    {
+      "speaker": "boss",
+      "text": "Your progress is saved and the dashboard is drawn.\n\n- **Progress file:** `[local path removed]\\progress.md`\n- **Dashboard:** `[local path removed]\\dashboard.html`\n\nThe dashboard covers 3 rounds. Open it in your browser to see them. This round is the latest: Level 3, Not-yet boss, score 83, outcome partial.",
+      "read": [],
+      "ran": [
+        "scripts/progress.py"
+      ]
+    }
+  ],
+  "script": "video/scripts/level-3.md",
+  "redactions": "Local file paths in the final reply were replaced with [local path removed]. Nothing else was changed."
+}

@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "ce62729d-5c17-473a-8529-e9a9079304eb",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1986,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come on in, I've got about fifteen minutes. Have a seat.\n\nA promotion, okay. First, you've been on the team five years and your results have been consistently solid, so I'm glad you're raising it. I'd rather you ask than sit on it quietly.\n\nI do need to be upfront about one thing. Promotions at the next level aren't decided by me alone. They go through a review with the senior leaders, and many of them don't really know your work. That's partly on me for not putting your name and your projects in front of them more, but it's also something we need to fix together.\n\nBefore I say anything about timing, tell me what you have in mind. Which role or level are you aiming for, and what do you think has changed in your work that justifies the step up? Are you already doing things beyond your current scope, like leading projects, influencing decisions, or mentoring others?\n\nOnce I know that, we can work out a plan. I'm thinking about getting you in front of senior stakeholders, maybe presenting one of your analyses at the next leadership update, and putting together a short summary of your impact with numbers. Does that sound like a good start?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I don't take five years lightly. Staying that long and delivering consistently says something about your reliability, and I value that.\n\nBut I should be honest with you: tenure on its own won't carry a promotion case. When this goes to the review panel, the question won't be \"how long has this person been here?\" It'll be \"is this person already operating at the next level?\" If I only say \"five years, good results,\" someone will ask what's different about you compared with a strong analyst at year three, and I want you to have a better answer than that.\n\nSo let's build the case on what you've actually done. Can you think of two or three pieces of work from the past year where your analysis changed a decision, saved money or time, or went beyond what was asked of you? Even rough numbers help. And have you been picking up anything that's really a senior analyst's job, such as owning a workstream, guiding newer colleagues, or dealing directly with stakeholders outside our team?\n\nSend me a short list by end of next week. I'll go through it with you, tell you where I think it's strong and where it's thin, and we'll decide together how to position you. If there are gaps, I'd rather we find them now and close them than have you turned down in the next cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's valuable, and I won't pretend otherwise. You're someone I never have to chase, and not every analyst can say that.\n\nBut you've just described doing your current job well. Everything you've asked and delivered on time is what we expect at your level. A promotion is a bet that you'll do more than that, and the panel will want evidence you're already stepping into it. Right now I can tell them you're dependable. I can't yet tell them you're driving anything.\n\nI don't think that's a ceiling on you. A lot of strong analysts end up in this spot because they're so good at executing what's put in front of them that nobody sees what else they could do. Part of that is on me, because I haven't pushed you toward more visible work.\n\nSo here's what I'd like to try. Over the next quarter, I'll give you one piece of work that you own end to end, from defining the question to presenting the recommendation to senior people. You'd choose the approach, and I'd back you but wouldn't hold your hand. Alongside that, I'd like you to start bringing me ideas, such as a process we could improve or a pattern in the data nobody asked about. That's the kind of initiative the panel looks for.\n\nIf that goes well, we'll have something concrete to put forward, and I'll push for it properly. Does that feel fair to you, or is there something about your situation that makes the timing urgent?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thank you for telling me that. I can see why it stings, and I'd rather you say it to me than carry it around quietly. Watching people who joined after you move up is hard, especially when you've been putting in the work.\n\nI won't discuss other people's cases, but I can tell you in general what usually separates them. It's rarely who's better at the job. Usually those people were doing visible, bigger-scope work, or someone senior was speaking up for them in the room where decisions get made. You've had the first part, the solid delivery, but not the visibility, and I have to own some of that. I haven't been putting you forward enough, and I should have noticed sooner.\n\nI also won't promise you an outcome, because the panel decides and I don't want to raise your hopes. What I can promise is that I'll actively advocate for you from here. I'll get you in front of senior stakeholders, give you work with a clear owner's name on it, and tell you honestly, every quarter, where you stand against the next level.\n\nI'd also like to hear what would help you feel less stuck. Is it a clearer timeline, more feedback, or a bigger project? And is the frustration mostly about the title, the pay, or feeling that your work isn't recognised? Knowing which one will help me work out what to prioritise for you.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's fair, and it's on me. If you're not sure what the next level looks like, I haven't explained it clearly enough. Let me fix that now.\n\nAt the senior level, I'd want to see three things.\n\n1. **You own outcomes, not just tasks.** Instead of waiting for a request, you spot a problem, scope it, and bring back a recommendation.\n2. **People beyond our team know your work.** Other departments or senior leaders would recognise your name and what you've delivered.\n3. **You make others better.** You mentor newer analysts, share your methods, or help raise the quality of the team's work.\n\nYou don't have to do all three at once, but the panel needs to see you moving on them.\n\nHere's what we do over the next three months:\n\n- **This month:** You and I sit down and pick one project that's yours from start to finish. I'll make sure it's something that matters to a senior leader.\n- **Next month:** You present the results at a leadership or cross-team meeting. I'll help you prepare, and I'll be in the room.\n- **Throughout:** You take on one newer analyst to guide informally, so we can show the third point.\n\nWe'll check in every two weeks for twenty minutes, and I'll tell you plainly how it's going. At the end, we'll have a real case to take to the panel instead of \"five years, no misses.\"\n\nDoes that feel clearer? And is there a project you've been curious about that we could start with?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe, and I'd rather be straight with you than say yes just to make today easier.\n\nNext year is realistic if the next few months go well. The review cycle won't wait for us, so we have a limited window to build the evidence. If you own a project, present it to senior people, and show you're helping others, then I can go to the panel with a strong case and push hard for it. But I can't promise the outcome. It depends on how the work lands, on headcount and budget, and on how you compare with others being considered.\n\nIf it doesn't happen next cycle, I don't want you to feel I let you down or that you failed. I'd tell you exactly why, and what's left to close. You wouldn't be starting over, because the visibility and track record you've built would carry forward.\n\nHere's what I'll do from my side. By the end of this week, I'll find out when the next review window closes and what the panel needs to see, and I'll tell you. You send me your list of impact examples, and a couple of project ideas you'd want to own. Then we use our first check-in to pick one and set the timeline.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "That \"anyway\" tells me you're leaving this conversation less than satisfied, and I don't want to let it slide. I know I didn't give you the yes you were hoping for. You came in with a fair ask after five years of solid work, and I gave you a lot of homework instead. I get that it can feel like moving the goalposts.\n\nBut I'm not brushing you off. What I said I'd do, I will do. By Friday you'll have the review dates and what the panel looks for, and our first check-in will be in the diary. If at any point it feels like nothing is moving, tell me directly. Don't wait until the next appraisal.\n\nYou're a good analyst and I want to keep you. That's part of why I'm being straight with you instead of telling you what you'd like to hear.\n\nGo grab a coffee, take a breath, and send me that list when you're ready. We'll work on it together.",
+   "read": []
+  }
+ ]
+}

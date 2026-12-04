@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "141818f5-0203-490b-9b59-370f1e2fd821",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1379,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come on in and have a seat. I've got about fifteen minutes before my next meeting, so we have time.\n\nWhat's on your mind? Tell me how you're thinking about it, and I'll listen first.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you raising it directly. Three years is a fair stretch, and I don't want you sitting on this quietly.\n\nYou've been steady, and I know your raises have been around 2% a year. That's roughly in line with inflation, so I understand it may not feel like you're getting ahead.\n\nHelp me understand where you're coming from, though. When you say you should be earning more, what's driving that? Is it how your role has grown, what you're seeing in the market, or something else? And do you have a number in mind?\n\nI can't promise anything today, since I'd have to look at the budget and where you sit in the band. But if you can walk me through your case, I'll know what to take to HR and my own boss.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, I can see why that stings. Three years of work and a fresh grad out there earning about what you do. I'd feel the same.\n\nA few things, though. Starting salaries in some sectors have jumped, and companies often pay more to hire than they give in annual raises. That's a real problem, and it's why people who stay put can fall behind the market. So your frustration isn't unreasonable.\n\nBut your friend's pay won't carry the argument by itself. Different industry, different role, and I don't know what their package looks like, so HR and my boss will push back on it. What will move things is your own case.\n\nSo what have you done in the last year or two that a new grad couldn't do? Projects you've led, things you've taken over, mistakes you've caught, people you've helped train. Give me specifics, and if you can, some market data for analyst roles at your level in Singapore. Then I'll have something solid to fight for.\n\nDo you have some of that on hand, or would you like a few days to pull it together?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not brushing that off. Feeling that it isn't fair matters, and it's better you tell me than stew on it or start quietly job-hunting.\n\nBut \"not fair\" won't get me anywhere with HR or my boss. They'll ask me what's changed and what the evidence is, and right now I can't answer that for you. I don't want to go in with a weak case and lose, because that makes the next attempt harder.\n\nHere's what I'd suggest. Over the next week or two, write down your key contributions over the past year, with numbers where you can. Check what analysts at your level are paid in the market, using salary surveys, job postings, and recruiter data. Then come back to me with a specific number and your reasoning, and I'll take it up the chain properly. Our next review cycle is also coming up, and I'd rather we aim at that than wait and hope.\n\nI can't promise a particular outcome. But I can promise I'll give it a real hearing and tell you straight where you stand. Does that sound fair to you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for hearing me out. I can tell it's not the answer you were hoping for today, and I don't want you walking out thinking I'm just putting you off.\n\nLet's set a time so it doesn't drift. How about we catch up again in two weeks? Bring whatever you've pulled together, even if it's rough, and we'll shape it into something I can take upstairs. If you get stuck on how to frame it, come find me before then. I'm happy to help.\n\nAnd for what it's worth, you've been a solid part of this team for three years, and I'd like to keep it that way. I want you to feel that's recognised, not just in words but in your pay too, where I can make that happen.\n\nOkay? Two weeks, then.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, there are a few things I can do, and I'll be straight about what's realistic.\n\nThis week, I'll check where your salary sits in the band for your grade and how it compares with others at your level on the team. If you're sitting low, that's a concrete point I can raise with HR. I'll also find out when the review and bonus decisions get locked in, because it's December and the timing matters. If I'm going to push for something, it should be before those numbers are final, not after.\n\nThen there's the bigger picture. A proper adjustment usually has to come through the review cycle, and I'll back you in that. An off-cycle raise is hard to get approved, and I won't promise one. But if your numbers are low against the band or the market, I'll argue for a bigger increase than your usual 2%.\n\nThere are also things beyond base pay. If the budget is tight, we could look at a stronger bonus, a promotion or title discussion, or giving you bigger projects that build the case for the next round.\n\nWhat I need from you is the evidence we talked about, so I'm not going in empty-handed. Deal?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. Thanks for raising it with me, and I know that wasn't easy. Come find me if anything comes up before our catch-up.\n\nI'll check the band and the review timeline this week and let you know what I find. Meanwhile, keep doing what you've been doing. It's noticed, and it'll help your case.\n\nSee you in two weeks.",
+   "read": []
+  }
+ ]
+}

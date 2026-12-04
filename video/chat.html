@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Boss Battles replay</title>
+<style>
+/* Fonts: drop the OFL files into video/fonts/ and they are used; otherwise the fallbacks below. */
+@font-face { font-family: "Space Grotesk"; src: url("fonts/SpaceGrotesk.woff2") format("woff2"); font-weight: 300 700; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 100 800; }
+@font-face { font-family: "Fraunces"; src: url("fonts/Fraunces-Italic.woff2") format("woff2"); font-style: italic; font-weight: 100 900; }
+
+:root {
+  --ink: #050814; --deep: #0A192F; --raised: #10223f; --line: #1c3357;
+  --text: #e6edf7; --muted: #8796b0; --sky: #38BDF8; --violet: #4c34fb; --purple: #9333EA; --pink: #F472B6;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: Inter, "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", Consolas, ui-monospace, monospace;
+  --voice: Fraunces, Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--ink); color: var(--text);
+  font: 400 32px/1.45 var(--body); -webkit-font-smoothing: antialiased; }
+
+.frame { position: relative; display: grid; grid-template-columns: 1fr 540px; grid-template-rows: 92px 1fr; height: 100%; }
+
+/* top bar: what this is, and the promise that nothing was edited */
+.bar { grid-column: 1 / -1; display: flex; align-items: center; gap: 28px; padding: 0 48px;
+  border-bottom: 2px solid var(--line); background: linear-gradient(90deg, var(--deep), var(--ink) 70%); }
+.brand { font: 700 34px/1 var(--display); letter-spacing: -0.01em; }
+.brand b { color: var(--sky); font-weight: 700; }
+.level { font: 500 28px/1 var(--display); color: var(--muted); }
+.stamp { margin-left: auto; display: flex; align-items: center; gap: 16px; font: 500 20px/1 var(--mono);
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--pink); }
+.stamp .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--pink); box-shadow: 0 0 18px var(--pink); }
+.stamp small { color: var(--muted); text-transform: none; letter-spacing: 0.02em; font-size: 20px; }
+
+/* chat */
+.chat { display: grid; grid-template-rows: 1fr auto; min-height: 0; }
+.log { overflow: hidden; padding: 36px 72px 24px; display: flex; flex-direction: column; gap: 26px; }
+.msg { max-width: 1040px; }
+.msg .who { font: 600 20px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 10px; }
+.msg.you { align-self: flex-end; }
+.msg.you .who { color: var(--sky); text-align: right; }
+.msg.you .bubble { background: rgba(56, 189, 248, 0.13); border: 2px solid rgba(56, 189, 248, 0.45);
+  border-radius: 28px 28px 8px 28px; }
+.msg.boss .who { color: #a99bff; }
+.msg.boss .bubble { background: var(--raised); border: 2px solid var(--line); border-left: 6px solid var(--violet);
+  border-radius: 8px 28px 28px 28px; }
+.bubble { padding: 22px 30px; }
+.bubble p + p, .bubble p + ul, .bubble ul + p, .bubble p + ol, .bubble ol + p, .bubble table, .bubble h4 { margin-top: 14px; }
+.bubble ul, .bubble ol { padding-left: 36px; }
+.bubble ul.sub { padding-left: 64px; }
+.bubble li + li { margin-top: 6px; }
+.bubble strong { font-weight: 650; color: #fff; }
+.bubble em { font-style: italic; }
+.bubble code { font: 500 0.85em var(--mono); color: var(--sky); }
+.bubble .link { color: var(--sky); }
+.bubble h4 { font: 600 30px/1.2 var(--display); color: #fff; }
+.bubble hr { border: 0; border-top: 2px solid var(--line); margin: 18px 0; }
+.bubble table { border-collapse: collapse; font-size: 26px; }
+.bubble th, .bubble td { border: 2px solid var(--line); padding: 6px 14px; text-align: left; }
+.bubble th { font-family: var(--display); font-weight: 600; }
+
+/* the coach's whisper sits above the boss, in a different voice */
+.whisper { display: flex; gap: 16px; align-items: baseline; margin: 0 0 14px 6px; max-width: 980px;
+  font: italic 400 32px/1.35 var(--voice); color: var(--pink); }
+.whisper span { font: 600 18px/1 var(--mono); font-style: normal; letter-spacing: 0.12em; text-transform: uppercase;
+  border: 2px solid var(--pink); border-radius: 99px; padding: 6px 12px; flex: none; transform: translateY(-4px); }
+
+.thinking .bubble { color: var(--muted); font: italic 400 28px/1.4 var(--voice); }
+
+/* the input box, where the scripted line is typed */
+.input { margin: 0 72px 36px; padding: 22px 30px; border: 2px solid var(--line); border-radius: 22px;
+  background: var(--deep); min-height: 92px; color: var(--text); }
+.input.empty { color: var(--muted); }
+.caret { display: inline-block; width: 3px; height: 1.1em; background: var(--sky); vertical-align: -0.18em; margin-left: 2px; }
+
+/* the signature: the wiki pages the boss opened, as a reading trail */
+.trail { border-left: 2px solid var(--line); background: var(--deep); padding: 34px 36px; display: flex;
+  flex-direction: column; min-height: 0; }
+.trail h2 { font: 600 28px/1.15 var(--display); }
+.trail .sub { font: 400 21px/1.35 var(--body); color: var(--muted); margin: 8px 0 22px; }
+.pages { list-style: none; display: flex; flex-direction: column; gap: 10px; overflow: hidden; flex: 1;
+  justify-content: flex-start; }
+.page { display: grid; grid-template-columns: 124px 1fr; gap: 16px; align-items: baseline; opacity: 0.38; }
+.page.now { opacity: 1; }
+.page .kind { font: 600 18px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; text-align: right; }
+.page .name { font: 500 24px/1.25 var(--display); }
+.page.now .name { color: #fff; }
+.k-index .kind, .k-level .kind, .k-guide .kind { color: var(--muted); }
+.k-objection .kind { color: var(--pink); }
+.k-move .kind { color: var(--sky); }
+.k-story .kind { color: #c4b5fd; }
+.k-fact .kind, .k-calc .kind { color: #fbbf24; }
+.k-coach .kind { color: var(--muted); }
+.more { font: 500 20px/1 var(--mono); color: var(--muted); margin-bottom: 6px; }
+.tally { border-top: 2px solid var(--line); margin-top: 22px; padding-top: 18px; font: 500 21px/1.3 var(--mono); color: var(--muted); }
+.tally b { color: var(--text); font-weight: 600; }
+/* end card: a screenshot held after the conversation, e.g. the progress dashboard */
+.endcard { position: absolute; inset: 92px 0 0 0; background: var(--ink); display: none; flex-direction: column;
+  align-items: center; justify-content: center; gap: 24px; padding: 36px 80px; }
+.endcard.on { display: flex; }
+.endcard img { max-width: 1640px; max-height: 840px; border: 2px solid var(--line); border-radius: 16px;
+  box-shadow: 0 0 48px rgba(56, 189, 248, 0.18); }
+.endcard p { font: 500 22px/1.3 var(--mono); color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <header class="bar">
+    <div class="brand">Boss <b>Battles</b></div>
+    <div class="level" id="level"></div>
+    <div class="stamp"><span class="dot"></span>Real transcript, replayed <small id="model"></small></div>
+  </header>
+  <section class="chat">
+    <div class="log" id="log"></div>
+    <div class="input empty" id="input">Message the boss…</div>
+  </section>
+  <aside class="trail">
+    <h2>What the boss checked</h2>
+    <p class="sub">Wiki pages read and calculators run before replying. Bright: this reply. Faded: earlier.</p>
+    <ol class="pages" id="pages"></ol>
+    <div class="tally" id="tally"></div>
+  </aside>
+  <div class="endcard" id="endcard"><img id="endimg" alt=""><p id="endcap"></p></div>
+</div>
+<script>
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+function inline(s) {
+  return esc(s)
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '<span class="link">$1</span>')
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[^*\w])\*([^*\n]+)\*(?!\*)/g, "$1<em>$2</em>")
+    .replace(/(^|[^_\w])_([^_\n]+)_(?![_\w])/g, "$1<em>$2</em>");
+}
+
+/* A small markdown subset: paragraphs, headings, lists, tables, rules. Text is shown as Claude wrote it. */
+function markdown(src) {
+  const out = []; const lines = src.split("\n"); let i = 0;
+  while (i < lines.length) {
+    const line = lines[i];
+    if (!line.trim()) { i++; continue; }
+    if (/^\s*(---|\*\*\*)\s*$/.test(line)) { out.push("<hr>"); i++; continue; }
+    const h = line.match(/^#{1,6}\s+(.*)/);
+    if (h) { out.push(`<h4>${inline(h[1])}</h4>`); i++; continue; }
+    if (/^\s*\|/.test(line)) {
+      const rows = [];
+      while (i < lines.length && /^\s*\|/.test(lines[i])) { rows.push(lines[i]); i++; }
+      const cells = r => r.trim().replace(/^\||\|$/g, "").split("|").map(c => inline(c.trim()));
+      const body = rows.filter(r => !/^\s*\|[\s:|-]+\|\s*$/.test(r));
+      out.push("<table>" + body.map((r, n) => "<tr>" + cells(r).map(c => n ? `<td>${c}</td>` : `<th>${c}</th>`).join("") + "</tr>").join("") + "</table>");
+      continue;
+    }
+    const bullet = /^\s*[-*•]\s+/, numbered = /^\s*\d+[.)]\s+/;
+    if (bullet.test(line) || numbered.test(line)) {
+      const tag = bullet.test(line) ? "ul" : "ol", re = tag === "ul" ? bullet : numbered, items = [];
+      const start = tag === "ol" ? ` start="${parseInt(line, 10)}"` : "";  // a list split by sub-bullets keeps counting
+      const sub = tag === "ul" && /^\s+/.test(line) ? ' class="sub"' : "";
+      while (i < lines.length && re.test(lines[i])) { items.push(`<li>${inline(lines[i].replace(re, ""))}</li>`); i++; }
+      out.push(`<${tag}${start}${sub}>${items.join("")}</${tag}>`);
+      continue;
+    }
+    const para = [];
+    while (i < lines.length && lines[i].trim() && !/^\s*([-*•]|\d+[.)]|#|\|)\s*/.test(lines[i])) { para.push(lines[i]); i++; }
+    if (!para.length) { para.push(line); i++; }
+    out.push(`<p>${para.map(inline).join("<br>")}</p>`);
+  }
+  return out.join("");
+}
+
+const KIND = [[/^wiki\/index\.md$/, "index"], [/^wiki\/levels\//, "level"], [/^wiki\/objections\//, "objection"],
+  [/^wiki\/moves\//, "move"], [/^wiki\/stories\//, "story"], [/^wiki\/facts\//, "fact"],
+  [/^scripts\//, "calc"], [/^references\/coach/, "coach"], [/^references\//, "guide"], [/^SKILL\.md$/, "guide"]];
+function describe(path) {
+  const kind = (KIND.find(([re]) => re.test(path)) || [null, "file"])[1];
+  let name = path.split("/").pop().replace(/\.(md|py)$/, "").replace(/-/g, " ")
+    .replace(/\b(isn|don|doesn|can|won|didn|wasn|aren)t\b/g, "$1't");  // file names drop apostrophes
+  if (kind === "index") name = "wiki index";
+  if (kind === "level") name = name.replace("level ", "Level ");
+  if (kind === "story") name = name.replace(/\s\d{4}(\s\d+)?$/, "");
+  if (path === "SKILL.md") name = "skill instructions";
+  if (kind === "calc") name = name.replace(/_/g, " ");
+  return { kind, name };
+}
+
+window.setup = ({ level, model, endImage, endCaption }) => {
+  if (endImage) document.getElementById("endimg").src = endImage;
+  document.getElementById("endcap").textContent = endCaption || "";
+  document.getElementById("level").textContent = level;
+  document.getElementById("model").textContent = model ? `· ${model} · nothing edited` : "· nothing edited";
+};
+
+const MAX_PAGES = 15;
+window.render = state => {
+  document.getElementById("endcard").classList.toggle("on", !!state.endcard);
+  const log = document.getElementById("log");
+  const msgs = state.messages.map(m => {
+    const who = m.who === "you" ? "You" : "Boss";
+    const whisper = m.whisper ? `<div class="whisper"><span>Whisper</span><div>${inline(m.whisper)}</div></div>` : "";
+    return `<div class="msg ${m.who}">${whisper}<div class="who">${who}</div><div class="bubble">${markdown(m.text) || "&nbsp;"}</div></div>`;
+  });
+  if (state.thinking) msgs.push(`<div class="msg boss thinking"><div class="who">Boss</div><div class="bubble">reading the wiki…</div></div>`);
+  log.innerHTML = msgs.join("");
+
+  const last = log.lastElementChild;
+  if (last && last.offsetHeight > log.clientHeight - 60) {
+    const top = last.offsetTop - 30, bottom = last.offsetTop + last.offsetHeight - log.clientHeight + 30;
+    log.scrollTop = top + state.pan * (bottom - top);
+  } else {
+    log.scrollTop = log.scrollHeight;
+  }
+
+  const input = document.getElementById("input");
+  input.classList.toggle("empty", !state.typing);
+  input.innerHTML = state.typing ? esc(state.typing) + '<span class="caret"></span>' : "Message the boss…";
+
+  const trail = state.trail, shown = trail.slice(-MAX_PAGES), hidden = trail.length - shown.length;
+  document.getElementById("pages").innerHTML = (hidden ? `<li class="more">+ ${hidden} earlier</li>` : "") +
+    shown.map(p => { const d = describe(p.path);
+      return `<li class="page k-${d.kind} ${p.turn === state.now ? "now" : ""}"><span class="kind">${d.kind}</span><span class="name">${esc(d.name)}</span></li>`; }).join("");
+  const unique = new Set(trail.map(p => p.path).filter(p => !p.startsWith("scripts/")));
+  const stories = [...unique].filter(p => p.startsWith("wiki/stories/")).length;
+  document.getElementById("tally").innerHTML = `<b>${unique.size}</b> pages, <b>${stories}</b> real stories<br>no embeddings, no vector database`;
+};
+</script>
+</body>
+</html>

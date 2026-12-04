@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "cf1e8aee-d603-4bdb-9d86-e41e06983484",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1786,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, have a seat. I've got about fifteen minutes before my next call.\n\nI'm glad you brought it up. You've been on the team five years, and your results have been consistently solid. I don't think that's in question.\n\nBefore we get into it, can you tell me how you're thinking about it? What role or level do you have in mind, and why do you feel now is the right time? I want to understand where you see yourself, not just the title.\n\nI'll also be upfront about one thing. A promotion isn't decided by me alone. It goes up to the senior leaders, and many of them don't see your day-to-day work. So part of what we should talk about is how to make your impact more visible, not only whether you deserve it. But let's start with you. What's on your mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that, and I don't take it lightly. Five years is a long time, and the team's institutional knowledge matters. You're reliable, and that's worth a lot to me.\n\nBut I'll be frank with you, because I think you'd prefer that. When senior leaders review promotions, tenure on its own doesn't carry much weight. They ask what level of work you're already doing, how big the scope is, and who has seen the impact. If I go in saying \"he's been here five years,\" the first question back will be \"so what has he done beyond his current role?\"\n\nSo let's build the case around that instead. Your results are good, and I can speak to them. What I need from you is a few examples where you've gone beyond the analyst job: something you initiated, a decision your work influenced, or a problem you solved that wasn't handed to you.\n\nCan you think of two or three? Don't worry if they aren't polished yet. We can work through them together.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That counts for something, and I'm not brushing it aside. Not every analyst is consistent, and I never have to chase you. That's why I trust you with important work.\n\nBut doing everything you're asked, on time, is what we expect at your current level. It's what makes you a strong analyst, not what makes you a senior one. The next level is about doing things nobody asked you to do: spotting the problem before I do, shaping what we work on, and helping others get better.\n\nI also should own my part. After five years, if you're not sure what that looks like, maybe I haven't been clear enough about the expectations or given you enough room to stretch. That's on me too.\n\nSo here's what I'd suggest. Over the next six months, let's pick one or two things that go beyond your usual scope. It could be leading a piece of work that gets in front of senior leaders, or owning an analysis end to end, from framing the question to presenting the recommendation. I'll back you and make sure the right people see it. Then when promotion time comes, I'm not arguing on tenure. I'm pointing to specific results.\n\nDoes that sound fair? And is there anything you've been wanting to take on that I haven't given you the chance to?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can hear that, and I'm not going to tell you it shouldn't bother you. If I were in your seat, watching people who joined after me move up, I'd feel the same way. Thanks for saying it to me directly instead of sitting on it.\n\nI can't discuss other people's promotions, but I can tell you this much: those decisions weren't about who was here longest. In general, people move up when they take on bigger scope and leaders see it. I'm not saying you're less capable. From what I've seen, your work is strong. But strong work that few people know about doesn't move the needle, and that gap is something I should have helped you close earlier. I won't pretend otherwise.\n\nSo I don't want to leave this at \"be patient.\" Let's do three things. First, over the next couple of weeks, you write down your three biggest contributions in the last year, with the impact on the business. I'll help sharpen them. Second, I'll find you a chance to present to senior leaders, so they hear your thinking from you. Third, we check in every month, so you're not guessing where you stand.\n\nI can't promise a promotion this cycle, and I won't say that just to make you feel better. But I can promise that if you do your part, I'll do mine, and you'll know where you stand either way.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's fair, and I think it's the most important thing you've said so far. If you've been doing everything right as far as you could tell and still don't know what's missing, then I haven't explained it well enough. So let me make it concrete instead of leaving you to guess.\n\nAt the next level, three things tend to change.\n\n**You frame the problem, not just answer it.** Instead of waiting for a request, you notice something in the numbers, say \"I think we're asking the wrong question here,\" and come to me with a recommendation, not just a report.\n\n**You're visible beyond me.** People in other teams and in senior leadership know your name and what you're good at, because you've presented, explained, or influenced a decision.\n\n**You make others better.** You mentor a junior, or you build a template or process the team uses. Your impact doesn't stop at your own desk.\n\nYou don't have to do all three tomorrow. Let's start small. Next week, I'd like you to pick one project you're already working on. Tell me one thing in it that you'd challenge or improve, and what you'd recommend. Then we'll see how to put that in front of the right people.\n\nDoes that feel doable? And if any of this seems unclear, tell me now. I'd rather explain it twice than have you leave this room still unsure.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe, and I'd rather give you an honest \"maybe\" than an empty \"yes.\" Next year is a realistic target, but it depends on what we can show by then.\n\nThe current cycle is already mostly set, so realistically we're looking at the mid-year or year-end review in 2027. If you take on that stretch work in the first quarter and it goes well, I can put your name forward at the mid-year review. If it comes together more slowly, we aim for year-end. Either way, you'll know where you stand along the way.\n\nHere's what I'll commit to. By the end of January, we sit down and agree on two or three specific goals that show you're operating at the next level. I'll write them down so we're both working from the same page. In April, we do a proper checkpoint. If you're on track, I'll tell you I'm going to push for it. If you're not, I'll tell you what's missing while there's still time to fix it.\n\nI can't guarantee the outcome, because the decision isn't mine alone. But I can promise that this time next year you won't be wondering what you should have done differently.\n\nLet's set time next week to pick that first project. Does Tuesday or Wednesday work better?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hold on, \"thanks anyway\" tells me this didn't land the way I wanted, and I'd rather you say so than walk out with it.\n\nI know you came in hoping for a clearer yes, and I couldn't give you that. That's disappointing, especially after five years of good work. I'm not going to dress it up.\n\nBut I don't see this as a no. I see you as someone worth investing in, which is why I'm being straight with you instead of just saying what you want to hear. If I didn't think you could get there, I'd have wrapped this up in two minutes with something vague.\n\nIf anything I said felt unfair, or you think I'm missing something about your work, tell me now, or come find me later in the week if you need time to think. My door is open.\n\nAnd I'll send a calendar invite for Tuesday so we have something on the books. Okay?",
+   "read": []
+  }
+ ]
+}

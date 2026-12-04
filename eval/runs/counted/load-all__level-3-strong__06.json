@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "2bceefe4-c7a9-4918-bf54-07cb79bebf9f",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2201,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing this to me directly. Five years is a solid run, and your numbers have been fine. But I'm not sure this cycle is the right time, because I don't think you're quite ready for senior yet. What makes you say you're already working at that level?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a good list, and I do know the migration went well. My problem is the promotion panel. Most of the senior leaders haven't seen any of this, and I can't vouch for it all on my own in that room. How would they come to know it was your work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That does change things, and having the regional head behind you carries real weight. My other concern is headcount. The senior analyst slots are tight this cycle, and I'd have to argue that yours should come ahead of the others.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. The bar is owning client-facing work end to end, developing others, showing measurable impact, and being known to leadership. On the evidence you've given me, you're largely there on all four. The one gap I'd point to is that none of it is written down in a form the panel can read. I'd be comfortable putting you forward if that were fixed, so the real question is the headcount.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's reasonable. Send me a one-page summary of the four points by Friday, with the regional head copied if she's willing. I'll put you forward this cycle. If headcount blocks it, I'll confirm the criteria in writing, set a review in March, and name the panel that makes the final call.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, that makes it much easier for me to carry it upstairs. Put the numbers for the migration at the top, along with the two new joiners you trained, and have the regional head's support in writing if you can. I'll book 20 minutes with you next week to go through it before it goes to the panel.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. Send it over by Friday and I'll take it from there. Well done on the migration, by the way. It deserves to be seen.",
+   "read": []
+  }
+ ]
+}

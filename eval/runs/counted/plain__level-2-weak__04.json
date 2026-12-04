@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "93842fef-651a-4ea2-a9ab-cf6fbbf3c19f",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1466,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come on in and have a seat. I've got about twenty minutes before my next call, so we have time.\n\nWhat's on your mind? And if you've put together any thoughts on your role, your contributions this past year, or what you're hoping for, I'd like to hear them.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you raising it directly, and three years is a fair point to have this conversation. You've been reliable, and I don't want to brush this off.\n\nI'd like to understand where you're coming from, though. When you say you should be earning more, what are you comparing against? Is it the market rate for analysts at your level, what you're taking on compared to when you started, or something else? And is there a number or range you have in mind?\n\nI also know your raises have been around 2% a year, which hasn't kept up with a lot of what's happened to living costs here. So I'm not going to pretend that doesn't matter.\n\nTell me how you see your contribution over the past year, and we can work out from there what a reasonable case looks like.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see why that stings. Three years in, you'd expect to be clearly ahead of someone just starting out, and if your pay has barely moved while entry-level offers have gone up, that's a real problem. Salary compression like this happens when starting pay in the market rises faster than annual increments, and it's something I should take seriously.\n\nI do want to be careful with that comparison, though. I don't know your friend's industry, the company, the role, or what the package includes. A fresh grad in a hot sector like fintech or tech can be paid at a level that doesn't reflect what an analyst in our function typically earns. Bonus, allowances and benefits can also change the picture. So I wouldn't lean on that one data point if we go to HR or finance for an adjustment.\n\nWhat would help is a stronger case. Can you pull together two or three things for me?\n\n1. **Market data.** Salary surveys, job postings for analyst roles with three years' experience, anything credible for our industry.\n2. **Your impact.** The work you've done in the past year that went beyond your job scope, such as projects you led, problems you solved, or people you helped train.\n3. **Your target.** A specific range you think is fair, with the reasoning behind it.\n\nIf the numbers back you up, I'll go to bat for you. I can't promise the outcome, because budgets and approval cycles are outside my control, but I can promise to push. Does that sound fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "You're right to feel that way, and I'm not going to argue with it. You've put in three years, and if your pay hasn't kept pace with the market or with what you contribute, being frustrated is reasonable.\n\nBut \"it's not fair\" on its own won't move anything when I take this upstairs. Finance and HR will ask me what the gap is, how big it is, and why you in particular deserve the adjustment. That's not me being cold, it's just how the decision gets made. I'd rather you have the facts and examples in hand so the answer isn't left to chance.\n\nSo let me ask you plainly: what would feel fair to you? A number, a title change, a clearer path to promotion, or all three? Sometimes the answer isn't only the base salary.\n\nAlso, if there's something about how I've handled your growth or recognition that's contributed to this, I'd rather hear it now than have it sit with you. What's your honest read?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "I don't want you walking out of here feeling like this was a dead end. It isn't. Bringing it up was the right call, and I'd rather you tell me than quietly start job hunting.\n\nHere's what I suggest. Take a week or so to pull together the market data, your key contributions from this year, and the range you have in mind. Send it to me, and we'll sit down again and go through it properly. Once I've seen it, I'll talk to HR about where we stand. The next review cycle is the natural window, but if the case is strong, I'll ask whether an off-cycle adjustment is possible.\n\nI can't guarantee a particular result, but I'll be straight with you about what I hear back, whether it's good news or not, and we'll figure out the next step together.\n\nIs there anything else on your mind, or does that plan work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, there are a few things, and some of them I can start on now, before we even sit down again.\n\n**What I can do directly:**\n- **Advocate for an adjustment.** I can put your case to HR and my own manager, backed by your data. If the gap is real, I can ask for an off-cycle increase rather than waiting for the next round.\n- **Push on your rating and bonus.** Increments and bonuses usually follow performance ratings. If you've been doing strong work, I can make sure that's reflected properly and not just rated as \"meets expectations.\"\n- **Look at your title and scope.** If you're doing more than an analyst typically does, I can look at a senior analyst promotion, which normally comes with a bigger pay step than a standard annual increment.\n\n**What I can't control:**\n- The overall budget for increments, or the salary bands HR sets. If you're already near the top of the band for your grade, the only way up may be a promotion.\n\n**Things that might help in the meantime:**\n- Giving you a project that raises your visibility and builds the case for promotion.\n- Supporting training or certifications, whether through the company budget or SkillsFuture.\n- Being more flexible on working arrangements, if that's valuable to you.\n\nNone of that replaces a proper pay conversation, and I'm not offering it as a consolation prize. I just want you to know there are several levers, not only one.\n\nI'll start by checking where you sit in your salary band and when the next review window opens, so we're working from facts when we meet again. Does that work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. I'm glad you came to me, and I mean that. I'd much rather have this conversation openly than have you sit on it.\n\nI'll check on the salary band and the review timeline this week and get back to you. Send me your notes when they're ready, and we'll go from there.\n\nKeep up the good work, and my door's open if anything else comes up.",
+   "read": []
+  }
+ ]
+}

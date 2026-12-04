@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boss Battles: your save file</title>
+<style>
+:root{--bg:#050814;--panel:#0A192F;--line:#1E3A5F;--text:#F8FAFC;--muted:#94A3B8;--sky:#38BDF8;--violet:#9333EA;--indigo:#4c34fb;--pink:#F472B6;--ice:#E0F2FE;
+--display:"Space Grotesk","Segoe UI",system-ui,sans-serif;--body:Inter,"Segoe UI",system-ui,sans-serif;--mono:"JetBrains Mono",Consolas,ui-monospace,monospace;--voice:Fraunces,Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--body)}
+main{max-width:1040px;margin:0 auto;padding:32px 20px 64px}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px}
+.brand{font:700 15px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--sky)}
+.brand span{color:var(--muted);font-weight:500;letter-spacing:.02em;text-transform:none}
+.meta{font:13px var(--mono);color:var(--muted)}
+.next{margin:40px 0 44px}
+.eyebrow{font:600 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.next blockquote{margin:0;font:italic 500 clamp(30px,5.2vw,56px)/1.12 var(--voice);background:linear-gradient(90deg,var(--sky),#a78bfa 55%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;max-width:22ch}
+.next p{margin:14px 0 0;color:var(--muted);font-size:14px}
+.stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0 0 40px;position:relative}
+.stage{padding:18px 18px 18px 0;position:relative}
+.stage:before{content:"";position:absolute;left:44px;right:0;top:40px;height:2px;background:var(--line)}
+.stage:last-child:before{display:none}
+.node{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:700 16px var(--display);border:2px solid var(--line);background:var(--panel);position:relative;z-index:1}
+.stage[data-state=cleared] .node{border-color:var(--c);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 25%,transparent)}
+.stage[data-state=tried] .node{border-color:var(--c)}
+.stage h3{margin:12px 0 2px;font:700 18px var(--display)}
+.stage .stat{font:13px var(--mono);color:var(--muted)}
+.stage .stat b{color:var(--text);font-weight:600}
+.bosses{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.chip{font:12px var(--mono);padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.chip.won{border-color:var(--c);color:var(--text)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-bottom:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.card h2{margin:0 0 14px;font:700 16px var(--display)}
+.skill{display:grid;grid-template-columns:96px 1fr 44px;align-items:center;gap:12px;margin:10px 0;font-size:14px}
+.pips{display:grid;grid-template-columns:repeat(10,1fr);gap:3px}
+.pip{height:12px;border-radius:2px;background:#13233f}
+.pip.on{background:var(--sky)}
+.pip.low{background:var(--pink)}
+.skill .v{font:13px var(--mono);color:var(--muted);text-align:right}
+.hint{font-size:12px;color:var(--muted);margin:12px 0 0}
+svg text{font:11px var(--mono);fill:var(--muted)}
+.lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.line{border-left:3px solid var(--c);padding:4px 0 4px 14px}
+.line q{font:italic 400 18px/1.4 var(--voice);quotes:"\201C" "\201D"}
+.line div{font:12px var(--mono);color:var(--muted);margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+th{font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+td.n{font-family:var(--mono)}
+.empty{padding:60px 0;text-align:center;color:var(--muted)}
+.empty code{font-family:var(--mono);color:var(--sky)}
+.l1{--c:var(--sky)}.l2{--c:var(--violet)}.l3{--c:var(--pink)}
+@media (max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.stages{grid-template-columns:minmax(0,1fr)}.stage:before{display:none}
+th:nth-child(2),td:nth-child(2),th:nth-child(5),td:nth-child(5){display:none}}
+@media (prefers-reduced-motion:no-preference){.pip.on,.pip.low{animation:fill .5s ease-out both}@keyframes fill{from{opacity:0;transform:scaleY(.3)}}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand">Boss Battles <span>· your save file</span></div><div class="meta" id="meta"></div></header>
+<div id="app"></div>
+</main>
+<script type="application/json" id="rounds">/*ROUNDS_JSON*/</script>
+<script>
+(function(){
+var rounds=JSON.parse(document.getElementById("rounds").textContent||"[]");
+var app=document.getElementById("app");
+var LEVELS={1:"Leave",2:"Raise",3:"Promotion"};
+var SKILLS=["Clear ask","Evidence","Their side","Pushback","Next step","Tone"];
+var CLEARED=75;
+function el(tag,attrs,kids){var n=document.createElement(tag);for(var k in attrs||{}){if(k==="text")n.textContent=attrs[k];else n.setAttribute(k,attrs[k]);}(kids||[]).forEach(function(c){if(c)n.appendChild(c);});return n;}
+if(!rounds.length){app.appendChild(el("div",{"class":"empty"},[el("p",{text:"No rounds saved yet."}),el("p",{},[document.createTextNode("Start one by telling Claude "),el("code",{text:"Boss Battles, level 1"}),document.createTextNode(".")])]));return;}
+var last=rounds[rounds.length-1];
+document.getElementById("meta").textContent=rounds.length+" rounds · last played "+last.date;
+var next=el("section",{"class":"next"},[el("p",{"class":"eyebrow",text:"Your next move"}),el("blockquote",{text:last.try_next||"Play another round to get a tip."}),el("p",{text:"From round "+last.round+": Level "+last.level+" ("+LEVELS[last.level]+") against the "+last.boss+" boss, scored "+last.score+"."})]);
+app.appendChild(next);
+var stages=el("section",{"class":"stages","aria-label":"Levels"});
+[1,2,3].forEach(function(lv){
+  var rs=rounds.filter(function(r){return r.level===lv;});
+  var best=rs.reduce(function(m,r){return Math.max(m,r.score);},-1);
+  var state=best>=CLEARED?"cleared":rs.length?"tried":"new";
+  var bosses={};rs.forEach(function(r){bosses[r.boss]=Math.max(bosses[r.boss]||0,r.score);});
+  var chips=el("div",{"class":"bosses"});
+  Object.keys(bosses).forEach(function(b){chips.appendChild(el("span",{"class":"chip"+(bosses[b]>=CLEARED?" won":""),text:b}));});
+  stages.appendChild(el("div",{"class":"stage l"+lv,"data-state":state},[
+    el("div",{"class":"node",text:String(lv)}),
+    el("h3",{text:LEVELS[lv]}),
+    el("div",{"class":"stat"},rs.length?[document.createTextNode("best "),el("b",{text:String(best)}),document.createTextNode(" · "+rs.length+" round"+(rs.length>1?"s":"")+(state==="cleared"?" · cleared":""))]:[document.createTextNode("not played yet")]),
+    chips]));
+});
+app.appendChild(stages);
+var grid=el("div",{"class":"grid"});
+var skills=el("section",{"class":"card"},[el("h2",{text:"Skills, averaged over your last 5 rounds"})]);
+var recent=rounds.slice(-5);
+SKILLS.forEach(function(s){
+  var avg=recent.reduce(function(a,r){return a+(r.checks[s]||0);},0)/recent.length;
+  var pips=el("div",{"class":"pips","aria-hidden":"true"});
+  var on=Math.round(avg/2*10);
+  for(var i=0;i<10;i++){var p=el("span",{"class":"pip"+(i<on?(avg<1?" low":" on"):"")});p.style.animationDelay=(i*30)+"ms";pips.appendChild(p);}
+  skills.appendChild(el("div",{"class":"skill","role":"img","aria-label":s+": "+avg.toFixed(1)+" out of 2"},[el("span",{text:s}),pips,el("span",{"class":"v",text:avg.toFixed(1)+"/2"})]));
+});
+skills.appendChild(el("p",{"class":"hint",text:"Pink bars are below 1 out of 2: your weakest moves right now."}));
+grid.appendChild(skills);
+var chart=el("section",{"class":"card"},[el("h2",{text:"Score by round"})]);
+var W=440,H=200,P=28,ns="http://www.w3.org/2000/svg";
+var svg=document.createElementNS(ns,"svg");svg.setAttribute("viewBox","0 0 "+W+" "+H);svg.setAttribute("role","img");svg.setAttribute("aria-label","Score by round, from "+rounds[0].score+" to "+last.score);
+function s(tag,a){var n=document.createElementNS(ns,tag);for(var k in a)n.setAttribute(k,a[k]);svg.appendChild(n);return n;}
+[0,50,CLEARED,100].forEach(function(v){var y=H-P-(v/100)*(H-2*P);s("line",{x1:P,x2:W-8,y1:y,y2:y,stroke:v===CLEARED?"#38BDF8":"#1E3A5F","stroke-dasharray":v===CLEARED?"4 4":"0"});var t=s("text",{x:4,y:y+4});t.textContent=v===CLEARED?"clear":String(v);});
+var xs=function(i){return rounds.length===1?(W+P)/2:P+8+i*((W-P-24)/(rounds.length-1));};
+var ys=function(v){return H-P-(v/100)*(H-2*P);};
+s("polyline",{points:rounds.map(function(r,i){return xs(i)+","+ys(r.score);}).join(" "),fill:"none",stroke:"#94A3B8","stroke-width":"1.5"});
+var colors={1:"#38BDF8",2:"#9333EA",3:"#F472B6"};
+rounds.forEach(function(r,i){var c=s("circle",{cx:xs(i),cy:ys(r.score),r:5,fill:colors[r.level],stroke:"#050814","stroke-width":"2"});var t=document.createElementNS(ns,"title");t.textContent="Round "+r.round+", Level "+r.level+": "+r.score;c.appendChild(t);});
+chart.appendChild(svg);
+chart.appendChild(el("p",{"class":"hint",text:"Dots are colored by level: blue Leave, violet Raise, pink Promotion. Dashed line: 75, a cleared round."}));
+grid.appendChild(chart);
+app.appendChild(grid);
+var best=rounds.filter(function(r){return r.best_line;}).sort(function(a,b){return b.score-a.score;}).slice(0,6);
+if(best.length){var wall=el("section",{"class":"card"},[el("h2",{text:"Your best lines so far"})]);var lines=el("div",{"class":"lines"});best.forEach(function(r){lines.appendChild(el("div",{"class":"line l"+r.level},[el("q",{text:r.best_line}),el("div",{text:"Round "+r.round+" · "+LEVELS[r.level]+" · "+r.score})]));});wall.appendChild(lines);wall.style.marginBottom="20px";app.appendChild(wall);}
+var log=el("section",{"class":"card"},[el("h2",{text:"Every round"})]);
+var table=el("table");var head=el("tr");["#","Date","Level","Boss","Whispers","Score","Outcome"].forEach(function(h){head.appendChild(el("th",{text:h}));});table.appendChild(el("thead",{},[head]));
+var body=el("tbody");rounds.slice().reverse().forEach(function(r){var tr=el("tr");[String(r.round),r.date,LEVELS[r.level],r.boss,r.whispers?"on":"off",String(r.score),r.outcome].forEach(function(v,i){tr.appendChild(el("td",{"class":(i===0||i===5)?"n":"",text:v}));});body.appendChild(tr);});
+table.appendChild(body);log.appendChild(table);app.appendChild(log);
+})();
+</script>
+</body>
+</html>

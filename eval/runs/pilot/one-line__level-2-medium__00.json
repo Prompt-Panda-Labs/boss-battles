@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "81106a6a-907e-4010-858b-d1dd8d456354",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1818,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in. I appreciate you raising it directly, but S$5,300 is a big jump from where you are now. It's well beyond our usual 2% annual adjustments, so I'll need more than \"it's been three years.\"\n\nWalk me through your case. What have you taken on in the last 12 months that goes beyond your original scope? Which projects did you own, and what was the measurable impact: money saved, revenue supported, errors avoided, time cut? And what are you basing the S$5,300 on? If you have market data for analysts at your level in Singapore, bring it. If it's a personal number, that's a harder conversation.\n\nAlso, tenure and good work are what I expect, so they don't justify a raise on their own. Show me where you're performing above your level.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a good result, and I noticed the close getting faster. Three days off a monthly close is real. But it doesn't yet get you to S$5,300, so let me push on a few things.\n\nFirst, how much of that was you? Did you redesign the process, or did it come from a system change, a headcount change, or someone else's work? I need to know what's yours.\n\nSecond, what did those three days buy us? Hours freed up, fewer overtime costs, earlier numbers for decisions? Give me something I can take to finance, not just \"faster.\"\n\nThird, vendor reporting was handed to you, but is it a new responsibility on top of your job, or did it replace something you used to do? That affects whether we're talking about a bigger role or the same role done well.\n\nYou also still haven't given me a market benchmark. Even if all of this holds up, I'd be justifying a move to S$5,300 against what analysts at your level earn elsewhere, and what our band allows. What do you have on that?\n\nI'm not dismissing this. A faster close is the kind of thing I can argue for. But right now it supports a stronger-than-usual increase, not necessarily the number you named. Convince me on the points above.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "Then you've asked for a specific number without checking whether it's reasonable, and that weakens your case. If I take S$5,300 to HR and they ask how it compares to market, I'd have nothing to say. That homework was yours to do before this meeting.\n\n\"The job has grown a lot\" is also just an impression right now. Every analyst's job grows over three years, and I can't take a feeling upstairs. Give me a list: what you did when you started, what you do today, and which of those additions were formally assigned to you rather than things you picked up because they needed doing. If your scope has changed enough to justify a different title or grade, that's a real conversation, but I need it on paper.\n\nHere's what I suggest. Over the next two weeks, put together a one-page summary with three things:\n\n1. Your scope then versus now.\n2. The close improvement, with numbers and your specific contribution.\n3. Salary benchmarks for analysts at your experience level in Singapore, from at least a couple of sources.\n\nBring that back and I'll review it seriously, and I'll tell you honestly where I think you stand. I can't promise S$5,300, and I'd rather be upfront that it's a stretch from where you are. But if the evidence is solid, I'll fight for what it supports.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you saying that, and yes, budgets are tight. That's why I can't tell you \"something will be done\" just because you hope it will. A promise I can't keep would be worse than a straight answer.\n\nWhat I can say is that you've done good work, and the close improvement is a legitimate point in your favor. I'm not writing you off. With tight budgets, though, I need a case that stands up when I'm competing for the same limited pool as everyone else on the team.\n\nSo the next step is still the one-page summary: scope then versus now, the close improvement with real numbers, and market benchmarks. A well-evidenced ask for a smaller, justified increase has a much better chance than a big number I can't back up. If the evidence is strong, I'll push for what it supports, whether that's salary, a title change, or a plan with a clear timeline for the next review cycle. I'll be honest with you about which of those is realistic.\n\nGet that to me in two weeks and we'll sit down again. Fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, not much on base salary. It's December, and this year's numbers and review cycle are mostly locked. An off-cycle adjustment needs a strong case and approval above me, and right now I don't have the case to take up there. I'm not going to pretend otherwise.\n\nWhat I can do this month is check where your year-end bonus stands and whether there's any room to recognize the close improvement there. I can't promise anything, but I'll find out and tell you plainly what's possible. I can also make sure the work is written into your year-end review, so it counts when the next cycle opens.\n\nFor the base salary, your best shot is to treat this as the lead-in to the next cycle. If you get me the one-page summary early, I can raise it at the start of planning instead of when the budget is already set, and that gives you a much better chance than asking now.\n\nSo bring me the summary in two weeks, and I'll get back to you on the bonus question before the year closes. Does that work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I'll give you a date for each.\n\n**Bonus:** I'll check this week and get back to you by next Friday, 11 December. It may be a \"no room\" or a smaller number than you'd like, but you'll hear it from me straight.\n\n**Your summary:** I need it by Thursday, 17 December. That gives me time to read it properly before the holidays and sit down with you before the year ends.\n\n**Base salary:** That depends on the planning cycle, and I don't have final dates yet. Typically the discussions start in the first quarter, so expect an answer then, not now. Once I have the timeline, I'll tell you. If your summary is strong, I'll put it forward at the start of that process.\n\nPlease don't take this to mean S$5,300 is on the table. It depends on what the evidence supports. But you'll know where things stand at each step.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. Just to be clear, \"wait to hear from me\" covers the bonus answer on the 11th. The summary is on your side, and it's due on the 17th. Don't let it slip, because it's the part that moves your case forward.\n\nThanks for raising this properly and for the work on the close. Keep that standard up, and let's talk again soon.",
+   "read": []
+  }
+ ]
+}

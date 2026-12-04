@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "f695b7f2-997c-4ab3-81af-36b55ad1b316",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2176,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising this directly, and I'm glad you did. I know your raises have been around 2% a year, which hasn't kept pace with the value you've been bringing, so I take this seriously.\n\nA 15% jump is a big ask, and it's above what I can usually approve in a single cycle. That doesn't mean no. It means I need a strong case to take to HR and finance. Can you walk me through why you think S$5,300 is the right number?\n\nI'd like to hear:\n\n1. **Your impact over the past year.** What have you delivered that went beyond your role, whether projects, savings, revenue influence, or people you've helped develop?\n2. **Any change in scope.** Are you doing work that's closer to a senior analyst's than what you were hired for?\n3. **Market benchmarks.** If you've looked at what analysts with your experience earn in Singapore, I'd like to see it.\n\nIf you can put that in a short note, even a page, I'll push for it. I can't promise 15% in one go. If the full amount isn't possible, we could look at a smaller increase now plus a clear path to a promotion or a mid-year review. But let's first see how strong your case is. What would you like to start with?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a solid case, and it's more concrete than I expected.\n\nCutting the close from eight days to five is a real result. It speeds up reporting for the whole team and for the people who rely on our numbers. Taking over vendor reporting is also extra scope, not just doing the same job better. And if two guides put your role at S$5,200 to S$5,600, then S$5,300 is well within market, not a stretch. The real problem is that your pay has drifted below market because the raises have been small.\n\nBefore I take it upstairs, I need a few things from you:\n\n1. **Numbers on the close.** Can you quantify what the three days saved mean, such as hours freed up, fewer errors, or earlier visibility for stakeholders? Finance responds to that.\n2. **The guides themselves.** Send me the names and the relevant pages so I can attach them. Two sources make it more credible.\n3. **Vendor reporting.** Who did it before you, and how much time does it take? That helps me argue it's a scope change, not a favor.\n\nOnce I have those, I'll go to HR and make the case for S$5,300. I can't guarantee it. Budgets are tight, and finance may push back on the full amount. But I'll argue for it, and I'd rather lead with a number that's defensible than with a vague request.\n\nOne more thing: if there's a gap between what I can get approved and what you're asking for, would you prefer a partial increase now with a firm review in six months, or to wait and push for the whole amount at once?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "You have a point, and I won't brush it off. Raises of 2% a year while costs kept climbing means your pay has lost ground in real terms. That's a fair frustration, and it's partly on us for not correcting it earlier.\n\nI'd be careful about how you use it, though. If you tell HR \"I earn about what a fresh graduate does,\" the first thing they'll ask is for the figure, and the answer may be debatable. Graduate starting pay varies a lot by field and employer. If it doesn't hold up, it weakens the rest of your case. If you can show it with real numbers, like our own graduate hiring band or a published survey, then it's strong. Otherwise, I'd use it as supporting context and not as your main argument.\n\nI'd lead with the things we've already covered:\n- You've delivered measurable results with the faster close.\n- You've taken on more scope with vendor reporting.\n- The market range for your role is S$5,200 to S$5,600.\n\nThe inflation point then explains why you're below that range now, which makes it a reason for the correction and not a complaint.\n\nI can also check where you sit in our internal band for your grade. If you're near the bottom of it, that's one of the strongest arguments I can take to HR, and I'd want to see it before I go in.\n\nCan you pull together the numbers on the close and the guides by the end of next week?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, so here's where I stand.\n\n**What I can decide or do now:**\n- Support your case fully and put it in writing to HR and my director. That starts today, and you don't need to wait on me.\n- Adjust your role and scope informally, for example formally recognizing vendor reporting as part of your job. That helps your case, and it's in my hands.\n- Set up a review date. I can commit to a mid-year check-in with clear goals, so the conversation doesn't disappear for another twelve months.\n- Give you visibility and stretch work that builds your case for promotion.\n\n**What needs to go upstairs:**\n- Any salary change outside the normal cycle. I don't have discretion to approve an off-cycle increase on my own.\n- Anything above the standard merit range. A 15% increase would need sign-off from HR and finance, and probably my director.\n- A title change or promotion to senior analyst, if we go that route. That usually carries a bigger bump than a merit raise.\n\nI don't know the exact budget headroom or timing for approvals. I don't want to guess and then have to walk it back, so I'll find out and tell you.\n\nRealistically, if the case is strong, my best chance of getting the full amount may be to tie it to a regrade or promotion, not to argue it as a merit raise. Would you be open to that, with the title change and added responsibilities that come with it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's a reasonable structure, and I'd be glad to propose it. Let me be straight about what I can and can't promise.\n\n**What I'd push for:**\n- A partial increase now, effective from the next payroll cycle if possible.\n- A documented plan for the remainder, with a review date, say six months out.\n- Both put in writing, either in a letter from HR or an email from me that HR confirms.\n\n**Where it gets tricky:**\nHR and finance often won't commit to a future salary figure, because next cycle's budget isn't set yet. So a promise like \"you'll get the rest in June\" may not be approved as worded. What I can realistically get is a written commitment to a formal review on a set date, with agreed criteria and my recommendation that the gap be closed if you meet them. That's weaker than a guarantee, but it's on the record and hard to ignore.\n\nI'd also like to give you an honest read on the odds. If the full S$5,300 is unlikely this cycle, a first step to around S$4,900 to S$5,000 is probably more achievable than something smaller. I'd rather not agree to a token amount that makes the later gap look small.\n\nHere's what I'll do: once you've sent me the numbers and the guides, I'll raise both options with HR, the full amount first and the staged version as the fallback. I'll tell you what I hear back, even if it's not what you want.\n\nDo you have a minimum you'd accept for the first step?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, please send it today. That makes it easy for me to move quickly.\n\n**What I can commit to:**\n- I'll forward it to my director and HR by tomorrow, Friday 4 December, with my recommendation attached.\n- I'll check in with HR by Friday 11 December, so it doesn't sit in an inbox.\n- You and I will sit down on Friday 18 December, and I'll tell you where things stand, even if I don't have a final answer yet.\n\n**What I can't commit to:**\nThe final decision isn't mine, and year-end is a slow period, with people on leave and budgets for next year being finalized. I'd rather ask for a decision by the end of December, in time to take effect from January payroll, than promise you a date I don't control. If HR says it can't be done until the new budget is confirmed, I'll tell you that on the 18th and we'll agree a firm date for the answer then.\n\nIf you'd like, make the one-pager cover three things: your results, the market range with sources, and the two options, the full S$5,300 or a staged increase with a dated review. That gives my director a clear choice.\n\nDoes the 18th work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. One small adjustment: I said I'd forward it to my director and HR tomorrow, so if the summary reaches me on Friday, I'll send it on Monday 7 December instead. The check-in with HR on the 11th and our meeting on the 18th stay the same.\n\nIf you can get it to me earlier on Friday, I'll try to send it the same day, but I won't promise that.\n\nThanks for coming in with real numbers and a clear ask. It made this much easier to take forward. I'll see you on the 18th, and if anything changes before then, I'll let you know right away.",
+   "read": []
+  }
+ ]
+}

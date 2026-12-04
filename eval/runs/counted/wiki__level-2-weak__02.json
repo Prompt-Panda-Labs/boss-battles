@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "6c97ae7c-cb23-44c1-b9b2-ba50b36eb98f",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6419,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and sit down. What's on your mind about your pay?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/objections/no-budget-right-now.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I appreciate you raising it with me. Three years is a good run, and your work has been solid. Can you tell me what you're basing this on? Do you have a figure in mind, and what's making you feel it's the right time now?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand why that stings, and I'm not brushing it off. But what a friend earns at another company doesn't tell me much about your role here, and I can't take that to HQ as a reason. Your increment comes through in the March cycle like everyone else's, and the budget for this year is mostly locked. Is there anything beyond the comparison you'd like me to know about?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I'm sorry it feels that way, and I do want you to feel fairly paid. But \"it's not fair\" on its own isn't something I can take upstairs, and I can't change your pay on that alone. If you want me to push for something, I'd need to know what you're asking for and what it's based on. Otherwise you'll just get the standard increment in March.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being open about it. It took some courage to raise it, and I'd rather hear it from you than have you sit on it. If you want to come back with a specific number and what's behind it, my door is open. Until then, we'll see where your increment lands in March.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Right now, not much, and I'd rather be straight with you than promise something I can't deliver. The budget for this year is mostly set, and I don't have a case in front of me to argue for an exception. What I can do is make sure your March increment gets a proper look. If you bring me a figure, what you've taken on since your last raise, and what the market pays for your role, I can take that to HQ. Then I'd be arguing from facts instead of a feeling.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. Thanks for coming to me. Let me know if you want to set up a time to go through it properly.",
+   "read": []
+  }
+ ]
+}

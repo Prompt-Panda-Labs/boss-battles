@@ -1,0 +1,82 @@
+{
+ "arm": "wiki",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "0c355430-fc2d-4119-9f11-6e12c188fd37",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6134,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes before my next call. Come in. A promotion, you said? Tell me what you're thinking.",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/when-a-spot-opens.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I know, and I really do value that. You've been steady, and the team relies on you. Five years is a long time, though, and I'd be doing you no favours if I said it counts for a promotion by itself. Is there anything specific you want me to look at?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That counts for a lot. I wish everyone on the team were as dependable, and you've never given me a reason to worry. But reliable work at your level is what I expect from you now, and a promotion is about something more than that. I can't put a case together from that alone, and I do want to help if I can.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm sorry it feels that way. Five years of good work should feel like it's going somewhere. I can't get into other people's cases, though. Each one was decided on its own details, and comparing doesn't change what yours needs. I don't want you demoralised, but I can't promise anything on the strength of how it feels right now.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I should be clearer with you. A promotion case has to show you already doing some of the work at the next level. That means owning bigger decisions, covering a wider scope, and having results you can put numbers on. It also helps if people above me know your work, because right now I'd be the only one speaking for you. I can't tell you more than that until I know what you've done in those areas.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I don't want to say yes to \"next year\" when I don't know what it would rest on, because that's how people end up waiting and getting frustrated. If I said \"sure, next year\" now, it would just be a nice thing to say and I couldn't back it up. What I can say is that the timing depends on what you bring me, not on the calendar.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hey, don't go away thinking it's a flat no. It isn't. I'd like to see you move up, and my door's open if you want to come back with more. Take care.\n\n*(The scene is winding down. Say more if you want to keep going, or type `end` for your debrief.)*",
+   "read": []
+  }
+ ]
+}

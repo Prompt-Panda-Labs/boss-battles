@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "309635cf-813f-480a-8631-f0540fb814de",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6518,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and sit down.\n\nWhat's on your mind about your pay? I should say now that I don't have much room on salary at the moment, but I'm happy to hear you out. What are you asking for?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/objections/wait-for-the-annual-review.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "Three years is a good stretch, and I know your work has been steady. But \"should be earning more\" is hard for me to take upstairs. What number do you have in mind, and what is it based on?\n\nI'll be straight with you. Raises on this team mostly go through the March cycle, and HQ has been tight on the budget. If I'm going to push for something, I need more to work with than a feeling.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I know that's not a nice thing to notice. But new grads are hired at the going market rate, and your pay moves with the yearly increment. That's how it works for everyone here, and I can't justify a raise because someone else earns something similar.\n\nWhat have you taken on in the last three years that goes beyond the job you were hired to do? And what number are you asking for?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand it feels that way, and I'm not dismissing it. But \"not fair\" isn't something I can take to HQ or HR. They'll ask for an amount, evidence, and what's changed in your role since your last raise, and right now I can't answer any of those.\n\nI'd like to help, so tell me what you've delivered or taken on, and what number you have in mind. Without that, the answer for now is the March increment.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it. I'd rather you ask me than sit on it. The door's open, so if you want to come back with specifics, I'll make time before the March cycle closes.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "As things stand, not much. I can't take \"I've been here three years\" and \"a new grad earns about the same\" to HQ and expect a yes. If I tried, I'd be spending credit on a request I know would be turned down.\n\nWhat I can do is look at this properly before the March cycle if you bring me something to work with: a number, what you're doing now that you weren't three years ago, and what the role pays elsewhere. Shall I put 30 minutes in the diary for January?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. I'll hold that slot in January, so send me what you have before then. Thanks for coming to me directly.",
+   "read": []
+  }
+ ]
+}

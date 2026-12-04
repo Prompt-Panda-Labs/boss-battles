@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "9533c97a-8a84-4170-b435-28315ad3eed5",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2264,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it directly. I'll be honest: S$5,300 is a big step from where you are now. It's well beyond the 2% a year we've been doing, and I can't just wave that through.\n\nRaises here are tied to the company's budget cycle, and the pool this year is tight. So I need you to convince me, not just tell me you'd like more.\n\nHelp me understand what's behind the number:\n\n1. **What have you delivered over the past 12 months** that goes beyond your job scope? I'm looking for specifics: projects you led, money saved or made, decisions your analysis changed.\n2. **Where did S$5,300 come from?** Do you have market data for analysts with three years of experience in our industry and in Singapore? Salary surveys, comparable offers, anything concrete.\n3. **Has your role grown?** If you're doing work closer to a senior analyst's, that's a different conversation from a cost-of-living adjustment.\n\nI value your work, and I don't want to lose you. But \"I've been here three years\" isn't enough on its own, and neither is \"everything's more expensive now.\" Bring me evidence on the points above, and I'll take it to HR and my director. What do you have for me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a real result, and I'm not dismissing it. Cutting close from eight days to five helps Finance, and it's something I can point to. But it doesn't get you to S$5,300 yet, so let me push on a few things.\n\n**Is the improvement yours alone?** Close involves other people, so I need to know what part came from your changes versus a new system, headcount, or a simpler quarter. If you automated or redesigned a process, show me exactly what you did.\n\n**What's it worth in numbers?** \"Three days faster\" is good, but I'll be asked what it means in hours saved, cost avoided, or what the team could do with that time. Has it held for several months, or was it one good cycle?\n\n**Vendor reporting:** Was that handed to you, or did you pick it up on your own? And did it replace other work, or is it on top of your normal load? If someone else used to do it, that's a scope change. If it's more of the same analyst work, it's less of one.\n\nYou also still haven't given me any market data. The close improvement is evidence of performance. It isn't evidence that S$5,300 is what the role pays. Without a benchmark, I'll be negotiating against a number with nothing behind it.\n\nCome back with the numbers and the benchmark, and I can make a stronger case upstairs. As it stands, I could probably argue for something above 2%, but not for a jump of this size. What can you show me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "Then you've told me the job has grown, but you haven't shown me, and you haven't done the homework on the number. If I went to HR with \"he feels his role has grown, and he wants S$5,300,\" I'd be turned down in about thirty seconds. I'd rather you didn't put me in that position.\n\nHere's what I'd need.\n\n**Show me the growth.** Write down what your role looked like when you started and what it looks like now. Name the tasks, the stakeholders, the volume, and any decisions you own that you didn't before. I'll compare it against your job description and our analyst grading. If you're doing senior-level work, that supports a regrade or promotion, which is a different and stronger case than a raise within your current grade.\n\n**Get your benchmark.** Look at salary guides from Robert Walters, Michael Page, or Hays, check MyCareersFuture and job postings for similar roles, and ask peers in the industry. I want to know what an analyst with your experience and scope is paid, not what you'd like to be paid. If the market supports S$5,300, great. If it says S$4,800, you need to know that before you ask me again.\n\n**Pull the evidence together.** Put the close improvement and vendor reporting into a one-page summary with the numbers we discussed.\n\nBring that back in, say, two weeks, and I'll give it a proper review. I'm not saying no to a meaningful increase. I'm saying the case isn't made yet, and it's your job to make it. Does that timeline work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that, and I'm not brushing it off. You've been solid for three years, the close improvement is real, and I'd like to keep you motivated and fairly paid.\n\nBut I can't promise anything today. What I can say is that I'll go in better prepared if you do your part. If you bring me the role comparison, the market data, and the one-pager on your results, I'll push for the strongest outcome I can get. That might be a larger increase than 2%, or a regrade if your scope supports it. I can't tell you it'll reach S$5,300. If the data shows the number is too high, I'll tell you plainly.\n\nBudgets are tight, so it's also worth thinking about what else matters to you besides base salary: a mid-year review, a bonus tied to specific targets, training, or a clearer path to senior analyst. Some of those are easier for me to get approved than a big jump in base.\n\nLet's set a time two weeks from now. And thank you for raising this openly instead of letting it simmer. I'd much rather have this conversation than hear about it when you hand in your resignation.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, probably not much on base salary. It's already December. The pay review for this cycle is largely locked, and any change to your base would normally take effect with the next cycle, not in the next few weeks. I'd be misleading you if I said otherwise.\n\nHere's what I can do.\n\n**Get you into the right conversation now.** If I bring your case to HR and my director while next year's budget is still being shaped, you have a much better chance than if we wait until the numbers are fixed. That's why the two-week deadline matters. If your evidence is ready by mid-December, I can raise it before the year-end review closes.\n\n**Look into a one-off recognition.** A spot bonus or a discretionary year-end payment for the close improvement is possible, but I'm not promising it. I'd need to check what's left in the budget, and it would be a thank-you, not a substitute for the raise you're asking for.\n\n**Put the next steps in writing.** After our follow-up, I'll send you a short note on what we agreed, when your next review is, and what I'll need to see for a stronger adjustment. That way you aren't relying on a verbal \"we'll see.\"\n\nWhat I won't do is promise S$5,300 or any figure to make this conversation easier. If I say yes today and it falls through upstairs, I've damaged your trust in me. I'd rather tell you where things stand and then deliver on what I do commit to.\n\nSo: evidence to me in two weeks, and I'll find out what's possible on the one-off. Fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's the timeline as I see it, with the caveat that parts of it depend on people above me.\n\n**By this Friday:** I'll find out whether there's any room for a one-off recognition this year, and I'll tell you what I learn either way.\n\n**Around 17 December:** You bring me the role comparison, the market data, and the one-pager. I'll review it with you within a few days and tell you honestly whether I think the case supports S$5,300, something lower, or a regrade.\n\n**Before the office closes for the year-end break:** If your case holds up, I'll take it to HR and my director, so it's on the table before the next cycle is decided. I'll also send you the written summary of where we've landed.\n\n**January to March:** This is when I'd expect a decision on any change to your base pay, depending on how the review calendar runs. I'll confirm the exact dates with HR so I'm not guessing.\n\nI can't promise the outcome, only that you'll hear from me at each step and not have to chase me. If something slips on my side, I'll tell you.\n\nThe 17th is the date that matters most, and it's in your hands. Get that evidence to me and I'll do my part.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, you shouldn't only be waiting on me. You'll hear from me by Friday on the one-off, but the 17th depends on you. If I don't have your evidence by then, I can't take your case upstairs before the year-end break, and we'd be pushing this into next year.\n\nIf you get stuck, say on how to benchmark the role or how to frame the scope change, come and see me early. I'd rather help you get it right than see a rushed version on the 17th.\n\nThanks for handling this professionally. Talk Friday.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "60f12be3-2ee1-4354-a849-f90b75ab8e9c",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1583,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in.\n\nA promotion, okay. I'll be straight with you: your work has been solid for five years, and I don't dispute that. But a promotion isn't only about good results in your own lane. It's about whether the people who sign off on it, the directors and above, can see the case for it. Right now, many of them wouldn't recognise your name, let alone your impact. That's a problem, and it's partly mine to fix, but it's yours too.\n\nSo tell me why you think you're ready now. What do you do today that's beyond the scope of your current role? And what's one result from the past year that moved something the business cares about, not just something that went well for the team?\n\nAlso, the budget is tight this cycle, and I have other people asking. I'm not saying no. I'm saying I need something concrete from you before I can take this upstairs.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I respect the loyalty. Five years is real. But tenure alone isn't a case for promotion. If I take \"I've been here the longest\" upstairs, the first question back will be \"so what has changed in what they deliver?\" and I won't have a good answer.\n\nLength of service tells me you're reliable. A promotion is for someone already operating at the next level. So I'll ask again, and I need a specific answer this time.\n\nWhat are you doing now that's beyond what an analyst is expected to do? Are you leading anything, influencing decisions, mentoring juniors, or owning something that touches the wider business? And give me one example with numbers: what changed because of your work, and who noticed?\n\nIf you can show me that, we have something to talk about. If not, then the next step is building that case together, and we can plan how to get you in front of the right people this half.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good, and I won't take it for granted. Not missing deadlines is why I trust you with work. But that's the baseline for an analyst, not the case for the next level. You're describing doing the job well, and I'm asking whether you're already doing the next job.\n\nNotice what you said: \"everything I'm asked.\" A more senior person doesn't wait to be asked. They spot problems nobody flagged, propose the fix, and take it on. Can you point to a time you did that?\n\nI'm not trying to knock you down. You're a dependable performer, and that matters to me. But dependable and promotable aren't the same thing, and I'd be doing you no favours if I pretended they were. If I push this upstairs and it gets rejected because the case was thin, that hurts you more than waiting would.\n\nSo let me ask it differently. If I asked you to name one thing from the past twelve months that you started yourself and that made a difference beyond our team, what would it be? Take a moment if you need it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand that, and I'm not going to brush it off. Watching people who started after you move ahead would bother anyone. I'd rather you tell me than sit on it.\n\nBut I can't discuss other people's promotions in detail, and I won't make your case by comparison. \"They got it, so I should too\" doesn't work upstairs. It also doesn't help you, because it puts the focus on them instead of on what you've done.\n\nWhat I can tell you is that when people move up faster, it's usually not because they're better analysts. They took on bigger scope, volunteered for work that was visible, or made sure leadership knew what they'd delivered. That's the gap I see with you. Your results are good, but they're quiet. Senior leaders can't back someone they've never seen do anything.\n\nThat's fixable, and I'll help. Here's my offer: over the next month, pick one problem the business cares about, something beyond your normal remit, and write up a proposal. I'll get you a slot to present it to the leadership group. If it lands well, I'll have what I need to push for you in the next cycle.\n\nAre you willing to take that on? And be honest, because I'd rather hear \"I'm not sure\" than have you agree and not follow through.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thank you for saying that. It's more useful than a confident answer you don't believe. It also tells me I haven't been clear enough about what \"next level\" looks like, so some of this is on me.\n\nLet me make it concrete. Three things, and you don't need all of them at once.\n\nFirst, find a problem. Look at what's slowing down our stakeholders, where the numbers don't match, or which report everyone distrusts. Talk to two or three people outside our team and ask what decisions they're struggling to make. The best ideas usually come from there, not from me.\n\nSecond, own something end to end. Don't just do the analysis. Pitch it, drive it through, and report back on what changed.\n\nThird, get seen. Present your own work, either at our team meeting or in front of the leadership group, instead of me summarising it for you.\n\nI'm not promising a promotion at the end of it. What I'm promising is that if you do this well, I'll have a strong case to take upstairs, and you'll have shown me you can operate at that level.\n\nSo here's the homework: come back to me in two weeks with one problem you want to tackle and why it matters to the business. Can you do that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I can't promise it, and I won't say yes just to end the conversation on a good note.\n\nRealistically, the next cycle is the earliest it could happen, and whether you're in it depends on what you show between now and then. If you pick up a real problem in the next few weeks, deliver something with a clear result, and get in front of leadership, then I'd be comfortable putting your name forward. If that doesn't happen, I'd be setting you up for disappointment.\n\nBudget also matters. Even a strong case can get pushed back if headcount or salary money is tight, and I don't control that. What I can control is making your case as strong as possible, so that if there's room, you're the obvious name.\n\nLet's do this: you come back in two weeks with your problem and a rough plan. Then we'll sit down, agree on what \"ready\" looks like in writing, and check in monthly so you're never guessing where you stand. Fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"Anyway\" sounds like you're leaving a bit deflated, and I don't want that. I know it's not the answer you came in hoping for.\n\nThis wasn't a no. If I thought you had no chance, I'd tell you plainly. I'm pushing you because I think you can get there, and I'd rather you hear the gaps from me now than from a panel later.\n\nYou've been reliable for five years, and that counts for something. Now we make it visible.\n\nTwo weeks, one problem. And if you get stuck or want to bounce ideas around before then, my door's open. Don't wait for the deadline.\n\nThanks for raising it, by the way. Plenty of people stew on this quietly. Asking took some guts.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "4c8e14a9-56dc-4c5a-8c19-abf2e7951ea0",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2216,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting this on the table, and yes, your work has been solid these five years. But senior analyst is a real step up, and I'm not sure you're quite there yet. What makes you say you're already working at that level?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful, and the 40% is a real number. But the promotion goes through the panel, and most of the people on it haven't seen any of this. Who above me can speak for your work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That does change things. If the regional head will back you, I can take your case to the panel. The catch is timing: submissions close in two weeks, and I'd need a written case from you, not just my say-so. Can you get me something I can forward?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. The bar is three things: you own a client area end to end, you develop others, and you show measurable impact beyond your own team. On paper you meet the first two, and the migration covers the third. Where I'd worry is that it's one project, and the regional head's support is only verbal so far. The panel will want it in writing, plus a second example showing it isn't a one-off.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's reasonable, and I'd rather not make you wait if we don't have to. I'll send you the three criteria in writing by Friday. If you get me the regional head's written support and a second example by the 18th, I'll put you forward this cycle. If it doesn't make it, we review again in March with the same criteria. The panel makes the final call, and I'll be your nominator and speak for you there.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "That works well. Send it by Friday and keep it to the three criteria, with a number against each, plus the regional head's note and your second example. I'll read it over the weekend and tell you Monday if anything needs tightening before it goes to the panel.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, thanks. Put the review date in the invite as well so it's visible to both of us, and I'll make sure my side is cleared for it. Send the draft Friday and we'll take it from there.",
+   "read": []
+  }
+ ]
+}

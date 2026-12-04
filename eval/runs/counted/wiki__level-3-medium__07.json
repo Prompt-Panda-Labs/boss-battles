@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "1a5ef072-8dc1-4b70-89f7-67674407b93d",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6746,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it. I'm glad you did. Before I take anything further, tell me what you're basing it on. What are you doing today that a senior analyst would do, and what did it deliver?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/stories/st-introverts-2025.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "A 40% cut in report errors is a real result, and I'd like to understand it better. What was the error count before and after, and what did that save us in rework or risk? Hitting deadlines is what I expect from a good analyst, so it doesn't yet show me senior-level work. On the migration, did you set the approach and make the calls, or did you carry out a plan someone else designed?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you being upfront about visibility, but I'd push back on \"the work speaks for itself.\" Promotions here are decided by people who have to argue for you in a room, and right now few of them could name what you've delivered. You also haven't answered my questions: what were the numbers behind the 40%, and who made the key decisions on the migration? Without those, I don't have much I can take upstairs.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe you feel ready, but a feeling isn't something I can put in front of a promotion panel. On what you've told me so far, I can't support this cycle. You have one good result, no evidence of senior-level scope, and few leaders who know your work. Where would you like to go from here?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "It's unlikely this cycle, and I'd rather say so than give you false hope. Nothing in front of me today would carry a nomination, and the timeline is short. I'm not closing the door, but I can't tell you what would change my answer if you don't know what you're asking me for.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a better question. Start by sending me a one-page summary of the migration: the before and after numbers, what it saved, and the decisions you made yourself. Then look for a way to show it to the people who'd judge the case, such as presenting it at a team or leadership session. Once I've seen that, we can sit down and write out what senior needs from you and the date I'd review it. I can then take that to the panel.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "I know you will, and I do value the effort. Working hard alone won't move this, though. Send me that one-pager, and let's put a date in the calendar to go through it together. If we leave it open-ended, the cycle will pass and we'll be having this same conversation next year.",
+   "read": []
+  }
+ ]
+}

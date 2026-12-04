@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "1657d613-b52f-46ec-be16-7345eb5f1648",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6442,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and sit down. What's on your mind about your pay?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I appreciate you raising it directly. You've been a steady part of this team. But \"should be earning more\" is a big statement, and I can't take it to anyone as it stands. What are you basing it on? Is it a specific number, something you've seen in the market, or something you've taken on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand that stings, and I'm not dismissing it. But starting salaries follow the market for new hires, while our increments follow a separate budget, so the two don't always line up. What your friend earns at another company doesn't tell me much about your role here. And the annual increment is meant to cover this. What have you taken on in the last three years that goes beyond the job you were hired for?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I know it feels that way, and I'm not saying you're wrong to feel it. But \"it's not fair\" isn't something I can act on. I'd have to take something to HQ, and right now I don't have a number, any market data for your role, or a list of what you've delivered. Even if I wanted to, my hands are fairly tied until the March cycle. If you want me to push for this, give me something concrete to work with.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being understanding. I don't want you to leave feeling brushed off, because bringing this up took some nerve. If you want to come back with something more specific before the March cycle, I'll make time to go through it with you. For now, I'll leave things as they are.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, not much as things stand. I don't have anything to take upstairs, and I'd rather be straight with you than promise something I can't deliver. What I can do is hear a proper case before March. If you tell me what number you have in mind and what you're basing it on, I'll look at it properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. Thanks for coming to me directly. My door's open if you want to pick this up again. Let's talk before the March cycle.",
+   "read": []
+  }
+ ]
+}

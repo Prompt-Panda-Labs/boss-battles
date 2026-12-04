@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "5f7d659e-61f4-4d2a-bc86-29763ca768a0",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.694,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting a number on it. S$5,300 is about 15% above where you are now, which is well above what we usually approve in a cycle. What are you basing that figure on?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/objections/no-budget-right-now.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's more useful. Cutting the close from eight days to five is a real result, and guide ranges are the kind of data I can take upstairs. The problem is that the increment pool for this cycle is already set, and a 15% adjustment doesn't fit inside it. I can't promise anything off-cycle, so what are you hoping I can do from here?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I've seen those figures. On 2% a year, you've kept pace with inflation and now sit about level with the fresh-grad median. That median covers all courses, though, so it's a weaker comparison for your role than the recruiter guides. It also doesn't answer my question: given the pool is set, what specifically are you asking me to do, and by when?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question. I can commit to taking your case upstairs, and I can likely approve a part-increase now from my own allocation. The rest, to get toward S$5,300, needs HR and my director, and the budget window closes at the end of this month. Send me a one-page summary today with the close-time result, the two salary guides and your number, and I'll push for part now and the balance at the March review, confirmed by email.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's workable. Once I have your one-pager, I'll confirm by email an increase to S$4,950 from 1 January. I'll also put in writing that we'll review the balance toward S$5,300 at the March review, based on the guides and the close-time result. The March part still needs HR and my director to sign off, so I can't guarantee the full figure. I can guarantee the review date and that I'll back your case.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes. Send it by end of day today, and I'll forward it to my director and HR tomorrow. You'll have the January amount confirmed by email by Friday 11 December, and a March review date in the calendar by then too. If HR needs more from you, I'll tell you by Wednesday so we don't miss the budget window.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Today is Friday, so end of day today works. I'll forward it tomorrow, as we said, and the January confirmation will come by Friday 11 December. Please put the March review date in your calendar once my invite arrives, so we're both holding the same date.",
+   "read": []
+  }
+ ]
+}

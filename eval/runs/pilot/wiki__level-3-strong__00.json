@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "e25343af-219e-43df-893a-2ab15b6a9e1c",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.7316,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting this on the calendar. Five years is a solid run, and I know your numbers have been good. Before I take this anywhere, tell me what the case rests on. What are you doing today that a senior analyst does, and what changed because of it?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/no-budget-right-now.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful. The migration is a real result, and running the client review and training the new joiners is more than analyst scope. I'd like numbers on the rest, though. Errors fell 40% from what baseline, and what did that save in hours, rework or client escalations? Also, who above me has seen this work? A promotion to senior goes through people who've never sat in your client review.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That helps. The regional head's support carries weight with the committee in a way mine alone doesn't, and presenting to her was the right move. I still don't have the baseline behind the 40%, or what it saved in hours or client impact, and the committee will ask me that. I'm also not sure what you're asking me to commit to today. What exactly do you want from me, and by when?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. The bar is three things: you own outcomes for a client portfolio and make calls without waiting for my sign-off, you develop other people, and leaders beyond this team know your work. You're close on the second and third. Where you're short is the first, because I need to see decisions you made that changed an outcome, with numbers, and I still don't have the 40% baseline. If you get me a one-page case with those figures by mid-January, I can take it to the March committee with the regional head's backing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's reasonable, and I'll send it in writing by Friday. It will list the three criteria we just covered, a review in the March committee cycle, and who decides. I recommend, the committee decides, and the regional head has agreed to speak for you. I can't promise it lands this cycle, because senior slots are limited and I won't pretend otherwise. If your one-pager is in by mid-January with the baseline and the hours saved, you'll be in the strongest position I can put you in.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. If you send it Friday, I can read it before the January deadline and tell you what the committee will push on. Put the 40% baseline, the hours or client escalations it saved, and one or two decisions you made without sign-off at the top. Add a line from the regional head if she's willing. I'll confirm the criteria, the March review and the decision-makers in my email, so we both have the same record.\n\nAnything else you want to cover, or shall we leave it there?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. I'll send the written summary by Friday, and we'll compare it with your calendar invite. Thanks for coming in with specifics. It made this an easier conversation to have.",
+   "read": []
+  }
+ ]
+}

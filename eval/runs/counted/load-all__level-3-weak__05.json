@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "7cd84674-9c7d-4412-bd85-176783ec7959",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1749,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got about ten minutes before my next call. Promotion to which role, exactly, and what makes you feel now is the time?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Five years is a solid run, and I do appreciate that you've stayed. But tenure alone isn't how we decide promotions here. Is there anything specific you'd like me to look at?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good, and I'm glad I can count on you. But delivering what's asked on time is what we expect at your grade, so it doesn't yet tell me you're operating at the next level. Is there anything else you'd like to raise?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I don't want you feeling demoralised. But I can't really compare you with other people's cases, since each one was decided on what that person showed at the time. If you want to talk about your own case, I'm listening.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I don't want to leave you guessing. Promotion to senior is about working beyond your own tasks: wider scope, decisions that affect other teams, and leadership seeing that impact. If you want, tell me which of those you think you've already been doing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I can't promise a year, because it depends on what the case looks like when it goes up, not on the calendar. Right now I don't have much to take to the senior leaders on your behalf. If you can tell me what you've done beyond your own tasks, with the impact, we can work out whether next cycle is realistic.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Don't be discouraged, and I'm not saying no for good. Have a think about what you've done beyond your own tasks, and come back to me with a few examples. I'm happy to look at them properly with you.",
+   "read": []
+  }
+ ]
+}

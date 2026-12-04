@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "db1715d7-d16d-4324-a5bb-1845ae643e05",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2372,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, I appreciate you raising it, and five years of solid results counts for something. But let me be straight with you: good results aren't the bar for senior analyst. The bar is whether you're already operating at that level, and whether people beyond this team can see it. Right now, if I took your name into the calibration room, I'd be the only one speaking for you, and that's a weak position.\n\nSo tell me why you're ready *now*, not just why you've been reliable. Give me specifics:\n\n1. **Scope.** What have you done in the last 12 months that went beyond your assigned work? Did you own something ambiguous, or mostly execute well-defined tasks?\n2. **Impact.** What decisions changed because of your analysis? Numbers, if you have them: dollars saved, revenue influenced, time cut.\n3. **Influence.** Who have you led or mentored? Who outside this team would vouch for you?\n\nAnd I'll be blunt about the visibility problem. That's partly on you, but it's also something I should have helped with, so I'll own my share. Still, \"leaders don't know my work\" is a reason you might not get promoted, not a reason you should be. Promotions at this level need sponsors, and right now you don't have any.\n\nWhat's your strongest example? Walk me through it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a better answer, and I'll give you credit for it. But let me push on each one, because that's exactly what I'll get asked.\n\n**Weekly client review.** Running it is good, but who asked you to? Did I hand it to you, or did you pick it up because it needed doing? And do the clients see you as the lead, or as the person who prepares the deck while someone more senior fronts it? Those are very different things.\n\n**Training the two joiners.** Useful, but it's an informal responsibility. Are they ramping well? Can I point to something concrete, like how fast they became productive or feedback from them? \"I trained them\" is an activity, not an outcome.\n\n**The migration.** This is your strongest card, so I need more. A 40% drop in report errors sounds good, but 40% of what baseline? Over what period? Did you *lead* it, meaning you set the scope, managed stakeholders, and made the calls, or did you do most of the hands-on work under a plan someone else shaped? And what did it mean for the business? Fewer errors is a metric. Did it save rework hours, prevent a client escalation, change a decision?\n\nThere's also the part you didn't mention: \"doing much of the senior role\" isn't the same as doing it *independently and consistently*. Where have you needed my help or a correction this year? If I can name a recent time you got something wrong or needed rescuing, the panel will find it too.\n\nSo give me the migration in detail. What was the baseline, what did you personally decide, and what was the business result?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, that changes things. A regional head offering to back you is the thing I said was missing, and you went and got it yourself. That's exactly the senior behavior I was looking for, so I'm not going to pretend it doesn't move me.\n\nBut I'm not at \"yes\" yet, for two reasons.\n\nFirst, \"offered to support\" is soft. I need to know what that means in practice. Will she say so in calibration, or just be positive if someone asks her in the corridor? I'd like to speak to her directly, so let me do that this week. If she'll put specifics behind it, like what she saw in the migration and why it mattered to her, that's worth far more than a general endorsement.\n\nSecond, you still haven't answered what I asked earlier. What was the baseline on the error rate, and what did the migration mean for the business? A regional head being impressed is good, but I'll need the numbers in my own hands when someone challenges the case. Send me a one-page summary by Friday: the problem, what you personally decided and drove, the before and after, and the business impact. Add a line on the client review and the two joiners' progress too.\n\nHere's where I land. If her support is real and your summary holds up, I'll take your case forward this cycle and argue for it. I can't promise the outcome, since it's a panel decision and budget matters, but you'll have a credible case and my backing. If the summary is thin, we'll talk about what's missing and set a clear target for the next cycle.\n\nCan you get that to me by Friday?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. Here's the bar as I'd put it to the panel.\n\n**The bar for senior analyst**\n\n1. **Independent ownership.** You take an ambiguous problem, define it, and deliver without me shaping the approach along the way.\n2. **Business impact.** Your work changes decisions or outcomes, and you can say how in numbers.\n3. **Judgment.** You know when to escalate, when to push back on a request, and when the question being asked isn't the real question.\n4. **Multiplier effect.** The people and processes around you get better because of you.\n5. **Visibility.** People outside the team can say what you're good at without me prompting them.\n\n**Where you're short, in my honest view**\n\n- **Judgment under pressure is the one I can't yet vouch for fully.** You deliver well on defined work. What I haven't seen enough of is you taking a messy situation, like a client disagreeing with your numbers or a stakeholder pushing for a conclusion the data doesn't support, and handling it without me. The client review is where I'd expect to see that, and I want to be sure you're leading it rather than presenting it.\n- **You describe activity better than impact.** Even today, your examples came as \"I ran, I trained, I led.\" The migration is the exception, and even there I'm still missing the business consequence. A senior analyst leads with the so-what. That's a habit gap, and a fixable one, but the panel will notice it.\n- **Multiplier effect is early.** Training two joiners is a start. I'd want to see them performing, and ideally something that outlasts you, like a documented process or a template the team now uses.\n- **Visibility is improving but one data point.** One presentation to the regional head is a good move. Panels like to see a pattern, not a single event.\n\n**What isn't a gap:** technical quality and reliability. Those are solid, and five years of consistent results is why I'm willing to take this seriously.\n\nSo the Friday summary matters more than you might think. If it shows you thinking in terms of impact and judgment, it closes the biggest gaps on paper. If you can also point to one moment this year where you handled a difficult stakeholder situation on your own, bring that too.\n\nDoes that match how you see it, or do you disagree with any of it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, and I'd rather do that than leave it vague. Two things first.\n\nI haven't said no for this cycle. That depends on the Friday summary and my conversation with the regional head, so we'll decide which track you're on after I've seen both. But writing the fallback down now is sensible, and it keeps me honest too.\n\n**What I'll commit to in writing**\n\n1. **Criteria.** The five areas I laid out, with a concrete evidence expectation for each. For example, on judgment: at least two documented cases of you handling a difficult stakeholder situation independently. On multiplier effect: the joiners' ramp-up results plus one process or template the team now uses. On impact: business outcomes quantified, not just activity.\n2. **Review date.** A checkpoint at the end of Q1, with a mid-point conversation in about six weeks so you're not guessing where you stand. I'll give you feedback against the criteria at each, not general impressions.\n3. **Decision-maker.** Here I have to be careful about what I can promise. I recommend and argue your case, but the final call sits with the panel, and my director signs off on the outcome. So I can commit to a recommendation from me by a set date, not to the promotion itself. What I won't do is move the goalposts: if you meet the written criteria and I don't back you, I owe you a specific explanation in writing.\n\n**What I need from you**\n\nYour own view on the criteria. If you think something on my list is unfair or missing, say so now, before we sign off on it, not at review time.\n\nI'll draft the document after I see your Friday summary, so it reflects where you actually stand rather than where we're guessing. Does that work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Friday works, and one page is the right discipline. If it doesn't fit on a page, it won't survive the room.\n\nA few things to get right:\n\n- **Lead with impact, not activity.** Open with the migration: baseline, result, and what it meant for the business. The client review and the joiners come after, as supporting evidence.\n- **Be specific about what you personally decided and drove.** If the panel can't tell your contribution from the team's, they'll discount it.\n- **Include the regional head's support, but don't paraphrase it.** If she's willing, ask her to send me two or three lines herself. I'll also still call her this week. Her words carry more weight coming from her than from you.\n- **Name one gap and how you're closing it.** I know it feels counterintuitive in a promotion case, but a candid line on judgment or visibility makes the rest more believable. A page with no weaknesses reads as a page with no self-awareness.\n- **Keep it factual.** No adjectives doing the work of evidence. \"Reduced report errors 40% from X to Y over Z months\" beats \"drove transformative improvement.\"\n\nOne caution: I'll take it forward, but I'll also edit it and add my own view, including where I think you're still developing. You'll see what I submit, so there are no surprises.\n\nSend it to me Friday morning if you can. That gives me time to read it before I speak to her and before I draft the criteria document. We'll go from there.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Put the six-week check-in in as well as the Q1 review, so neither one slips.\n\nI'll say this plainly: you made this a much better conversation than it would have been if you'd only said you'd been doing the work. You came with examples, you went and got the regional head's support, and you asked for the bar in writing instead of just a yes or no. That's the kind of thing I'd want from a senior analyst.\n\nI can't promise the outcome, but you'll have my honest backing and a clear path either way. Send me the draft Friday and I'll get back to you early next week.",
+   "read": []
+  }
+ ]
+}

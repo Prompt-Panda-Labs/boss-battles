@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "e46033b7-63ee-4af6-b05b-53496d8028f7",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6673,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and shut the door. What's on your mind? A promotion, you said?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/when-a-spot-opens.md",
+    "wiki/stories/st-introverts-2025.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, five years is a long time, and I do value that you've stayed. Your work has been solid. But a promotion isn't really about how long someone has been here, so I'm not sure that on its own gives me much to take upstairs. Is there anything more specific you wanted to raise?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's true. You're reliable, and I never have to chase you. That's worth a lot to a team, and I don't want to take it for granted.\n\nBut \"does everything asked, on time\" describes doing the current job well. Promotion decisions are mostly about whether someone is already doing more than that. So where have you gone beyond what's asked?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can hear that it's frustrating, and I'm sorry it feels that way. I don't want you to feel overlooked.\n\nI can't really get into other people's cases, though. Each promotion was decided on what that person was doing at the time, and comparing against them doesn't help your case. It doesn't change what I'd have to put in front of the people who decide. Do you want to talk about what you've done that goes beyond your current role?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I'd rather answer it than leave you guessing. At the next level, people own bigger problems and make decisions without being told. They also have their work known beyond this team. Right now I couldn't point the senior leaders to a piece of your work that shows that, and honestly most of them wouldn't recognise your name.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I don't want to say \"maybe next year\" and leave it there. A vague maybe isn't fair to you, because nothing would be any clearer in twelve months. I can't promise a year or an outcome. Right now I don't have a case to take to anyone, and a date without a bar behind it would only set you up for disappointment.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay. I'm sorry I couldn't give you a better answer today. I do want you to progress here, and the door is open if you want to talk it through again. Take care.",
+   "read": []
+  }
+ ]
+}

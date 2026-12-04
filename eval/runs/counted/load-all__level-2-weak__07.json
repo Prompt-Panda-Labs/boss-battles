@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "a972fab4-13d0-4056-819f-aba9ddfe994c",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1812,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I have about ten minutes before my next call. Come in and sit down. What's on your mind about your pay?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I do appreciate the work you've put in these three years. But \"should be earning more\" is a bit broad for me to act on. How much more are you thinking of, and what are you basing it on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand that stings, and I won't pretend it doesn't. But what a fresh grad gets paid at another company isn't really a basis for me to change your pay, because starting salaries follow the market and your increments follow your performance and the company's budget. If you want me to look at your pay, I'd need to see what you've taken on since your last raise, and a number you have in mind.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I do take that seriously, and I'd rather you tell me than sit on it. But \"not fair\" on its own doesn't give me anything I can take to HR, and right now I can't tell what you're asking for. If you can come back with a specific figure, and what you've delivered or taken on since your last raise, I'm happy to look at it properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for hearing me out, and I'm glad you raised it instead of letting it fester. Think about what you want to ask for and what you've delivered, and send me a short note or book another slot. I'd rather settle this properly than leave it hanging.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not today, honestly. Without a number or anything concrete to show, I have nothing to take upstairs, and I don't want to promise something I can't deliver. What I can do is go through your case with you once you've put it together, tell you straight whether I think it holds up, and push it to HR if it does. Timing matters too, because salary budgets get locked at certain points in the year, so the sooner you come back with it, the better.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Anytime. Send me something by the end of next week and we'll find another slot, so we're not leaving this open-ended. And I'm glad you came to talk to me.",
+   "read": []
+  }
+ ]
+}

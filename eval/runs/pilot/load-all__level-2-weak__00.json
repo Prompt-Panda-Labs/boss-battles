@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "959eb877-e9b0-4788-91d2-b1e440964c2f",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1863,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I have about ten minutes before my next call. Pay is a fair thing to raise, so go ahead. What did you want to discuss, and what are you basing it on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and three years is a decent stretch. But \"should be earning more\" doesn't give me much to work with. How much more are you thinking, and what is that based on, the market, what you've taken on, or something else?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair thing to notice, but I can't really act on one friend's pay. Different fields and companies pay very differently, and a fresh grad's starting salary is set by what the market is paying now. If you want me to take this to HR or upstairs, I need something stronger. What do you have on market rates for your role, and what have you taken on since your last raise?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand it feels that way, and I'm not dismissing it. But \"not fair\" on its own isn't something I can take to HR or my boss, because they'll ask me for a number and the reasons behind it. If you want to pursue this, come back with a specific figure, what comparable roles are paying, and what you've delivered since your last raise. Then I can give you a proper answer, and I'd be glad to look at it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it, and I'd rather you bring it to me than sit on it. Put together a proper case, say a one-page summary with your number, the market data and your contributions, and send it over. Then we can find a time to go through it properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, not on a raise right now, because I don't have a case I can put in front of anyone. What I can do is make time for this properly. If you send me that one-pager by next week, I'll go through it with you and tell you straight what I think I can take upstairs, and I'll check when the next pay review window is so we're working to a date.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "No problem, and thanks for coming to me directly. Send the one-pager when it's ready and I'll make time for it. Take care.",
+   "read": []
+  }
+ ]
+}

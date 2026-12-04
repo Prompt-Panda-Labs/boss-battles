@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "d63c81a2-0aec-41cf-9414-84d0e2fd1499",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2548,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it directly. S$5,300 is a big step from where you are now, so I'll need to understand it. What's that figure based on, and what have you taken on since your last raise?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful, and a five-day close is a real improvement. The difficulty is that my salary budget for this year was fixed back in the planning cycle, and out-of-cycle adjustments are hard to get through HR. I can't promise anything above the usual increment right now, so how would you like to handle that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I take the point, and it's a fair one: fresh grads are starting around S$4,500 this year, so your pay has barely moved against entry level. But entry pay follows the market for a new hire, and that's a different question from what a three-year analyst is worth. Your vendor reporting and the shorter close make the stronger case. You haven't answered my question yet, though: if I can't move the full amount this cycle, what would you want me to take upstairs?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good question. I can sign off on a smaller adjustment within my own band, and I can commit to a dated review with criteria in writing. Anything near S$5,300 needs HR and my director, and they'll want the two salary guides and the close numbers on one page. Send me that summary and I'll take it up, but tell me what you'd want locked in now versus at the March review.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I can work with that. Send me the one-page summary this week with the guides, the close numbers and your proposed split, say half of the gap now and the rest at the March review. I'll take it to HR and my director and get the March amount and criteria confirmed in writing. I can't promise the exact figure until they sign off, but I'll back it and give you a decision date within two weeks.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, send it today. Let's say I'll take it to my director and HR by Friday and give you their answer by 18 December, in writing. If they need more from you, I'll tell you by Wednesday so there's time to respond. If the full amount isn't confirmed by then, we still lock in the part-now increase and the March review criteria, so you don't leave empty-handed.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks, but \"by Friday\" is too late for me. I'm taking it up on Friday, so I'll need it by end of today, or first thing tomorrow at the latest. Please also put 18 December in the calendar as the decision date. I'll confirm the March criteria in writing at the same time.",
+   "read": []
+  }
+ ]
+}

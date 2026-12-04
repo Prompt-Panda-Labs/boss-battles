@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "2669d173-47e4-4e4c-a8e6-ce96fe3b0184",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1869,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got about ten minutes before my next call. Pay, okay. What's on your mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I do appreciate the work you've put in these three years. But \"should be earning more\" is a bit broad for me to work with. What are you basing that on, and what kind of increase do you have in mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand why that stings, but I can't really take one friend's pay at another company upstairs. Starting salaries get set against the market each year, and that's a different thing from how we review someone who's been here three years. What have you taken on or delivered since your last increment that you'd want me to look at?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I don't doubt that it feels unfair, and I'm not brushing that off. But \"not fair\" alone isn't something I can act on, and I'd be doing you no favours by promising anything on that basis. Also, to be upfront, increments are tight this year and the budget is set well before I can move anything. If you want me to go to bat for you, I need something concrete: a number, and what you've delivered that supports it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing it up, I'd rather you raise it than sit on it. If you want to pick this up again, put together what you've delivered and what you think is a fair figure, and send me a few lines before we meet. Then I'll have something to work with.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Right now, no, not without something solid behind it, and I won't promise what I can't deliver. What I can do is read your case properly if you send it over, and if it holds up, take it to my boss before the budget locks in March. That's only worth doing if you give me the numbers and the results to point to.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "No problem, I'm glad you came to me. Send me something when you're ready, and I'll make time to look at it.",
+   "read": []
+  }
+ ]
+}

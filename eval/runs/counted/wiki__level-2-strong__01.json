@@ -1,0 +1,82 @@
+{
+ "arm": "wiki",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "311b2627-daeb-41d4-9817-4dca7623a79f",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6336,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in, and I'm glad you raised it directly. Fifteen percent is a big step, and it's well above what we normally do in a cycle. What's the S$5,300 based on? Tell me what you're comparing it to and what has changed in your role since your last raise.",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/wait-for-the-annual-review.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the kind of detail I can work with. The close going from eight days to five is a real result, and I'd want to see it in writing. Recruiter guides are a range, though, so I'd want to know where you sit in it and why. Our increment budget this cycle is around 3%, so 15% would have to go well beyond that. How would you justify the gap?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I'll give you that. The latest fresh-grad median is about S$4,500, and after inflation two percent a year leaves you roughly level with it. That's a median across all courses, though, and it shows your raises have lagged. It doesn't show you're worth 15% more. Even if I agree with you, this cycle's budget is mostly set, so I'd have to take a case to finance. What would you want me to take upstairs?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I can decide a part of it myself. I can approve an adjustment of about S$350 a month from January, and I'll confirm it in writing once I have your numbers. The rest, to get you towards S$5,300, needs finance and HR, and their window closes in March. I'll put that to them as a recommendation, and I'd want a decision, or at least a dated review with clear criteria, in writing before then. Send me a one-page summary by Friday with the close-time result, the two salary guides and the fresh-grad comparison. I'll forward it with my support.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's what I'm proposing. The first part takes effect in January, and I'll confirm the amount and date by email once I have your one-pager. I'll also put in writing a review at the March cycle, with S$5,300 as the target. I can't promise finance will approve the full amount, but I'll make the case for it. The criteria will be keeping the close at five days and the vendor reporting on track. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes. Send it today and I'll forward it to my boss and HR by Monday. Then let's say a decision by 15 March, which is before the budget window closes. If I haven't heard from finance by 1 March, I'll tell you where it stands. The January adjustment doesn't depend on that answer. I'll confirm the amount and date by email this week, along with the March review date and the criteria we discussed.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Friday works, and I'll keep my forwarding date as Monday. Thanks for putting the case together so clearly. I'll send the email confirming January and the March review this week.",
+   "read": []
+  }
+ ]
+}

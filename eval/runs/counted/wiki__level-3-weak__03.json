@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "6d0ddd7e-a059-45d4-868b-1cf3de4700f5",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6644,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and sit down. A promotion, you said? You've done solid work on the team these five years, so I'm listening. What's on your mind?",
+   "read": [
+    "wiki/index.md",
+    "references/boss-types.md",
+    "references/levels.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/when-a-spot-opens.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, five years is a long time, and I appreciate the loyalty. But years alone don't decide a promotion. We promote people who are already doing the next level's work. What makes you think you're ready for the step up?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good, and I do value it. But doing what's asked and hitting deadlines is what I expect from a solid analyst at your grade. It doesn't show me you're working above it. Honestly, I'm not sure a promotion is the right conversation yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm sorry it's been demoralizing. I can't compare your situation with theirs in this conversation, though, and each promotion has its own circumstances. It wouldn't be fair to you if I made a promise because you're frustrated. I'd rather we talk about your own case.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I should have been clearer. At the next level I'd want to see you owning problems, not just finishing tasks, and making decisions that shape what the team does. I'd also want results that I can put numbers on, and senior people who know your work well enough to speak up for you. Right now I can't say that's true for you. If you want to be considered, show me where you already do some of that.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I can't promise it, because it depends on what I see from you between now and then, and on what the business has room for. I don't want to give you a vague \"next year\" that leaves us both guessing. If you want to be considered, tell me what you'd take on and how we'd know it's working.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hey, don't leave it on that note. I'm not brushing you off, and I do want to help you get there. Think about what you'd want to take on, then come back to me with it, and we'll look at it properly. My door's open.",
+   "read": []
+  }
+ ]
+}

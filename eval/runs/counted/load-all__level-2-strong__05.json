@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "00f8881b-4136-4298-9286-c5de7584ef54",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.257,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being upfront about the number. 15% is a big step, though, so I need to understand what it's based on. Is it market data for your role, or what you've taken on since your last increment?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's more like what I needed, and cutting the close from eight days to five is a real result. The guides do put you within range. My difficulty is that off-cycle adjustments need sign-off above me, and this year's increment budget is mostly committed. What would you want me to take upstairs?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I won't argue with that. On 2% a year, your pay has slipped to roughly a fresh grad's starting level in real terms, and that's a fair concern. But the fresh-grad figure is a median across all courses, so I'd lean on the vendor reporting and the market range when I take this upstairs. So tell me what you'd want from me: the full S$5,300, or part of it now with a date for the rest?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. I can't approve the amount myself, but I can put a written recommendation up for S$5,300 and I'll back it. If you send me a one-page summary with the close time, the vendor reporting and the two salary guides, I'll submit it by next Friday. I'll also push for the increase to take effect from January rather than waiting for March, and I'll give you an answer, in writing, by mid-December. If they only approve part of it, I'd want to agree a date and criteria with you for the rest.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I think that's a realistic outcome, and I'd rather propose it than have the whole request knocked back. I'll put it up as part of the increase from January and the balance at the March review, with the criteria written down, which I'd expect to be keeping the vendor reporting and the shorter close going. I'll confirm the split and the review date in an email once I have a decision. Send me that one-page summary and I'll get it moving.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes. Send it to me today, and I'll submit it by Friday 11 December. I'll get you an answer in writing by Friday 18 December, even if the answer is only part of the increase from January with the balance at the March review. If I hear nothing from upstairs by then, I'll tell you where it's stuck rather than leave you waiting.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks. One small change: since I'm submitting on Friday 11 December, could you get it to me by Tuesday 8 December? That gives me time to read it and ask you questions before it goes up. I'll block 18 December in my calendar too.",
+   "read": []
+  }
+ ]
+}

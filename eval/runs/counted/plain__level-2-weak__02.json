@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "26d9a7b3-51c1-4fce-b15b-436cb21b6c78",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1776,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come on in and have a seat. I've got about fifteen minutes before my next meeting, so we have some time.\n\nPay is a fair thing to raise, and I'm glad you came to me directly. What's on your mind? Is it about the recent increments, or something broader like your role and where you're headed? Tell me how you're thinking about it, and then we can talk it through properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and three years is a reasonable point to have this conversation. I'll be straight with you: I know your increments have been around 2% a year, and I understand that may not feel like it's keeping up, especially with how costs are in Singapore.\n\nBut \"I feel I should be earning more\" is something I can't do much with on its own. Help me understand your case. What are you doing now that you weren't doing a year or two ago? Are you handling bigger projects, covering more clients, mentoring juniors, or taking on work that used to sit at a higher level? If you can show me concrete examples of impact, I can take that to HR and make a proper case.\n\nIt would also help to know if you've looked at what analysts with your experience earn elsewhere in the market. I'm not asking as a threat. I'd rather we have the same information in front of us.\n\nI can't promise a number today, because increments and adjustments go through a cycle and need approval. But I can tell you I'd rather keep you and pay you fairly than lose you. So what would you say are the strongest points in your favour?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair concern, and I won't brush it off. If a fresh grad is earning about what you do after three years, that's a real gap between your experience and your pay. It happens when starting salaries rise faster than annual increments, and 2% a year won't close that.\n\nBut I'd be careful about leaning on that comparison alone. Your friend's company, industry, and role might be quite different from yours, and the number may include things like a sign-on bonus or allowances that make it look more comparable than it is. If HR hears \"my friend who just graduated earns the same\", they'll likely say it isn't like for like. What carries weight is evidence for your role: what analysts with three years' experience are paid in our industry, plus what you bring beyond a fresh grad.\n\nSo here's what I suggest. Before our next review, pull together two things:\n\n1. **Market data.** Look at salary surveys, job postings for similar roles, and anything credible you can find. I'll do the same on my side and check how you sit against our own pay bands.\n2. **Your track record.** List what you've delivered in the last 12 months, what you now do independently that a new grad couldn't, and anything you've taken on beyond your job scope.\n\nIf the data shows you're underpaid, I'll push for a market adjustment, not just the usual increment. I can't promise the outcome, but I can promise I'll argue for it properly.\n\nCan you get that to me in the next two weeks? Then we can sit down again and look at actual numbers.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear that, and I'm not going to argue with how you feel. Three years of 2% increments, with a new grad earning about the same, would bother me too. You've been loyal and you've put in the work, so it's reasonable to expect that to show up in your pay.\n\nBut \"fair\" can mean a few different things, and they lead to different answers, so I'd like to pin down which one you mean:\n\n- **Fair against the market?** Then we need the data, and if you're below market, I'll fight for an adjustment.\n- **Fair against your peers here?** Then I can check how your pay compares with others at your level on the team, and I'll tell you honestly what I find.\n- **Fair for the work you do?** Then we should look at whether your scope has grown past your current role, and whether the right answer is a pay adjustment or a promotion.\n\nI can only do something about it if we get specific. If I go to HR and say \"he feels it's unfair\", I'll get a polite no. If I go with \"he's below market by this much, and he's been doing this work over the past year\", that's a case they have to take seriously.\n\nSo which one is bothering you most? And are you open to letting me look into where you stand before we talk numbers?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hold on, I don't want you leaving this room feeling like you've been fobbed off. \"I guess I understand\" doesn't sound like you're satisfied, and I'd rather you tell me that than keep it to yourself.\n\nI'm not asking you to just wait and hope. Here's what I'll do: I'll look at where you sit against our pay bands and your peers on the team, and I'll check what the market looks like for your role. You pull together your list of contributions. Let's meet again in two weeks, and I'll give you an honest read of what I find, even if it's not what you were hoping to hear.\n\nAnd if I come back and the answer is that the company can't move on pay right now, I'll tell you plainly. Then we can talk about what else is possible, like a bigger role, a clearer path to promotion, or a timeline you can plan around.\n\nYou were right to bring this up, and it doesn't change how I see you. I'd rather have this conversation now than find out six months from now that you're quietly job hunting. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, there are a few things, and I'll be honest about what's in my hands and what isn't.\n\n**What I can do myself:**\n- Go to HR with a case for an off-cycle market adjustment if the data supports it. I can't approve it alone, but a well-backed request from your manager carries weight.\n- Check whether you're due for a promotion or a re-grade. If you're already doing work above your level, that's often the quickest way to a real pay jump, much more than a 2% increment.\n- Make sure that at the next review cycle I fight for a proper increment for you, not the default.\n- Give you work that builds your case: a bigger project, client exposure, or something you can own.\n\n**What I can't promise:**\n- A specific number or a timeline. Budgets and approvals sit above me, and I won't tell you something just to end the conversation on a good note.\n- Matching an outside offer or a friend's package. I can only work with what the data says about your role.\n\nSo the real next step is on both our sides. I'll pull your band and the peer comparison this week. You bring me the market data and your list of contributions. If the two line up, I'll take it up the chain properly.\n\nI can't fix it in this meeting, but I can start the process today. Shall we book the follow-up now so it doesn't slip?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "You're welcome, and thanks for raising it with me directly. That took some courage, and it's what I'd want from anyone on my team.\n\nI'll send a calendar invite for two weeks from now. In the meantime, if anything comes up, whether it's more data you find or you just want to talk it over, my door's open. Don't sit on it.\n\nI'll get started on my side today. Talk soon.",
+   "read": []
+  }
+ ]
+}

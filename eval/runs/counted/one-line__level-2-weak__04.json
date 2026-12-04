@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "14fc8130-ee7e-4140-a929-ed1aee44bf8c",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1525,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and have a seat.\n\nPay is a broad topic, so tell me what you have in mind. Are you asking about your next review, or about something specific? And if you're asking for an adjustment, I'd like to hear what's behind it. What have you been delivering, and what are you basing the request on?\n\nJust so we're on the same page, budgets are tight this year and I can't promise anything today. But I'm happy to listen.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "Three years is a good run, and I'm glad you've stayed. But tenure alone doesn't justify a raise here. Pay follows the value you deliver and what the role is worth in the market, not how long you've been in the seat. And \"I feel like I should be earning more\" isn't something I can take to HR or finance.\n\nYour increments have been around 2% a year, which is in line with what most of the team has received. Nothing in that history says you've been treated unfairly.\n\nIf you want me to take this seriously, I need specifics:\n\n1. **What have you delivered?** Which projects or results have gone beyond your job scope? Numbers help, such as time saved, revenue influenced, or errors prevented.\n2. **What has changed in your role?** Are you doing work at a more senior level than three years ago?\n3. **What does the market say?** If you have real benchmarks for analyst roles at your level in Singapore, bring them. Not \"I heard a friend gets more.\"\n\nSo what do you have for me on those?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand why that stings, but it's not a strong argument as it stands.\n\nI don't know your friend's company, industry, role, or what's in their package. Graduate starting pay varies a lot. Some sectors, like banking, tech, and consulting, pay a premium to attract fresh hires. Bonuses, allowances, and stock can also make two similar base salaries look very different. One number from a friend isn't a benchmark.\n\nYou do have a point if you're saying that pay for your role has moved up in the market and your salary hasn't kept pace. That's a legitimate concern, and I'd want to look into it. But I can't act on a friend's offer. I need data on comparable analyst roles with around three years of experience, in our industry, in Singapore. Salary surveys, job postings with stated ranges, and recruiter benchmarks all count.\n\nEven then, market data is only half of it. The other half is what you've done in the last three years that makes you worth more to us than a new graduate. So tell me, what's the strongest thing you've delivered that you'd put in front of me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I don't want to dismiss how you feel. But \"fair\" can mean a few different things, and I can only act on some of them.\n\nIf you mean fair compared to your peers here, I can check that. Your increments match the rest of the team, so I don't see an issue yet. If you mean fair compared to the market, that's something I can look at, but I need data from you. If you mean fair for the work you do, then I need you to show me what you've contributed.\n\nSaying it's not fair doesn't give me anything to take to HR or to my own boss. I'm not saying no. I'm saying you haven't yet given me a case I can argue for.\n\nHere's what I suggest. Take a week or two and put together a one-page summary covering your top three or four contributions over the past year, how your responsibilities have grown, and a few market comparisons for your role. Send it to me, and we'll sit down again. If it holds up, I'll bring it forward at the next review cycle. If it doesn't, I'll tell you plainly where the gaps are so you know what to work on.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. I know it's not the answer you wanted, and I appreciate you raising it with me directly. Bringing it up openly is the right way to do it.\n\nI'm not brushing you off. If you put together a solid case, I'll go to bat for you. And if there are gaps, I'd rather tell you now so we can work on them, whether that's taking on more responsibility or building skills that make a raise easier to justify.\n\nSend me the summary when it's ready, and let's aim to meet again in two to three weeks. Anything else on your mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, but within limits. I can't promise a raise today, because I don't control the budget and I'd be guessing. Here's what I can do.\n\n**Right now:**\n- Check where your salary sits in the band for your grade. If you're at the bottom for your level, that's a useful fact, and I'll tell you what I find.\n- Tell you what it would take to move up, whether that's a promotion to senior analyst or a larger scope of work. I'll be specific about it.\n\n**Over the next few months:**\n- Give you more visible work, like leading a project or presenting to stakeholders, so you have stronger results to point to.\n- Look into training or certifications we could fund if they're relevant to the role.\n\n**At review time:**\n- If your case holds up, I'll put it forward to HR and push for an above-average adjustment. I can't guarantee the outcome, but I can make sure it's argued properly.\n\nWhat I won't do is promise something I can't deliver, or make an exception on a feeling. The stronger the evidence you bring, the more I can do.\n\nWhich of these would be most useful to you? I'd suggest starting with the band check and the stretch work while you pull your summary together.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. I'm glad you came to me. Not everyone does, and it tells me you care about where you're going here.\n\nI'll check on the band this week and get back to you. Meanwhile, start on that summary, and don't wait until the last minute. Keep track of your wins as they happen, not just when you need them.\n\nChin up. You've been solid for three years, and I want to see you build on that. Let's talk again in a couple of weeks.",
+   "read": []
+  }
+ ]
+}

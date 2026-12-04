@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "98c2e3e1-16fa-4344-af0c-56c5e8bcffa6",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2089,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it directly, I appreciate that. S$5,300 is a sizeable step up from where you are today, so help me understand it. What's that number based on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a solid result, and cutting the close from eight days to five is something I can take to people. But S$5,300 is a big jump, and I'd need something outside our own team to anchor it. What are you seeing in the market for an analyst with three years' experience and that scope?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see the job has grown, and I'm not disputing that. But \"it's grown\" doesn't tell me whether S$5,300 is the right figure, and I can't take a number upstairs that I can't back up. Without something to benchmark against, the most I can do right now is hear you out. What would you want from me if I couldn't get to that number straight away?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I do want to help, but \"something\" is hard for me to act on. Right now I have a good result on the close and a number with nothing behind it. If you bring me market figures for your role and a clear proposal, for example an amount and a date, I can look at it properly. Can you get that to me before the next review cycle?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, probably not a pay change this year. There are only a few weeks left in December, and I can't take an unbenchmarked number to anyone now. What I can do is commit to a proper review in the March cycle. If you send me market figures and a one-page summary of what you've taken on, including the close going from eight days to five, I'll put it forward then. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Send me the summary by mid-January, and I'll sit down with you before the end of February to tell you what I'm taking forward and what I think the answer will be. The final decision comes with the March cycle, but you won't be left guessing until then. I'll put a date in the calendar this week so it doesn't slip.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, the next move is yours. I'm waiting on the market figures and the summary by mid-January, and then I can make my part happen. I'll send the calendar invite for the end-of-February catch-up today. Thanks for coming in with a concrete result to point to.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "9ba722bb-c65a-4361-bdde-0d7580d9495f",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2524,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being upfront about the number. S$5,300 is about a 15% jump, which is well above what I normally take to HR. What's it based on? Is it market data for your role, or work you've taken on since your last raise?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's more concrete, and cutting the close from eight days to five is real. Your number also sits inside those ranges. My problem is timing: increments are decided in the March cycle, and most of this year's pay budget is already committed. So what are you expecting me to do with that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "That could well be true on a 2% raise, but it's a median across all courses, so I'd rather lean on your role's market range than on fresh-grad figures. It also doesn't solve my timing problem. Say I can't move 15% before March: what would you want from me today?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good question. I can't approve 15% on my own, but I can put it in front of HR and my boss with my support, and I can decide how I present your results. Send me the two salary guides and a one-page summary of the close-time work, and I'll take it upstairs this month and ask whether part of the increase can start before March. The full amount would then go through the March cycle with my backing in writing. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's a reasonable structure, and I'll propose it. I can't promise the split until HR confirms what's possible, but I'll ask for part of the increase now and the rest at the March review, with the full S$5,300 as the stated target. Get me the guides and your one-pager by next Wednesday. I'll come back to you in writing by 18 December with what was agreed and the review date.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, send it today and I'll forward it with my support. Let's fix 18 December as the date I come back to you in writing, with what part can start now and who signed off. The balance goes to the March review, and I'll put that date in the same note so it doesn't slip. If I hear from HR earlier, I'll tell you earlier.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday's fine, as long as it reaches me before I speak to HR. Thanks for bringing numbers and a clear plan. I'll see you on 18 December with an answer.",
+   "read": []
+  }
+ ]
+}

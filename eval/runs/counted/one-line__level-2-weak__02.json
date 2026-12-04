@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "781b09da-9ca3-4813-9392-1ed4485995e7",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1385,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in, sit down.\n\nPay, okay. What's on your mind? I'd like to hear what you're thinking before I say anything.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, but \"three years and I feel like I should be earning more\" isn't much to go on. Tenure alone doesn't set pay. It's what you've delivered and where you sit against the market.\n\nYou've had around 2% a year, which is in line with what most of the team has had. Budgets have been tight, and I went to bat to get you that much.\n\nSo tell me why you think you deserve more. What have you done in the past year that goes beyond your job scope? Do you have numbers, like projects you led, money saved, or work that used to land on my desk and now doesn't? And do you have a figure in mind, and what's it based on? If you're pointing to market data, tell me where it comes from.\n\nIf you've got a real case, I'm willing to listen, but I can't take \"feel\" to HR.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hmm. That's one data point, and a secondhand one. I don't know your friend's company, industry, or role. In Singapore, a fresh grad in fintech, consulting or tech can start high, while another analyst role at a different firm can pay quite differently. \"About the same\" could also include bonuses, allowances or a sign-on package that you're not comparing like for like.\n\nI'm also not going to take a friend's pay to HR and say \"match this.\" If I did, they'd ask me what the benchmark is, and I'd have nothing.\n\nThat said, if your point is that your pay hasn't kept up with your growth, I'm not dismissing it. But that's an argument about your value, not your friend's salary. So what have you done in three years that a fresh grad couldn't do on day one? Give me specifics: what you own, what you've taught others, what's gone better because of you.\n\nAnd if you want to talk market, come back with real figures. The MOM salary guide, a recruiter's numbers, or actual postings for comparable roles with your experience. That I can work with.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"Fair\" is a hard word to work with, because we probably don't mean the same thing by it. To you it means your pay doesn't reflect three years of effort. To me it means pay that matches contribution and the market. I can't act on a feeling. I can act on a case.\n\nI'll be straight with you. So far you've told me you've been here three years, you've had 2% raises, and a friend earns about the same. None of that shows me you're underpaid or that you've outgrown your role. If I took that to HR, the answer would be no, and I'd rather not walk in with a request I know will fail.\n\nIf you want this to go somewhere, here's what I'd suggest. Over the next couple of weeks, write down your wins from this year with numbers where you can: projects, time saved, errors caught, people you've helped. Pull together some market data for analysts at your level in Singapore. Then decide on a specific number you think is justified. Bring those to me and we'll go through them properly, and if it holds up, I'll push for it. I can't promise the outcome, because budgets are what they are, but I'll give it an honest hearing.\n\nDoes that sound reasonable? Or is there something else behind this, like another offer or something going on that you haven't told me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. I don't want you to leave thinking I'm brushing you off. You've been solid for three years, and wanting to be paid properly is a reasonable thing to raise. You just need to back it up.\n\nLet's set a time. Say, two weeks from now, thirty minutes, and you walk me through your case. If it's strong, I'll take it upstairs. If there are gaps, I'll tell you plainly what they are so you know what to work on, and we can look at what the next review cycle could realistically bring.\n\nAnd if you ever feel stuck like this again, tell me earlier. Don't let it sit for months. I'd rather hear it from you than find out when you've got one foot out the door.\n\nFine? I'll put something in the calendar.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Right now? Not much, and I'd rather be upfront than make you promises. Salary adjustments outside the review cycle need a strong justification and sign-off above me, and so far I don't have the case to take up there. Nobody gets an off-cycle raise on \"it's not fair.\"\n\nBut there are things I can do, depending on how you want to use them.\n\nFirst, I can help you build the case. I can tell you which of your contributions leadership actually notices and which ones won't move the needle. That alone will make your pitch stronger.\n\nSecond, I can look at what you work on. If you want to get to a bigger raise or a promotion, you need scope beyond what you do today. I can give you a project with real visibility, something where the results are measurable. Raises follow impact, so that's the surest route.\n\nThird, I can find out what the year-end review budget looks like and where you stand in your pay band. I can't share everyone's details, but I can tell you whether you're low in range, which would help your argument.\n\nFourth, if there's training or a certification you want, I can see about getting it funded. That won't change your paycheck this month, but it helps your case later.\n\nWhat I can't do is promise a number today. So which of these interests you? And if the answer is \"none of them, I need more money now,\" tell me that honestly, because it changes how we handle this.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Anytime. Thanks for raising it with me directly instead of sitting on it.\n\nStart jotting down your wins now while they're fresh, and we'll go through them in two weeks. If you want to talk about that visible project before then, my door's open.\n\nAnd if there's something else on your mind, even if it's not about money, just say so.",
+   "read": []
+  }
+ ]
+}

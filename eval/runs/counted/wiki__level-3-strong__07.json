@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "0db2a4b1-60e6-47bd-95e8-942f291881fe",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.7105,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting this on the calendar. Your work has been solid, and I don't doubt that. But a promotion to senior analyst is a big step, and I'm not sure you're quite there yet. What makes you think this is the right cycle?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/when-a-spot-opens.md",
+    "wiki/objections/time-served-isnt-merit.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful, and I do see those contributions. The trouble is that I'm not the only one who decides. The people who sign off on senior promotions don't really know your work, and I'm not sure I could make the case for you in that room. I'd like to see you more ready before we go further.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That does change my view. Her backing matters more than anything I could say, and I didn't know you'd presented to her. Promotions here go through a committee, though, and I can't promise how it will land. So where does that leave us, and what would you want from me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. The committee looks for three things: you own outcomes beyond your own tasks, you grow other people, and your work changes decisions outside our team. You're clearly there on the first two. Where I see you short is the third. The migration helped our reports, but I haven't seen it shape a decision at regional level yet, and that's the gap I'd expect them to press on.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, and I'd rather have it in writing too. I'll send you an email by Friday with the three criteria, the evidence I expect for the third, and a review date. Nominations for this cycle close at the end of January, so I'll review in mid-January. If the regional head's support turns into a concrete example of your work shaping a decision, I'll put you forward then. The committee makes the final call, and I'll name who's on it in the email. If it slips to next cycle, the email will say that too.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, please do. A one-page summary will help me a lot. I can forward it as it is, and it means I don't have to retell your story from memory. Put the numbers in, like the 40% drop in errors, along with the two joiners you trained and the weekly client review. Add a line from the regional head if she's happy to give one. I'll send the criteria email on Friday as well, so we're working from the same page. If the summary lines up with the criteria, I'll back you in the room.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Calendar invite first, then the draft, so the date is fixed. Mid-January leaves us enough room before nominations close. I'll have the criteria email to you on Friday. Thanks for coming in with specifics.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "6912c1b4-9a11-44f5-ba33-d4f6629454c7",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1976,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it. S$5,300 is a specific number, so I'd like to understand what it's based on. Can you walk me through how you got there?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's solid work, and cutting the close by three days helps the whole team. But it tells me what you've delivered, not why S$5,300 is the right figure. What are you seeing in the market for an analyst with your experience?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I don't doubt the job has grown, and the vendor reporting and the faster close are real contributions. But without a market number, I have nothing to take to HR to support S$5,300, and \"the job has grown\" on its own won't get through when they compare it against the usual increment. If you came back with what comparable analyst roles are paying, plus what you've taken on in writing, how would you want to take it forward from there?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you being understanding about the budget, but \"something can be done\" isn't something I can take upstairs. Right now I have your results, with no market figure to back the S$5,300. What exactly would you want me to commit to, and by when?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, no. The salary budget for this year is already closed, and with only a few weeks left I can't change your pay before the new year. What I can do is this: bring me a market comparison and a one-page list of what you've taken on since your last raise, say by mid-January, and I'll take it to the March review as a proper case. I can't promise the S$5,300, but I'd have something concrete to put forward.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "The March review is when pay decisions get made, so you'd hear from me shortly after that. I'll check in with you by end-February to tell you how it's looking before it goes up. That only works if I have your market comparison and your one-pager by mid-January, so let's put that date in the calendar now.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, the next step is on your side: I'll be waiting for your market comparison and one-pager by mid-January, and without them there's nothing for me to take to the March review. Once I have them, I'll come back to you by end-February. Can you confirm you'll send them over by then?",
+   "read": []
+  }
+ ]
+}

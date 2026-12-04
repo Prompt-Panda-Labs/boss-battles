@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "4202f25a-1a78-4ea0-9e46-844bf38237e6",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2519,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in, and I appreciate that you came with a specific number. S$5,300 is a big step, though, so I need to understand it. What's the 15% based on: market rates for your role, what you've taken on since your last raise, or something else?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful. Cutting the close from eight days to five is a real result, and a range of S$5,200 to S$5,600 is a number I can work with. I'd want to see which guides they are and whether they cover our sector and company size. Even if the case holds up, a 15% move is outside what I can sign off on my own, so what were you hoping to lock in, and by when?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair point, and the numbers back it up: on 2% a year you're roughly level with where a fresh grad starts now, and 2% is below what most employers have been budgeting. The caveat is that the fresh-grad figure is a median across all fields, so I'd need the comparison for our own roles. I'm inclined to take this upstairs, but the next increment decisions are tied to the March cycle. If I can only get part of this approved, what would you want locked in: an amount, a date, or a written review?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Straight answer: I can decide whether I back the case and what number I put my name to. I can't approve 15% on my own, and anything off-cycle or outside our band goes to HR and my director, with March as the default. If you send me a one-page summary by Friday (the two guides, plus the close going from eight days to five and the vendor reporting you took on), I'll take it upstairs and tell you by the following week what I'm supporting. I can't promise the full S$5,300, but I'll push for a written outcome with an amount and a date rather than a \"we'll see\".",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's a structure I can take upstairs and argue for: part effective now, the balance at the March review, confirmed in writing with the amounts and dates. I'd suggest we frame it as roughly half now and the rest in March, tied to keeping the close at five days. I can't sign it off myself, so it depends on HR and my director, but with the numbers you've shown I'll recommend it. Send me that one-pager by Friday and I'll come back to you the following week.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Today works, and thank you for making it easy to forward. Send it by end of day and I'll pass it on first thing Monday. You'll hear from me by Friday 11 December on what I'm recommending and where HR and my director stand. If the final sign-off needs longer than that, I'll tell you the date it will land, and I'll confirm all of it in writing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. Since today is Friday, end of day is fine, and I'll look out for it. I'll send the calendar invite for Friday 11 December so we both have it. Thanks for coming in prepared.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "4c657115-00f3-4c12-a515-75ea616fe0f8",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.235,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in, and I appreciate you being specific about the number. S$5,300 is a big step up, though, so I need to understand what it's based on. What are you comparing it to, and what have you taken on in the last year that supports it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful. Cutting the close from eight days to five is a real result, and the salary ranges are what I needed to see. Where I'm stuck is timing: this year's increment budget is already committed, and a 15% jump would need sign-off from above the usual cycle. How would you want me to handle that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I won't argue with that. After inflation, three years of 2% raises does leave you about level with a fresh grad's starting pay. But that's a median across all courses, so I'd lean on your role's market range and your close-time result rather than on that comparison. I'd still like your answer on timing: if I can't get the full S$5,300 approved this cycle, what could we lock in now?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. I can approve a partial adjustment myself, around 5% effective next month, and I'll back that in writing. The rest of the way to S$5,300 needs HR and my boss, so I'll take it up for the March review, and I'd like a one-page summary from you with the close-time result and the two salary guides to attach. If you can send that by next Friday, I'll tell you by mid-January whether I've got the go-ahead to put it forward.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's what I'm proposing. I'll put the partial increase in writing this week, with the effective date. For the rest, I'll write that I'm recommending the balance towards S$5,300 at the March review, subject to approval above me. I can't promise the sign-off, but with your summary behind it, I think it's a case I can win.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, let's fix it. Send me the summary today and I'll forward it to my boss by Monday. I'll ask for a decision before the March review, and I'll give you the answer by Friday 15 January, even if it's only \"not yet, and here's why\".",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday works, since I'll still be able to forward it on Monday. I'll send you the calendar invite for 15 January, and the written confirmation of the partial increase will follow this week. Good preparation, thanks.",
+   "read": []
+  }
+ ]
+}

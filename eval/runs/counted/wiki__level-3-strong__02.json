@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "57c55b27-97a6-4a43-a258-de67eed68dce",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.671,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, let's talk about it. Five years is a solid run, and I've seen your numbers. What I need to know is what you're basing \"senior analyst\" on. What are you doing today that you'd say is already senior-level work?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/stories/st-introverts-2025.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's more like it. The weekly client review and training the new joiners are real senior-level scope. On the 40%, what was the error rate before and after, and what did that save us in rework hours or client escalations? The people who sign off on promotions will ask that, and they'll also ask who outside this team has seen that work.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That helps, and it's the part I was most worried about. Her support will carry weight if I can take it upstairs. You still haven't answered my question, though. I need the before-and-after figures and the hours or dollars saved, because \"cut errors by 40%\" won't hold up in a committee room without them. Get me those, and tell me what you want from me on process.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. The bar is three things: you own the scope without me directing it, you make decisions that move a number, and someone above me will back it. You're close on the first and third. Where you're short is the second, because I can't yet put a figure on paper, so the 40% needs real before-and-after numbers and a cost or time saving. Send me a one-page summary with those and the regional head's support, and I can take it to the committee. Nominations close end of January.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I'll do that. I'll send you an email by next Friday with the three criteria, the one-page summary as the evidence you owe me by 15 January, and a review with me the week after. The committee makes the final call, and I'll put the regional head's support in my nomination. If the numbers hold up, I'll put you forward for this cycle rather than the next one. I won't promise the outcome, but you'll know what you're being measured on and when.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "That works, and it's faster than I asked for. Include the before-and-after error figures, the hours or dollars saved, the client review and training scope, and a line from the regional head confirming her support. If it's clear enough that I can forward it unchanged, I'll push for this cycle. I'll send the written criteria and review date on my side by Friday as well, so we both have it on paper.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Send it over when it's ready, and thanks for coming in with a clear ask. We'll speak again at the review.",
+   "read": []
+  }
+ ]
+}

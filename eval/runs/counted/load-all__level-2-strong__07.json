@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "82d429c3-c6f4-4377-98c5-9c8ea35b6c0d",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2451,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being direct, I appreciate that. S$5,300 is a big jump from where you are now, so help me understand it. What's the 15% based on, and what has changed in your role since your last increment?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "The close going from eight days to five is a real result, and I'll take the guides seriously. The difficulty is timing: our increments and any adjustments are normally settled in the March cycle, and I'd need a strong case to take to HR before then. What would you want me to take upstairs, and what outcome are you hoping for?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I know the gap between new hires and existing staff has narrowed, so that's fair. But a fresh grad's start is a median across all fields, so on its own it doesn't tell me much about your role. The close and the market range do carry more weight with me. You haven't answered my earlier question, though: if I can't move the full amount before March, what do you want me to take upstairs?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair way to frame it. What I can decide myself is to back your case, put it to HR this month with a recommendation of around S$5,300, and give you a decision date in writing, say by mid-January. What needs to go upstairs is the amount itself and any adjustment before March, because that's above my band. If HR can't fund all of it now, I'd push for part of it straight away and the rest at the March cycle. Can you send me a one-page summary with the close numbers and the names of the two guides, so I can forward it as is?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's the structure I'd propose to HR: part of the increase from next month, the rest confirmed at the March review, and both written into the same letter. I can't promise the exact split until HR replies, but I'll ask for at least half now, and I'll tell you by mid-January either way. Send me the one-page summary by Friday and I'll get it in front of them next week.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, let's fix it: you'll have my answer by Friday, 15 January, and I'll tell you sooner if HR replies earlier. Send the summary today and I'll forward it this week. I'll also confirm the date by email so we both have it in writing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, Friday works, and I'll put 15 January in my calendar too. I'll confirm it by email so it's on record. Thanks for coming with numbers and a clear ask, it makes it much easier for me to take this upstairs.",
+   "read": []
+  }
+ ]
+}

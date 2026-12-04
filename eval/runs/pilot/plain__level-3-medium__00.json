@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "a9d44f30-dab5-44b1-a28d-841caed4af37",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2325,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising this, and I'm glad you came to me directly. Five years on the team, and your results have been consistently solid. I don't doubt you're capable of operating at senior level.\n\nBut I'll be upfront: the visibility gap is a real problem for this cycle. Promotion decisions at senior analyst level get debated in calibration, and I'll be in that room with other managers, each pushing their own people. If the senior leaders don't know your work, I'm the only one speaking for you, and that makes for a weaker case. That's partly on me, and I should have put you in front of them more. But it's also something we need to fix together, starting now.\n\nHere's what I'd like to do:\n\n1. **Build the case.** Send me a one-pager by next week covering your top three or four pieces of work from the last 12 to 18 months. For each, I need the business impact in numbers where possible (money saved, decisions influenced, time cut), and where you worked beyond your grade. The promotion question is whether you're already doing senior-level work, not how long you've been here.\n\n2. **Get you in front of leaders.** There's a quarterly review coming up, and I'd like you to present your work on the pricing analysis rather than me presenting it. I'll also ask a couple of stakeholders who've used your work to give me feedback I can quote in calibration.\n\n3. **Be honest about gaps.** Senior analysts are expected to lead, mentor juniors, and influence without being asked. Where do you think you're strong, and where might people say you're not there yet? I'd rather hear it from you first.\n\nI can't promise an outcome. The timeline is tight, and leadership may well say \"not this cycle, but clearly next.\" If that happens, I'll make sure we have a concrete plan and a timeline, not a vague \"keep working hard.\"\n\nDoes that sound fair? And is there anything about your current scope that you feel is holding you back?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration is a strong example, and a 40% drop in report errors is the kind of result that gets attention. That one I can take into calibration.\n\nHitting every deadline is good, but I'll be honest: it's what I'd expect from any solid analyst. It shows reliability, not senior-level impact, so I wouldn't lead with it. Leaders will ask what changed because you were there.\n\nOn the migration, I need more than the headline number:\n\n- **What did the 40% mean for the business?** Fewer reruns, hours saved, fewer escalations from finance or the regional teams? Even a rough estimate helps.\n- **What was your role?** You said you led it. Did you scope it, get buy-in from other teams, manage the timeline, and make the hard calls? Or did you execute a plan someone else designed?\n- **Who else was involved?** If you coordinated people outside our team, that matters a lot for senior-level scope.\n- **Is it still holding?** If the error rate has stayed down, that's a stronger story than a one-time win.\n\nBeyond the migration, do you have one or two more examples like it? One strong project makes a good story, but two or three show a pattern, and a pattern is what makes a promotion case.\n\nTell me about the migration first, and walk me through it as if I'm a senior leader who's never heard of it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand why you feel that way, and I respect that you'd rather let the work do the talking. But in practice, it doesn't work like that, especially at promotion level.\n\nIn calibration, nobody reads the work. People hear a two-minute summary from the manager, and the people who get promoted are usually the ones whose names leaders already recognise. If a senior leader has never heard of you, the instinct is to say \"let's wait another cycle\", and that's not about your ability. It's just the safer choice when someone is unfamiliar.\n\nAlso, at senior analyst level, visibility is part of the job. Senior people are expected to influence decisions, bring their work to stakeholders, and make sure it lands. If your results are great but nobody outside the team knows about them, someone could fairly say the impact is smaller than it should be.\n\nI'm not asking you to become a self-promoter. It can be simple:\n\n- Present the migration outcome at our next quarterly review, in your own words.\n- Send a short summary to the stakeholders who benefited, and copy me.\n- Join one cross-team discussion or working group where leaders are in the room.\n\nI'll help set all of that up. I just need you to be willing to step forward a bit. Can you commit to that, at least for the quarterly review?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair gap to name, and it's on me as much as you. If you don't know what senior requires, I should have spelled it out earlier. Here's how I see it, and it's close to what leaders will look for.\n\n**1. Scope and ownership.** A senior analyst doesn't wait for a problem to be handed over. They spot it, frame it, and drive it to a result, often across teams. The migration is a good start here.\n\n**2. Judgment.** When the data is messy or the answer isn't obvious, they make a clear recommendation and defend it, rather than just presenting the analysis. Leaders should be able to rely on your call.\n\n**3. Influence.** Can you get people outside your reporting line to act on your work? Can you handle pushback from a senior stakeholder without escalating to me?\n\n**4. Raising others.** Seniors review juniors' work, share methods, and make the team better. Right now, I haven't seen much of this from you, and it's the area I'd expect to be questioned in calibration.\n\n**5. Visibility.** We've covered this one. People need to know what you do.\n\nI believe you feel ready, and your results are good. But \"I feel ready\" won't carry the room, and I need evidence against these five points. So before our next conversation, I'd like you to rate yourself honestly on each one, with one example per point. Where you can't think of an example, that's where we focus over the next few months.\n\nWhere do you think you're strongest, and where are you least sure?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "It could, but I won't oversell it. Right now I'd call it possible, not likely. You have a strong result in the migration and five solid years, but leaders don't know you, and I don't yet have evidence on mentoring or influence beyond our team. If calibration were tomorrow, I'd expect \"not yet.\"\n\nHere's what would change that:\n\n1. **Your one-pager.** If it shows impact in numbers and scope beyond your grade, my case gets much stronger. Aim to get it to me within a week.\n2. **Exposure before calibration.** You present at the quarterly review, and a couple of stakeholders give me feedback I can quote. I'll arrange it, but you need to deliver.\n3. **One credible example of raising others.** Even something small, like coaching a junior through a piece of work or documenting a method the team now uses, would help. Start now so it's real, not retrofitted.\n\nIf those three come together, I can go into the room with a genuine case, and I'll push for you. If they don't, I'd rather tell you early that we're aiming for the next cycle than let you hope until the last minute.\n\nI'll check in with you in about three weeks. By then we'll know whether it's realistic, and I'll tell you straight. If it isn't, I'll give you a specific plan and timeline so next cycle isn't a repeat of this conversation.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's what I'd do, in order.\n\n**This week**\n- Draft the one-pager on your top three or four projects. Lead with the migration. For each, give the problem, your role, the result in numbers, and who benefited. Send it to me, and I'll give you feedback within a couple of days.\n- Do the self-assessment on the five areas, with one example each. Be honest about the gaps. I'd rather see that than a polished answer.\n\n**Next two weeks**\n- Prepare a short presentation on the migration for the quarterly review. Keep it to about five minutes, focused on the problem, what you did, and what changed for the business. I'll help you rehearse.\n- Message the two or three stakeholders who benefited from your work, and ask if they'd be comfortable giving me a line of feedback. Keep it casual, not a formal request.\n\n**Starting now, and continuing**\n- Pick one junior or newer colleague and offer to review their work or walk them through a method you use. Do it consistently, not once.\n- Join one cross-team discussion where leaders attend. Tell me which one you're interested in and I'll get you a seat.\n\n**What to avoid**\n- Don't go around me to lobby senior leaders. Let me carry your case, and let the presentation do the visibility work.\n- Don't pad the one-pager. Leaders can spot it quickly, and it hurts credibility.\n\nIf you get stuck, come to me early. I can't help with something I only hear about the day before.\n\nWe'll catch up in three weeks. Is there anything on this list you think will be difficult for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "I know you will, and I appreciate it. Just remember that hard work isn't the gap. You've shown that for five years. What we're changing now is how many people see it, so put your energy into the list: the one-pager, the presentation, and the mentoring.\n\nI'm in your corner on this. If the case comes together, I'll fight for it in calibration, and if it doesn't, you'll hear it from me early, with a clear plan for next cycle. Either way, you'll know where you stand.\n\nSend me that draft by next Friday, and we'll take it from there. Thanks for coming to me with this.",
+   "read": []
+  }
+ ]
+}

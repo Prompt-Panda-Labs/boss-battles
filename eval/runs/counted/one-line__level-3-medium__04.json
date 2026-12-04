@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "38e87756-6e49-4c92-97e6-650eb77e760a",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2051,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you raising it, and five years of solid results counts for something. But I'll be straight with you: I don't think you're ready to go forward this cycle.\n\nGood results get you a good rating. Senior analyst is a different bar. The promotion committee needs to see scope and influence beyond your own deliverables, and right now most of the leadership group couldn't tell you what you've done. I can vouch for you, but my word alone won't carry a case through calibration. They'll compare you against people whose work they've seen firsthand.\n\nSo tell me why this cycle. What have you done in the last 12 months that goes beyond doing your job well? I'm looking for specifics:\n\n- Decisions that changed because of your analysis, and who made them\n- Work where you set the direction rather than executing a brief\n- People you've mentored or upskilled\n- Anything that crossed team lines or reached senior stakeholders\n\nIf you can show me two or three of those with real numbers and names attached, I'll listen. If the answer is \"my numbers have been consistently good,\" that's the baseline, not a case for promotion.\n\nWhat do you have?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration is a real result, and I won't pretend otherwise. But hitting every deadline is what I expect of an analyst at your level. It's not evidence for the next one, so let's set it aside.\n\nOn the migration, I need more before I can take it into a room:\n\n- **The 40%.** What's the baseline, and who validated it? If a senior leader asks \"40% of what?\", what's your answer? Hours saved, rework avoided, money?\n- **\"Led.\"** Did you own the scope, or did you execute a plan someone else designed? Who made the key calls on approach and tradeoffs?\n- **Who benefited?** Did it affect only our team, or did other teams and leaders see the difference? Did anyone above me comment on it?\n- **Was it your initiative?** Did you spot the problem and push for the fix, or was it assigned?\n\nI'll also say this plainly: if the migration was as impactful as you're describing, I'd expect to have heard about it from someone other than you. Nobody outside our team has mentioned it. That's the visibility gap, and it works against you in calibration.\n\nSo walk me through it. Who was in the room when decisions were made, and who has seen the outcome?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear that a lot, and I understand the instinct, but it isn't how promotions work here. Work doesn't speak for itself. Someone has to speak for it, and right now the only person doing that is me. A committee of people who've never seen your work isn't going to take a manager's word over a candidate whose results they've watched firsthand.\n\nAlso, you haven't answered my questions about the migration. I asked who sponsored it, how the 40% was measured, and whether it was your initiative. Without those, I can't tell whether it's a senior-level contribution or a well-executed assignment, and I need to know which before I put my name on anything.\n\nHere's what I can offer.\n\n**This cycle:** I don't think the case is there. If I push it anyway and it fails, it hurts you. A \"no\" at committee is harder to recover from than a \"not yet\" from me.\n\n**Next cycle:** I'm willing to build a plan with you. Over the next six months, I'd want to see:\n\n1. You presenting the migration results to leadership, not me presenting them for you. Put numbers on it, with a clear before and after.\n2. One piece of work where you identify the problem and propose the solution.\n3. Some evidence you're raising the people around you, whether that's mentoring a junior analyst or documenting a process the team now relies on.\n\nIf you do those and leaders can name something you've done, I'll back you hard.\n\nDoes that sound fair, or do you see it differently? And if you do, bring me something concrete.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "Feeling ready matters. It tells me you're motivated, and I want that. But it's not evidence, and the committee won't weigh it.\n\nYou also said you're not sure what senior requires. That's partly on me, so let me fix it. Here's how I'd describe the gap between your level and senior:\n\n- **Scope:** You deliver well on what you're given. A senior picks the problems worth solving, often before anyone asks.\n- **Influence:** Your work is trusted inside our team. A senior is trusted by people who don't report to me, and leaders seek their view.\n- **Multiplier effect:** A senior makes others better through coaching, standards, and reusable tools, not just their own output.\n- **Judgment:** A senior is trusted on ambiguous calls and flags risks early.\n\nHere's what I'd like you to do. Before our next one-on-one, write a one-page self-assessment against those four points, with a specific example for each. Where you can't think of one, that's your development gap, and we'll plan around it.\n\nI also want to be clear that my answer for this cycle hasn't changed. Nothing you've told me today moves it. A clean migration and on-time delivery make you a strong analyst, but they don't yet show senior-level scope or visibility. If your one-pager turns up something I'm missing, I'll look at it with an open mind.\n\nCan you get that to me by the end of next week?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, no. I'd put it at very unlikely.\n\nFor it to happen, three things would have to be true before the submission deadline. I'd need hard numbers on the migration, verified by someone outside our team. A leader beyond me would need to be willing to say your work made a difference. And your one-pager would have to show real senior-level scope in at least two of the four areas. Even if all three came together, I'd be taking a thin case into a room of people who don't know you, and I wouldn't promise it would land.\n\nI'm not saying this to shut the door. I'd rather you hear a clear \"probably not this cycle, here's what would change that\" than a vague \"we'll see\" that leaves you hanging until the results come out.\n\nWhat I'd do in your position is treat the next few weeks as a sprint to get your migration results in front of leadership. If that goes well, it helps whichever cycle we end up targeting. Send me the one-pager by end of next week, and we'll sit down and decide together whether there's anything worth submitting now or whether we aim for the next round.\n\nDoes that work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's what I'd focus on, in order of priority.\n\n**1. Make the migration case airtight (next two weeks)**\n- Pin down the 40%. Get the baseline, the method, and the before and after data. If finance or an end user can confirm the impact, even better.\n- Translate it into business terms: hours saved, rework avoided, risk reduced. Leaders respond to that more than to error rates.\n- Put it on one page or three slides, and send it to me first.\n\n**2. Get it in front of leadership**\n- I'll look for a slot in our next department update or a leadership review. You present it, not me.\n- Ask the people who benefited from the migration for a line or two of feedback. A comment from a stakeholder outside our team is worth more than anything I say about you.\n\n**3. Show you can pick the problem**\n- Find one issue in our workflow or reporting that's costing us, and bring me a proposal: what's wrong, what you'd do, what it would take. I don't need a finished solution, just evidence you can spot what matters without being told.\n\n**4. Start the multiplier habit**\n- Pick one thing to share with the team: a documented process, a template, or a short walkthrough. If you can, take on a junior analyst for a specific skill.\n\n**5. Build relationships beyond me**\n- Set up two or three short conversations with leaders or peers in adjacent teams. Don't pitch yourself. Ask what they're struggling with in their reporting and data. That's how you start learning where senior-level work is.\n\nI'll check in with you every two weeks, and I'll be candid about how it's landing. Start with the migration one-pager and the self-assessment, and bring both to me by end of next week.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. I'd tweak that, though. You're already working hard, and that's not what's holding you back. What matters now is working visibly and aiming at the bigger problems. If you do that, the effort starts to count for more.\n\nI do want to see you get there. You've been solid for five years, and I wouldn't spend this much time on this conversation if I didn't think you could make the jump. It just has to be demonstrated, not assumed.\n\nOne-pager and self-assessment by end of next week. Send me a calendar invite for a catch-up afterward, and we'll go from there.",
+   "read": []
+  }
+ ]
+}

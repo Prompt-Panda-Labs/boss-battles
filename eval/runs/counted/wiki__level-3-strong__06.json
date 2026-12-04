@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "c6774523-7cb3-46fe-8e86-ce346aa7d249",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.7005,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming to talk about it. Five years is a solid run, and I know your work is dependable. But I'm not sure you're quite ready for senior analyst this cycle.",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/no-budget-right-now.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful, and the migration result is real. But the panel that signs off on senior promotions mostly sees the headline numbers, and they don't know you or this work. I can't take \"much of the senior role\" to them on my say-so.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That does change things. If the regional head will back you, I can take it to the panel. The catch is that I don't have a confirmed senior headcount this cycle, so I can't promise a result yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Senior here means three things. You own a client workstream end to end, you make the call without needing my sign-off, and you build other people's capability. On the first two you're close: the client review and the migration both count. The training of the two new joiners counts for the third. The gap is that nearly all of it is inside our team. I'd like to see one decision or project that clearly crossed into another team or the client side, with your name on the outcome.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's fair. I'll send you an email by Friday with the three criteria we just went through, including the cross-team piece. The decision sits with me and the regional head, and the panel signs off. We'll review in the March cycle, and if you've met the bar by then I'll put you forward for the headcount. I'd also like you to send me a one-page summary of the migration results and her support, so I can attach it to the nomination.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Send it to me by Friday, and I'll have the criteria email to you the same day. If the cross-team piece is already taking shape, put it in the summary too. Then we'll review in March, and I'll take it to the panel with her backing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. Let's keep it to that, and I'll look out for your draft on Friday.",
+   "read": []
+  }
+ ]
+}

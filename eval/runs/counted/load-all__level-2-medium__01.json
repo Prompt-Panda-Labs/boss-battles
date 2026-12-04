@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "d7227ea2-23b1-4c14-b69c-1c30b85bc200",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1956,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming to me directly. S$5,300 is a sizeable step up from where you are now, so I need to understand it. What's that figure based on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a real improvement, and I did notice the close getting faster. But it explains why you deserve a raise, not why it should be S$5,300 in particular. What are you seeing in the market for an analyst with your scope?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe the job has grown, and I don't doubt the work. But without market data I can't take S$5,300 to finance, because the first thing they'll ask is what it's benchmarked against. Right now I have a number and a good story, but nothing I can defend in that room.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you understanding the budget situation, and I do want to help. But I can't commit to anything on hope alone, and right now I don't have enough to take upstairs. If you come back with the market figures and a clearer picture of what you've taken on, I can look at it properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, probably not this year. The budget for this cycle is basically closed, and I can't justify an exception without the market numbers. What I can do is put you in for the March review if you send me a one-page summary by the end of January with the market comparison and what you've taken on since your last raise. I'll read it properly and tell you where it stands.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Once I have your summary, I'll go through it with you in early February and tell you whether I can take it forward. The March review then decides the amount and the effective date, and I'd expect to confirm the outcome by the end of March. If I see a gap in your case in February, I'll say so then, so you have time to fix it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, the next move is yours. I'll be waiting for your one-page summary by the end of January, and the February conversation depends on it. Send it over and I'll take it from there.",
+   "read": []
+  }
+ ]
+}

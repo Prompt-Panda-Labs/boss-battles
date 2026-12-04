@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "b516205b-6ac3-48e1-b6ea-c8c96daf797a",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6418,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and sit down. What's on your mind about your pay?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/objections/wait-for-the-annual-review.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for telling me. I do value your work, so I'm not brushing this off. \"Earning more\" is a bit open, though. What are you basing it on, and what number do you have in mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand why that stings. But I can't really use a friend's pay at another company as a basis, because I don't know their role or their package. Fresh grads' starting pay does tend to follow the market, while our increments follow the yearly budget. If you want me to take this to HR, I need more from you than that comparison. What have you taken on since your last raise, and what are you asking for?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I don't want you to feel undervalued. But \"not fair\" isn't something I can take upstairs. HR and my own boss will ask what the number is, what it's based on, and what has changed in your work. Right now my answer is that the standard increment at the March cycle stands.\n\nI'm happy to look at this properly if you come back with specifics. What do you think you've delivered or taken on in the last year or so?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being so understanding, and I'm glad you raised it. I'd much rather hear this from you than have you sit on it. If you want to pick it up again, put together a number, what you've delivered, and what the market pays for your role. Send me a short note and we'll find time well before the March cycle closes.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not today, honestly. I don't have a basis to commit to anything yet, and I won't promise what I can't deliver. What I can do is make sure you're looked at properly in the March cycle, but only if you bring a real case. That means a number, what the market pays for your role, and what you've taken on since your last raise. Send that to me in the next few weeks and I'll read it carefully and tell you straight what I think I can take upstairs.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in. It wasn't an easy conversation to start. Send me those details when they're ready, and we'll go from there.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "a10b1c6b-314b-480e-bd88-483d0dac8554",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6667,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting a number on it, S$5,300 is clear. Before I can take that anywhere, I need to know what it's based on. What are you comparing it to, and what have you delivered since your last raise that you think justifies it?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful. Cutting the close from eight days to five is a real result, and taking over vendor reporting is extra scope. What I still don't have is where S$5,300 comes from. What does the market pay for this role, and how far is that from what you earn now? I'd also need to know why this goes beyond the annual increment.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe you, and the work you've described is real. But \"the job has grown\" is hard for me to carry upstairs. Finance will ask what the market pays for this role, and I can't answer that yet. Right now I can't support S$5,300 on results alone. What would you want me to take to them?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you saying that, and I do want to help. But hoping isn't something I can take to HR, and I can't promise anything on that basis. The next budget round is being locked soon, so what you bring me matters. Give me the market figures for your role and a clear list of what you've taken on, and I'll have something to argue with.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not on what I have in front of me today. I won't promise an amount I can't justify. What I can do is give you a path. If you send me market data for your role and a one-page list of results by, say, next Friday, I'll put it into the budget discussion before it closes. Then I'll tell you where it lands, and I'll do that by email so we both have it on record. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "If I have your material by next Friday, 11 December, I can submit it before the budget closes at the end of the month. I should have an answer for you in the first half of January. I can't promise the outcome, only that you'll get a clear answer with reasons by then. I'll confirm those dates in an email today, so you have them in writing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, the next step is yours. I'm waiting on your market data and your list of results by 11 December. I can't take anything forward without them, so please don't wait on me. Send them as soon as you have them, and I'll send you the email today confirming the dates.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "3d3a268d-02cc-48b2-9b41-db2228f26a93",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6623,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and sit down. Is this about the annual review, or something else? Before you start, I should say that pay conversations are tricky this time of year, and I can't promise anything. But I'm happy to listen. What did you have in mind?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/objections/wait-for-the-annual-review.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I appreciate that you've stayed three years and done solid work. But \"I feel I should be earning more\" isn't something I can take upstairs. The increments you've had follow the company's standard budget, and that's what I'm working from right now. What are you basing this on? Is there a number in mind, or something specific you want me to look at?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair thing to notice, and I understand why it stings. But a friend's pay at another company doesn't tell me much about your role here. Starting salaries follow the market, and existing staff move on the yearly increment. Those are two separate budgets, and that's how it works at most places. If you think your pay is behind, I'd need something more concrete than a comparison with one person. What would you want me to look at?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I get that it feels unfair, and I'm not brushing that off. But fairness on its own doesn't give me anything to act on. If I go to HR or my own boss and say \"my analyst feels it's unfair,\" the answer will be \"based on what?\" I'd have no number, no market figures and nothing on what you've delivered.\n\nI'm not saying no to ever looking at this. I'm saying I need something to work with. What would a fair figure be, and what would you point to in support of it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it. It's better you say something than sit on it. I'm not shutting the door. If you come back with a figure, what the market pays for this role, and what you've taken on since your last raise, I'll read it properly and see what I can do. For now I can't change anything, and the usual increment stands. Is there anything else you wanted to cover?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not today, honestly. With what we've discussed, I have nothing concrete to take upstairs, and I don't want to promise something I can't deliver. What I can do is help you prepare. Bring me a specific number, a few job ads or market figures for your role, and a short list of what you've delivered or taken on since your last raise. If it holds up, I'll take it forward. Timing matters too, because the budget gets tight soon and the next real window is the March review. Does that sound workable?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. Thanks for coming to me directly. When you've got the numbers together, send me a short email and we'll find time to go through it before March. Take care.",
+   "read": []
+  }
+ ]
+}

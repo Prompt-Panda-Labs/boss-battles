@@ -1,0 +1,82 @@
+{
+ "arm": "wiki",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "0da21567-42a5-419a-b312-3871a77571de",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6304,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting this on the calendar. You've been solid on the team, so I'm glad you raised it. Can you tell me what you're basing it on? I'd like to hear what you're doing now that you think is at the senior analyst level.",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/when-a-spot-opens.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration was good work, and a 40% drop in errors is a real number. But hitting deadlines is what I expect from a solid analyst, so it doesn't set you apart as senior. On the migration, what did you decide yourself, and who did you work with or lead?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate the honesty, but I don't think the work speaks for itself. The people who decide on promotions can only back what they've seen. You also didn't answer my question: what did you decide or lead on the migration? Right now I'd struggle to make your case to anyone above me.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "Feeling ready matters, but I can't take a feeling to the promotion panel. They'll want evidence. If you're not sure what senior requires, you should ask me directly instead of guessing. Right now I can't say \"not yet\" or \"yes\" with any real reason behind it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "As it stands, no. This cycle's panel meets in January, and I'd need a case in hand soon. At the moment I have one good result and no evidence of senior-level scope. I'm not shutting the door, but I won't promise a timeline I can't back.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. For senior, I'd want to see you owning decisions and not only delivering tasks: scoping work, choosing the approach, and bringing others along. I'd also want a few people above me to have seen it. Write up the migration with the numbers and say which calls were yours. Then present it at the next team or leadership forum. If that's in place by the mid-year review, I can take it to the panel next cycle, and we should agree that date now.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. But working hard isn't the plan on its own, since you've been doing that for five years. Send me the migration write-up by the end of the month and we'll put a check-in in the calendar. Then we'll both know where we stand.",
+   "read": []
+  }
+ ]
+}

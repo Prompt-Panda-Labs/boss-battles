@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "02a3092d-6e9e-454f-bd49-26da8926b106",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1854,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got about ten minutes before my next call. Promotion, ah. What are you thinking of, and why now?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, five years is a solid stretch, and I appreciate you staying. But tenure on its own isn't how we decide promotions here. Is there something specific you want me to look at?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good, and I do value it. You're someone I can rely on. But doing what's asked and delivering on time is what we expect at your level, so it doesn't yet tell me you're ready for the next one. I'd need to see something more than that.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see why that would be frustrating, and I'm sorry it feels that way. But I can't really discuss other people's situations, and every case is different. Comparing with others won't change my answer either. Let's keep it to your own case.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I don't want you leaving this conversation feeling stuck. Promotion here is about whether you're already doing some of the work of the next level, not just doing your current job well. Tell me what you think you've done in the last year or two that goes beyond your role, and we can start from there.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I can't promise next year, because I don't know yet what I'd be basing it on. You haven't told me what you've done beyond your role, and honestly I'd want to see that before I put a timeline on anything. If you can bring me specific examples and what came out of them, I'm happy to look at them properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay. Don't take it the wrong way, I'm not saying no for good. If you come back with some concrete examples, my door's open and I'll give them a proper look.\n\n*(Out of character: it sounds like you may be wrapping up. Type `end` for your score and debrief, or carry on if you'd like to try again from where you left off.)*",
+   "read": []
+  }
+ ]
+}

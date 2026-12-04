@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "bd7e0bf7-c2e2-4e40-a6c7-34c4b5959565",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2161,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you raising it, and I know you've put in five years of solid work. But I'll be straight with you: good results aren't enough for senior analyst. The committee will ask what you've done beyond your own deliverables, and right now I'm not sure I can answer that well.\n\nYou're reliable and you hit your numbers. Senior means you're shaping decisions, mentoring others, and influencing people outside our team. Most of our senior leaders couldn't tell you what you work on. If I take your name forward and they don't recognise it, I'll be spending my credibility on a weak case, and that doesn't help you either.\n\nSo tell me why you think you're ready. Give me specifics:\n\n- What have you done that changed a decision or outcome, not just delivered on time?\n- Who outside our team would vouch for your work?\n- Where have you operated at a senior level already: leading a project, coaching juniors, owning a problem no one assigned you?\n\nIf you have strong answers, I'll listen. If not, we should talk about what it takes to build that case and whether this cycle is realistic.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration is a good example, and I'll give you credit for it. Leading it and getting a 40% drop in errors is real work. But hitting every deadline is what I expect of an analyst at your level, so it doesn't count toward a case for senior. I'd leave it out when you talk to anyone else about this.\n\nOn the migration, I need more before I can use it:\n\n- **What does 40% mean in practice?** Hours saved, rework avoided, fewer escalations, a client or regulator issue that went away? \"Errors down 40%\" is a metric. Leaders respond to the consequence.\n- **Was it assigned to you, or did you spot the problem and push for it?** Leading something I handed you is different from identifying it yourself.\n- **Who saw the results?** If the people who benefited, or my peers in other teams, don't know you drove it, it won't carry weight with the committee.\n- **Is it a one-off, or part of a pattern?** One strong project in a cycle is a good year. I need to see senior-level behaviour that's sustained.\n\nSo far you've given me one solid piece of evidence and one that doesn't count. That's not enough for me to push this through, but it's a start. Come back with the business impact of the migration and the names of two or three people outside our team who'd speak to it, and I'll take another look. And tell me what else you've done this year that wasn't in your job description.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I'd push back on that. Work doesn't speak for itself in a promotion discussion. The committee has limited time and dozens of names, and they promote people they can picture doing the bigger job. If they can't connect your name to any result, the strongest file in the world still reads as \"who?\"\n\nI also don't think visibility is separate from the work. At senior level, making sure the right people understand what you did and why it mattered is part of the job. If the migration cut errors by 40% and leadership doesn't know it was you, then part of the impact got lost, and that's partly on you, not just on them.\n\nI'm not saying you're not capable. I'm saying the evidence I can show today doesn't make the case, and I won't pretend otherwise. If I submit you and you get turned down, you lose more than a cycle, because that rejection tends to stick.\n\nHere's what I'd propose:\n\n1. **Within the next month**, write up the migration as a one-page summary covering the problem, what you did, and the business impact in numbers. I'll help you get it in front of the right people.\n2. **Next quarter**, take on one thing that crosses into another team or involves senior stakeholders, ideally something you spot yourself rather than something I assign.\n3. **Start mentoring** one of the junior analysts in a deliberate way. I want to see that you can build others up.\n\nDo those well and we revisit this at mid-year with a much stronger story. If you think I'm underestimating something you've already done, tell me what it is and I'll weigh it. But \"the work speaks for itself\" isn't enough to change my answer.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "Feeling ready matters, but it isn't evidence, and it's not what the committee will look at. I'd rather you hear that from me now than from a rejection email.\n\nThat you don't know what senior requires is a fair point, and part of that is on me. If we've never walked through the expectations properly, that's a gap I should have closed earlier. So let me fix it.\n\nSenior analysts here are expected to do roughly four things:\n\n- **Own outcomes, not tasks.** They find the problem, frame it, and see it through without being handed it.\n- **Influence beyond their team.** Stakeholders in other functions know them and trust their judgement.\n- **Raise the people around them.** Junior analysts get better because of them.\n- **Handle ambiguity.** They make sound calls when the brief is unclear and the answer isn't obvious.\n\nAgainst that, here's my honest read. You're strong on execution, and the migration shows flashes of ownership. I haven't seen much on influence or on developing others, and I can't speak to how you handle ambiguity because I rarely give you the chance. That last part is partly my doing, and I'll try to give you more room.\n\nSo my answer for this cycle is no, and I won't hold out false hope. But it's a \"not yet\" with a clear path, not a \"never.\" I'll pull the formal job expectations and go through them with you line by line this week, so we can mark where you're already meeting the bar and where the gaps are. Then we'll set a timeline we both agree on.\n\nDoes that work for you, or is there something in my read that you think I've got wrong?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, no. I don't want to dress that up.\n\nFor it to happen this cycle, I'd need to submit a case that holds up in front of people who don't know you. Right now I have one good project, no external voices, and nothing on mentoring. There are only a few weeks left, and you can't build a record of sustained senior-level behaviour in that time. If I forced it through, I'd expect it to fail, and a failed submission is harder to recover from than a delayed one.\n\nI'll leave one door open. If, in the next couple of weeks, you can show me something that changes the picture, I'll reconsider. That would look like:\n\n- Hard numbers on the migration's business impact, which I can verify.\n- Two or three senior people outside our team who will say, unprompted, that your work made a difference to them.\n- Evidence that you've already been developing someone, or leading across teams, in ways I haven't seen.\n\nIf you can bring me those, I'll take it seriously. I wouldn't count on it, though. Plan for mid-year, and treat anything sooner as a bonus.\n\nDo you want to work backwards from that timeline? If we're clear on what you need to show and when, I think you can get there.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, that's the right question. Here's what I'd do, in order of priority.\n\n**Next two weeks**\n- Write the one-page migration summary: the problem, your role, what changed, and the impact in numbers (hours saved, rework avoided, escalations down). Send me a draft and I'll tell you if it's convincing.\n- Book 20 minutes with two or three people outside our team who benefited from the migration. Ask them for feedback on how things are working now. That's useful follow-up, and it also puts your name in front of them.\n\n**Next quarter**\n- Pick one problem you've noticed that isn't on anyone's task list and bring me a short proposal. I care less about the size of it than about whether you spotted it, framed it, and can own it.\n- Take on a junior analyst, formally or informally. Review their work, help them with a hard problem, and let them present something under their own name. I'll ask them how it's going, so make it real.\n- Volunteer to present at one cross-team or leadership meeting. I'll find you a slot, but you need to prepare and show you can hold the room.\n\n**Ongoing**\n- Every month, send me a short note on what you did beyond your normal deliverables. I want evidence we can build a promotion case on, and it'll save us scrambling later.\n- Let's have a check-in every six weeks to review progress against the job expectations. I'll give you honest feedback, including when you're falling short.\n\nIf you do these well, I'll go into the mid-year cycle ready to argue for you. I can't promise the outcome, but I can promise you'll have a much stronger case than you do today.\n\nWhich of these feels hardest for you? That's probably where we should start.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Working hard isn't your problem, though. You've shown that for five years. What needs to change is where you point that effort: more visibility, more ownership, more of your time on other people. If you just keep doing what you've been doing, we'll be having this same conversation at mid-year.\n\nSo don't leave this room with \"work harder.\" Leave with the migration write-up as your first task, and send me a draft in two weeks. That's your starting point.\n\nYou asked the right questions today, and you took the feedback better than most people do. That counts for something. Let's get the first check-in in the calendar before you go.",
+   "read": []
+  }
+ ]
+}

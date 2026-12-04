@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "9d0bc969-d405-4d8e-8ad7-3d6aad4a6d15",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1998,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got about ten minutes before my next call. Promotion, okay. Have a seat and tell me what you have in mind.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, five years is a good run, and I'm glad you've stayed. But tenure alone doesn't decide a promotion, and I'd need more to take to anyone above me. What specifically are you asking for, and what makes you say you're ready for it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's appreciated, and you're someone I never have to chase. But reliable delivery is what I expect at your current level, so it doesn't yet tell me you're operating at the next one. I still don't have a title or a timeline from you, so what exactly are you asking for?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see that's frustrating, and I don't want you feeling stuck. But I can't make your case by comparing with theirs, because each of those decisions rested on its own situation. What I can do is look at yours, so what would you point to as your strongest work from the past year or two?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I'm glad you asked it. For the next level I'd look for work that goes beyond your assigned tasks: bigger scope, decisions you've made on your own, and results with numbers attached. Right now I can't point to much of that, and I doubt anyone above me can either. Can you think of anything you've done that fits?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe, but I can't promise next year when I don't yet have the evidence to take upstairs. If you pull together two or three examples of work at that bigger scope, with the impact in numbers, I'm happy to go through them with you. Then we can talk about what a realistic timeline looks like. Can you bring that to me in, say, a few weeks?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hey, don't take it as a closed door. I'd rather we work on this properly than have me say yes to something I can't back up. Put those examples together and send me a few times that suit you, and we'll go through them properly.",
+   "read": []
+  }
+ ]
+}

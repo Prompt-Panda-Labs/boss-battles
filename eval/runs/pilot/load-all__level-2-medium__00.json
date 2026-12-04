@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "d5201892-405c-4ad3-ae1f-57b68d3c5359",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1994,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in, and I appreciate you being direct about the number. S$5,300 is a fairly big step up from where you are now, so help me understand what it's based on. What have you taken on or delivered since your last raise, and what are you seeing in the market for an analyst at your level?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a solid result, and the close going from eight days to five did get noticed. But a raise to S$5,300 is a number I'd have to justify upstairs, and so far I only have your side of it. What are you seeing for analyst roles at your level in the market, and how did you get to S$5,300 specifically?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I don't doubt the job has grown, and the vendor reporting and the faster close are real contributions. But without market figures, all I can take to HR is \"she's doing more\", and that doesn't get a specific number approved. So I can't say yes to S$5,300 today, though I'm not saying no to a raise either. What would you need from me to make this a proper review?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I do want to help, but \"something\" isn't something I can take upstairs. Hoping alone won't move it, and I'd be doing you no favours by promising something I can't deliver. If you come back with market figures for your role and a number you can defend, along with what you've delivered, I can look at it properly. When do you think you could have that ready?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, not this year. It's December, the budget for this year is closed, and I don't have anything on the table to take upstairs yet. What I can do is commit to a proper review in the new year: if you bring me market figures and your results in writing by mid-January, I'll go through them with you and take the case to HR for the next cycle. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "If you send me the market figures and your results by 15 January, we'll sit down the week after and go through them. I'll take it to HR after that, and I'll tell you where it stands by the end of February, ahead of the March review. I can't promise the amount today, but you'll have a clear answer and a date, and I'll put this in an email so it's in writing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, the next move is yours: I'll be waiting for your market figures and results by 15 January, so please don't wait on me for that. Once I have them, I'll set up the meeting and follow up on timing. I'll send the email confirming all this by tomorrow.",
+   "read": []
+  }
+ ]
+}

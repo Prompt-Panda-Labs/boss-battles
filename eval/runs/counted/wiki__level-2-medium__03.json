@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "6c30668c-a769-4350-a1f7-57dff3cba0a6",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6678,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting a number on it. S$5,300 is a specific figure, which helps. What's it based on, though? Tell me what you're comparing it to and what has changed in your role since your last increment.",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/objections/no-budget-right-now.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful. Cutting the close from eight days to five is a real result, and I'd want to see it written down. But it only covers half of what I need. It explains why you deserve more, not why S$5,300 is the right figure. What are analysts in similar roles being paid, inside and outside the company? And how far is S$5,300 from where you are now?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair enough, but \"the job has grown\" is a feeling until there's data behind it. If I take S$5,300 upstairs without market figures, the first question will be what it's benchmarked against, and I won't have an answer. I can't act on it as it stands.\n\nThe close going from eight days to five is a real result. If you come back with a few comparable job ads, including any of ours, and a short list of what you've taken on with numbers, I'll have something I can defend. When could you have that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you being understanding about the budget, but hoping won't get this approved. Right now I have a number, one good result and no benchmark, so I can't promise anything. I'd rather not hand you a vague \"we'll see\".\n\nBring me market data and a short list of what you've taken on, with figures. I'll review it properly with you, and I'll tell you then what I can do and when. Is that something you can do?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, no. This year ends in about four weeks, and I can't move money on a case that has no benchmark yet. If I said yes now, I'd be doing it because you asked again, not because the numbers support it.\n\nWhat I can do is set a date. If you send me the market data and your list of results by, say, the 18th, I'll read it properly and tell you where I land. If it holds up, I'll take it into the next cycle, with a figure and a date, and I'll confirm it by email so it doesn't depend on my memory. I can't promise the full S$5,300.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Send it by the 18th, and I'll give you my view within a week, so before the year-end break. That will be a clear yes, a partial, or a \"here's what's missing\". The final figure depends on the next review cycle, and the budget gets set early in the first quarter. If it holds up, I'll put the amount and the effective date in an email. So expect my answer by Christmas and the decision in the new year.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, the next step is yours. I'm waiting on your market data and your list of results by the 18th, and my answer follows once I have them. If I don't get them, there's nothing for me to review, and the conversation stops here until the next cycle.",
+   "read": []
+  }
+ ]
+}

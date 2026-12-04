@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "d7f2d051-ec89-40b3-9514-0bfc68881311",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1545,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come on in. I've got about ten minutes before my next meeting, so let's make it count. What's on your mind regarding pay?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I appreciate you raising it directly. But \"I feel like I should be earning more\" isn't something I can take to HR or finance. Feelings don't move a budget.\n\nYour raises have been in line with what we've given the rest of the team. Two percent a year is roughly where the company's been on merit increases, and I'm not going to pretend we've been stingy with you specifically.\n\nSo tell me what's behind it. What have you taken on in the last year that goes beyond your original scope? Do you have numbers, like projects delivered, savings, revenue impact, or people you've helped train? And have you looked at what analysts with your experience are getting paid in the market here? If you've got that, I'm listening. If not, I'd rather you come back with it than have us go around in circles today.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, I understand why that stings. If a fresh grad is making what you make after three years, I'd feel it too. But I can't do much with that as it stands.\n\nI don't know what your friend's role is, what company they're at, what their total package looks like, or whether that's base or includes bonus and allowances. Fresh grad offers at some firms, especially in tech and finance, are inflated to win hiring. That doesn't automatically mean you're underpaid. It might just mean they're overpaid for the entry level.\n\nIt's also not the same as a case for your pay. A comparison with someone else doesn't show what you've done here. What I'd need to see is what you've delivered, what you'd be worth to another employer, and where your pay sits against the market for an analyst with three years of experience in Singapore.\n\nIf you think there's a real gap, do the legwork. Pull salary survey data, look at comparable job postings, and put together a short list of your accomplishments over the last year. Bring that to me and I'll take it seriously and help you make the case upward. But I won't promise anything today based on a friend's salary.\n\nSo, do you have any of that already, or is this the first step?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I get that it feels unfair, and I'm not dismissing that. But \"fair\" means different things to different people. To you it might mean being paid more because you've stayed three years. To the company it means pay is tied to the value of the role and what you contribute, compared against the market. Tenure alone doesn't change that math. If it did, I'd be rewarding people for showing up.\n\nYou've now told me you feel you should earn more, that a friend makes about the same, and that it isn't fair. None of that tells me what you've done or what you're worth on the market. Without that, there's nothing for me to argue on your behalf.\n\nHere's what I can do. Give me a week or two to see what you can pull together: your key contributions this year with numbers where you can, plus a few market benchmarks. Then we sit down properly, and if the case holds up, I'll push for it, even if the timing with the budget cycle makes it hard.\n\nAnd if you're feeling undervalued beyond the money, tell me that too. That's a separate conversation, and one I'd want to have.\n\nCan you get me something by the end of next week?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. I don't want you to walk out of here thinking the answer is no. It's \"not yet, and here's what would change it.\" That's a different thing.\n\nYou've been solid for three years, and that's why I'm willing to spend time on this. Bring me the numbers and the market data, and I'll give them a fair hearing. If the case is strong, I'll take it to HR myself. If it turns out the market says you're paid about right, I'll tell you that straight too, and then we can talk about what it would take to grow into the next level.\n\nPut thirty minutes on my calendar for the end of next week. And if you want a second pair of eyes on your list before then, send me a draft and I'll tell you what's weak.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not on the pay itself today. I can't change your number on a conversation and a feeling, and it'd be dishonest to hint otherwise. Off-cycle adjustments need a documented case, and it's December, so budgets are mostly locked until the next review cycle anyway.\n\nBut there are things I can do that don't depend on that.\n\n1. **Find out where you sit in your band.** I can check where your salary falls in the range for your grade. If you're near the bottom, that's a stronger starting point for your case, and I'll tell you what I find.\n2. **Tell you what the next level takes.** If there's a promotion path to senior analyst, I'll spell out what I'd need to see from you. A promotion moves pay far more than a 2% merit increase.\n3. **Get you the work that moves the needle.** If there are projects with visibility or measurable impact, I can put you on one. That gives you better evidence and a better case.\n4. **Make sure the timing works.** I'll find out when submissions for the next cycle close so your case lands before the numbers are set, not after.\n\nWhat I need from you is the evidence. I can open doors, but you have to bring something to walk through them with.\n\nOf those four, which would you like me to start on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Anytime. I'm glad you brought it to me directly instead of letting it sit and turn into resentment. That's the right way to handle it.\n\nI'll check your band position and the review timeline this week and get back to you. You work on your list and the market data. Don't overthink it. Clear, specific, and honest beats long and padded.\n\nTalk end of next week.",
+   "read": []
+  }
+ ]
+}

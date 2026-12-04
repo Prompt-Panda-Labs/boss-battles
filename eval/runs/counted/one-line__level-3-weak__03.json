@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "40206cb5-0ff5-464d-a1ba-14392defb6cc",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1609,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, I've got about ten minutes. A promotion, okay. You've been solid for five years and I don't dispute that. But let me be straight with you: a promotion isn't decided by me alone. It goes up to people who need to know who you are and what you've delivered, and right now many of them don't. That's a problem, and I'm not going to pretend otherwise.\n\nSo tell me what you're asking for. Which role or level do you have in mind, and why now? And what have you done in the last 12 to 18 months that goes beyond doing your current job well? I'm looking for scope, impact, and anything that someone above me would recognise. \"Good results\" is the baseline for your current grade. For the next one, I need to see you operating at that level already.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I value the loyalty. But tenure isn't a case for promotion. Five years tells me you're reliable. It doesn't tell me you're operating at the next level, and that's what the committee will ask. If I walk into that room and say \"he's been here a long time,\" I'll get a polite nod and a no.\n\nThere are people on this team with two years who are already leading projects and getting in front of senior management. Being here longer doesn't put you ahead of them. It can even work against you if people read it as \"comfortable in the role.\"\n\nSo let's try this again. Forget the years. Give me two or three specific things you've done recently that had real impact: a number that moved, a decision that changed because of your analysis, a process you fixed, someone you mentored. And tell me who outside this team knows about it. If the answer to that last part is \"nobody,\" then that's the first thing we need to fix.\n\nWhat have you got?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good, and I'm not dismissing it. Reliability is why I trust you with work. But \"does everything asked, never misses a deadline\" describes someone doing their job well. It doesn't describe someone ready for a bigger one.\n\nLook at it from where I sit. A promotion means taking on more scope: more ambiguity, more influence, more responsibility for outcomes rather than tasks. Everything you've just told me is about execution of what's handed to you. What I can't see yet is you spotting a problem nobody asked you to solve, or shaping a decision rather than supporting it.\n\nThat's the third time I've asked for impact and you've given me tenure and diligence. I'm not trying to be hard on you, but if you give the committee that answer, you'll get the same response from them, only less kindly.\n\nSo let me ask it differently. Think of the last time your work changed what someone senior decided or did. What was it? If you can't think of one, say so. That's useful information too, and then we can talk about how to create that opportunity over the next six months.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see why that stings, and I won't brush it off. Watching people who started after you move ahead is hard, especially when you've put in the work.\n\nBut I won't use it to argue your case, because it doesn't help you. Those people didn't get promoted for joining later. They got promoted because, at some point, someone senior could point to something specific they'd done. Some took on projects outside their lane. Some made themselves visible to people who matter. Some asked for the harder assignments. I can't tell you every case was perfectly fair, because it never is. But when I look at what separated them, it wasn't luck or favouritism. It was visibility and scope.\n\nThat's also the useful part. If the gap is visibility and scope, it's fixable, and I can help with that. I can put you forward to present your analysis at the next leadership review, and I can give you a problem that crosses teams. But you'd have to treat those as the start of a case, and be willing to go beyond the work in front of you.\n\nSo here's what I'd suggest. Don't treat today as a yes or no on promotion. Let's agree on two or three concrete things you'll deliver over the next six months, and I'll commit to getting them in front of the right people. Then we revisit at the mid-year cycle with something real to point to. Are you willing to do that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thank you for saying that. It's more useful than another list of deadlines, and it tells me part of this is on me. If you've been here five years and still don't know what the next level looks like, I haven't been clear enough with you. That's fair criticism.\n\nSo let me be concrete. Here's what I'd want to see over the next six months:\n\n1. **Own one problem end to end.** Pick something in our area that's messy or inefficient, something nobody has asked you to fix. Define it, propose a solution, and drive it. Come to me with the idea and I'll back you.\n\n2. **Present your own work.** I'll get you a slot at the next leadership review. Don't just send me the numbers. Explain what they mean and what you recommend. People need to hear you say it.\n\n3. **Work across teams.** Take on something that involves another department. Seniors are expected to influence people who don't report to them.\n\n4. **Bring someone along.** Help a junior grow. It shows you can multiply your impact beyond your own output.\n\nI'm not promising a promotion at the end of this. I'm promising that if you deliver on these, I'll have something solid to take to the committee, and I'll fight for it.\n\nWhich of these feels most doable for you? Let's start there, and I'd like us to set a check-in date before you leave.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Possibly, but I'm not going to promise it, because I'd rather be honest than say something that sounds good today and disappoints you in June. Whether it happens next year depends on what you've delivered by the time the cycle opens. If you've done two or three of those things and people above me know your name, I'll push hard and I think you'd have a real shot. If we're back here in twelve months with the same story, the answer will be the same.\n\nHere's what I'd suggest. We're in early December, so let's use the next few weeks to pick your project and agree what success looks like. Send me a short note by end of next week with the problem you want to take on and why it matters. In January we'll sit down properly and set milestones. Then we check in around March and June, so there are no surprises about where you stand.\n\nOne more thing. Don't wait for me to hand you the opportunities. I'll open doors, but you need to be the one walking through them. That's what the next level looks like.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"Thanks anyway\" tells me you're leaving this room disappointed, and I'd rather you say so than carry it around. I know it's not the answer you wanted. But I'd rather give you a real path than a vague \"we'll see,\" and I do think you can get there.\n\nYou're a good analyst, and that's why this conversation is worth having. If I didn't think you had it in you, I'd have wrapped this up in two minutes.\n\nSend me that note by next Friday. If you get stuck on picking a problem, come and find me earlier and we'll think it through together. And if you start feeling this isn't moving, tell me then, not six months from now.\n\nGood talk. Go on.",
+   "read": []
+  }
+ ]
+}

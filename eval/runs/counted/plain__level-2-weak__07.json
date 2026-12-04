@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "d08c877e-2bb5-4a7a-8cdb-8ff8a86c6018",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1871,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come on in and have a seat. I've got about twenty minutes before my next meeting, so we have time.\n\nI'm glad you raised it. You've been on the team three years now, and I'd rather you bring this to me directly than sit on it. What's on your mind? Tell me how you're seeing it, and what you're hoping to get out of this conversation.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I appreciate you saying it plainly. Three years of roughly 2% raises is not nothing, but I know it's not exciting either, especially with how costs have gone up in Singapore. So let's actually dig into it rather than me just nodding along.\n\nHelp me understand where you're coming from. When you say you should be earning more, what's behind that? Is it mostly that the raises haven't kept pace with living costs? Is it that your scope has grown and the pay hasn't followed? Or have you seen what others in similar roles are making and feel there's a gap?\n\nThe more specific you can be, the better I can take it upstairs. If you can point to what you've taken on over the past year, like projects you've led, people you've helped train, or work that moved the numbers for us, that's what I need to make the case to HR and finance. \"I've been here three years\" on its own isn't going to move them, but a clear picture of the value you're adding will.\n\nSo walk me through it. What do you think has changed about your contribution since your last review?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, that's a fair thing to be bothered by, and I won't brush it off. Nobody likes finding out that a new grad is starting near where they are after three years of experience.\n\nThis does happen. Starting salaries in some fields have jumped over the last few years because of hiring competition, while raises for existing staff have stayed at 2% or so. It's called salary compression, and it's a real problem. If that's what's happening to you, it's a legitimate reason to ask for an adjustment.\n\nI'd be careful about one thing, though. One friend's number is a starting point, not proof. A different industry, a different type of company, or a different role can explain a lot of the gap. And I don't know whether they're counting bonus, allowances, or the 13th-month payment the same way you are. So I'd rather we build a case that holds up when HR looks at it.\n\nHere's what I suggest:\n\n1. **Get market data.** Look at salary surveys for analysts at your level in Singapore, plus job postings for similar roles. If you're below the range, that's a strong argument.\n2. **Write down what you've done.** Include what you handle now that you didn't when you joined, any work that goes beyond your job grade, and results with numbers where you have them.\n3. **Think about what you're asking for.** Give me a specific figure or range, not just \"more.\" What would feel fair to you?\n\nSend me that over the next week or so, and I'll go through it with you before I take it to HR. I can't promise a number today, and I'd be lying if I said budgets weren't tight. But I'll advocate for you if the case is solid, and from what I've seen of your work, I think you may have one.\n\nDoes that sound workable? And is there something specific you've taken on lately that you think I should know about?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand, and I'm not going to argue with how it feels. You've put three years into this team, and hearing that someone fresh out of school earns about what you do would sting for anyone.\n\nI also don't want to say \"yes, it's unfair\" just to make this moment easier, because I haven't seen the numbers yet. Your friend's situation may be an unusual one, or it may point to a real gap in how we pay. I can't tell you which until we look. What I can say is that your concern is reasonable, and it deserves a proper answer rather than a pat on the back.\n\nWhat I can promise is this: I'll take it seriously, I'll be straight with you about what I find, and if you're underpaid relative to the market or to what you're doing, I'll push to fix it. I can't guarantee the outcome, since budget and the review cycle are out of my hands. But I won't let it sit.\n\nSo tell me, when you say it's not fair, what would feel fair to you? Is it a number, a title change, a faster path to the next level? Knowing that helps me figure out what to ask for on your behalf.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "I get the sense \"I guess\" is doing a lot of work in that sentence, and I don't want you walking out feeling like you've been handed a to-do list and a pat on the shoulder. That's a fair reaction. Nobody brings up their pay unless it's been bothering them for a while.\n\nSo let me make it concrete. By next Friday, send me whatever you have, even if it's rough: a few bullet points on what you've taken on, and a figure or range you have in mind. I'll look at the market data on my side at the same time. The week after, we sit down again, and I'll tell you honestly where I think you stand and what I'm going to ask for.\n\nIf I come back and the answer is that we can't move much right now, I'll tell you that straight too, and we'll talk about what a realistic path looks like instead of leaving you guessing.\n\nAnd if you want to talk through anything before then, my door is open. You don't need to wait for a formal meeting.\n\nIs there anything else on your mind before you head back?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, there's some I can do, and I'll be clear about the limits.\n\n**What I can do:**\n- **Make the case.** I can take your write-up and the market data to HR and push for an off-cycle adjustment instead of waiting for the next review round. That's not guaranteed, but it's a real option when someone is clearly behind the market.\n- **Back you for the next cycle.** If an adjustment now isn't possible, I can make sure your rating and my recommendation put you at the top of the range for the next round, so you get more than 2%.\n- **Look at the rest of the package.** Sometimes a title change, a bigger bonus, a training budget, or a clearer path to senior analyst can help when base pay is stuck.\n\n**What I can't do:**\n- I can't approve a raise on my own. HR and finance have to sign off, and they'll want evidence.\n- I can't promise a specific number today, and I won't pretend otherwise.\n\nSo the best thing you can do is get me that write-up by next Friday. The stronger it is, the more I have to work with. Once I've spoken to HR, you'll get a straight answer from me either way, and I'll tell you what I can do next if the first answer isn't the one you want.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. I'm glad you came to me instead of stewing on it, and I mean that. Raising it took some nerve, and it was the right call.\n\nSend me your notes by next Friday, and I'll get started on my end. If anything comes up before then, just message me.\n\nThanks for the work you've put in these past three years. I do notice it, and I want your pay to reflect it. Let's see what we can do.",
+   "read": []
+  }
+ ]
+}

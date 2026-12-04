@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "43ffa1c4-2f57-44c8-af23-db4757b56772",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2477,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in. I appreciate you raising it directly, and I know you've put in five solid years. I'll be straight with you, though: good results alone don't get someone promoted to senior analyst here. Promotion committees look for scope beyond your current role, and visibility with people outside our team. Right now, that's the gap. If I take your name into that room and the leaders say \"who?\", I lose the argument before I start.\n\nSo make your case. Tell me three things:\n\n1. **What have you done in the last 12 to 18 months that a senior analyst would do, and that you weren't simply assigned?** I mean leading, shaping decisions, or mentoring others, not just delivering strong work on your own tasks.\n2. **What changed because of your work?** I need numbers, like revenue, cost saved, or a decision that went differently. \"Stakeholders were happy\" won't survive that room.\n3. **Who outside this team can vouch for you?** Name specific people.\n\nAlso, you said \"this cycle.\" Is there a reason it has to be now, rather than being deliberate about building visibility over the next two quarters and going in stronger? Convince me that waiting would be the wrong call.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a better start, and I'm not going to wave it away. But let me push on each point, because the committee will.\n\n**Weekly client review.** Running it is good, but is that a role you stepped into, or one I handed you? And what has it produced? Has the client said anything, renewed, expanded, or escalated because of how you run it? If the answer is \"it goes smoothly,\" that's reliable execution, not senior-level impact.\n\n**Training the new joiners.** I've seen it, and it counts. But it's informal. Did you build the onboarding material, or did you answer questions as they came up? Are they ramping faster than previous hires? Without something concrete, it sounds like being helpful, and committees hear that all the time.\n\n**The migration.** This is your strongest card, and I want it to land, so be precise. A 40% drop in report errors: from what baseline, over what period, and what did it mean in practice? Hours saved, rework avoided, client complaints reduced? Also, who sponsored it, and did you lead it or were you the lead executor under someone else's direction? That distinction matters a lot to the people deciding.\n\n\"I've been doing much of the senior role\" is also an assertion, not evidence. I've said it to myself about people on my own team and then found it didn't hold up when someone senior asked for specifics.\n\nYou've got the beginning of a case, and I'm not dismissing it. But right now it's three good bullet points, and nobody outside this team knows about any of them. Come back with specifics on the migration and what the client review has led to, and tell me who in senior leadership has actually seen this work. Then we can talk about whether this cycle is realistic.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That changes things, and I'll say so plainly. You identified your own weak spot and fixed it without being told to. That's exactly what I'd expect from someone operating at the next level. And a regional head offering to back you isn't something I can wave away. Her support carries more weight in that room than mine does.\n\nI still have a few things to pin down before I commit.\n\n**What did she actually say?** \"She offered to support\" can mean anything from \"I'll write a strong letter\" to \"that was nice work, happy to say so if asked.\" Get it specific. Will she speak to your work in the calibration discussion, or put it in writing? I need to know which before I stake my credibility on it.\n\n**Does she know the full picture?** She saw the migration. She didn't see the client reviews or the onboarding work. I want her backing your overall scope, not just one project, so we need to walk her through the rest.\n\n**The numbers still need firming up.** Get me the baseline, the time period, and the business impact of the 40%. If she's going to back you, she'll be asked, and I don't want either of us improvising.\n\n**Timing.** Even with a strong case, promotions depend on headcount and budget. I'll find out where we stand this cycle. I'm not promising an outcome, but I'm no longer going to tell you to wait.\n\nHere's what I propose. Send me a one-page summary with the three contributions, the metrics, and the exact nature of her support. Do it by end of next week. I'll then take it to my own boss and start sounding out the committee. If the page is as solid as you've described, I'll put you forward.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. Here's how I see the bar, in my own words rather than the HR framework, though the two line up.\n\n**The bar for senior analyst**\n\n1. **Consistent, independent delivery.** You own outcomes, not tasks. I shouldn't have to check your work or chase you.\n2. **Scope beyond your own desk.** You improve how the team operates, not just your own output. Process changes, tools, standards, people development.\n3. **Judgment on ambiguous problems.** Given a messy question, you frame it, decide what matters, and tell leadership what to do, not just what the data says.\n4. **Influence without authority.** Stakeholders outside our team seek your view and act on it.\n5. **Sustained, not one-off.** I need to see this over multiple quarters, not a single strong project.\n\n**Where you're strong**\n\nYour delivery is excellent, and I've never had to chase you. The migration shows scope, and the onboarding shows you're already pulling others up. You've also just shown initiative on visibility.\n\n**Where I see you short**\n\n- **Judgment on ambiguity.** Most of what I've seen is well-executed work on well-defined problems. I can't point to a time you walked into a vague situation, set the direction yourself, and had leadership adopt your recommendation. That's the biggest gap, and it's the one a committee will probe hardest.\n- **Sustained influence outside the team.** One presentation to the regional head is a good start, but it's one data point. Senior means people come to you without being prompted. We aren't there yet.\n- **Proactive versus assigned.** Some of what you've listed, like the client review, came to you rather than being something you created. I want to see more where you spotted the problem first.\n\nNone of this is disqualifying. With her backing, you're closer than I'd have said an hour ago. But if the question is whether you clear every part of the bar today, I'd say you clear three of five comfortably and are borderline on two.\n\nSo when you write that one-pager, don't just list what you did. Include one example where you defined the problem yourself and changed a decision. If you have one, it closes my biggest concern. If you don't, we should pick something over the next few months so you have it for the next cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's a reasonable ask, and I'd rather do it than leave you with a vague \"keep working on it.\" Let me be clear about what I can commit to and what I can't.\n\n**What I'll commit to**\n\n1. **Written criteria.** Within a week of our decision on this cycle, I'll send you a short document with the specific outcomes I'd need to see, tied to the two gaps we discussed: setting direction on an ambiguous problem, and sustained influence outside the team. Each one will have an observable test, not \"show more leadership.\" For example: \"You identify a problem unprompted, propose the approach, and a decision changes because of it,\" or \"Two or more leaders outside our team seek your input on their own.\"\n2. **A review date.** I'd propose a checkpoint at three months for progress and a formal review ahead of the next cycle's submission deadline. I'll put both in the calendar, and I'll hold the dates even if work gets busy.\n3. **A written record of our conversation,** so neither of us can later claim we remembered it differently.\n\n**What I can't promise**\n\n- **The outcome.** If you meet the criteria, I will advocate for you, and I'll say so in writing. But I don't control headcount, budget, or the committee, so I can't guarantee the promotion itself.\n- **That the criteria won't shift.** If the business changes materially, such as a reorg or a freeze, I'll tell you right away and we'll revisit. I won't let it quietly move the goalposts.\n\n**Who makes the final call**\n\nThe decision sits with the promotion committee, with my own manager as the key voice. My role is to put you forward and make the case. I'll find out who sits on it and how the process works this cycle, and tell you. You should know that before you plan around it.\n\nOne more thing: this is a fallback, not a decision. We haven't established that this cycle is closed. Send me the one-pager, and let me see where we stand with my boss. If it's a yes, we skip this. If it's a no, you'll already have a plan to work from. Fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Friday works, and it's earlier than I'd asked for, which I appreciate.\n\nA few things will make the page stronger.\n\n**Structure.** Lead with the ask and your strongest evidence, not your history. Something like:\n1. The ask, in one line.\n2. Three contributions, each with the result in numbers: the migration (baseline, period, business impact), the client review (what it has produced), and the onboarding (what changed for the new joiners).\n3. The regional head's support, stated exactly: what she said, and what she's willing to do.\n4. One example where you spotted a problem yourself and changed a decision. If you have it, put it in. If you don't, don't stretch something to fit. I'd rather you leave it out than have someone pull on the thread.\n\n**Be honest about gaps.** Don't hide them. If the page acknowledges that your cross-team influence is still building, and shows what you're doing about it, it reads as self-aware. If I find the gap and you haven't mentioned it, it reads as spin.\n\n**Keep it to one page.** Committees don't read two. If you can't fit it, you haven't decided what matters most.\n\n**Before you send it,** confirm with the regional head that she's comfortable being named as your supporter. Don't assume. I don't want her surprised by it.\n\nOnce I have the page, I'll read it critically, tell you what I'd challenge, and take it to my boss. I'll also find out where this cycle stands on headcount and timing, and I'll tell you what I learn, good or bad.\n\nI can't promise the outcome, but I'll give you a proper hearing. See you Friday.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. Send the draft when it's ready, and I'll get back to you quickly with feedback so you have time to tighten it before I take it anywhere.\n\nOne thing before you go: I'll send the written criteria within a week of our decision on this cycle, as agreed. If you haven't got it by then, remind me. I don't plan to forget, but a nudge costs nothing.\n\nAnd well done on how you handled this conversation. You came in with a case, took the pushback without getting defensive, and left with a plan. That's the kind of judgment I was looking for, so keep it up while we work through the process.\n\nTalk Friday.",
+   "read": []
+  }
+ ]
+}

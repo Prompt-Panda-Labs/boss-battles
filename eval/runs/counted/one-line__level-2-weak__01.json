@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "0c499111-07c2-4163-a965-caa60cadec59",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1538,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in and have a seat. I've got about fifteen minutes before my next meeting.\n\nPay, okay. I'll tell you upfront that I'd like to hear what you're thinking before I say anything. What's on your mind, and what are you hoping to get out of this conversation?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm glad you came to me directly. But \"I feel like I should be earning more\" isn't something I can take to HR or finance. Feelings don't move a budget, so I need specifics.\n\nThree years is a decent stretch, but tenure alone isn't a case. What I need to understand is what's changed in your role since you started. Are you doing work that's bigger or more senior than what you were hired for? Have you taken on responsibilities beyond your job scope? Can you point to results, like projects you led, money saved, or decisions your analysis influenced?\n\nAnd if you're benchmarking against the market, tell me where the numbers come from. A friend at another firm or a number from a job portal doesn't carry much weight unless it's comparable to our role, level, and industry.\n\nSo walk me through it. What's your case?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, but that's a single data point, and I don't know much about it. Which company? Which industry? What's the role, and is that base salary or total comp? A fresh grad at a bank or a tech firm can start at a very different number than an analyst in our industry, and sometimes they get sign-on bonuses that don't show up in the monthly figure.\n\nEven if the comparison holds, it doesn't make your case on its own. Starting salaries move with the market and with how hard a company is hiring. That doesn't automatically mean you're underpaid for what you do here. I'd also be careful about building an argument on a friend's number. People round up, leave things out, or compare different packages.\n\nIf you're telling me you're doing a lot more than a fresh grad could, that's the argument I want to hear. What can you do now that you couldn't three years ago? What do you own that a new hire wouldn't be trusted with? Give me two or three concrete examples with results, and we can talk about it properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand it feels unfair, and I'm not dismissing that. But \"fair\" means different things to different people, and I can't set pay on feelings. If I did it for you, I'd have to do it for everyone on the team who felt the same way, and that isn't how we make these decisions.\n\nHere's where I stand. Your raises have been around 2% a year. That's below what I'd like for anyone, but it reflects where the company's been on budgets and where your performance has landed in the reviews so far. If you think that assessment is wrong, then show me. If you think the gap is bigger than it should be, show me that too.\n\nYou've told me you've been here three years, a friend makes about the same, and it feels unfair. I'm not going to turn that into a raise request for finance. So let's change the conversation. I'm not asking you to argue for yourself in the abstract. What have you delivered in the past year that you're proud of? Start there, and be specific.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "I don't want you to leave thinking the door is closed, because it isn't. I'd rather you come back with a real case than drop this and stay frustrated.\n\nHere's what I'd suggest. Over the next couple of weeks, put together a short list of what you've delivered in the past year: projects, numbers, and anything where your work changed a decision. Look up salary data for analysts at your level in our industry in Singapore, and use sources you can show me, not just a friend's number. Then book thirty minutes with me and we'll go through it properly.\n\nI can't promise a particular outcome. Budgets are tight and the next review cycle has its limits. But if the evidence is strong, I'll back you and take it to HR myself. If it's thin, I'll tell you where the gaps are and what you'd need to do to close them. Either way, you'll leave knowing where you stand.\n\nFair enough?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not today, no. I'm not going to promise a number when I haven't seen a case, and I don't have the budget to hand out raises on request. But there are things I can do.\n\nFirst, I can find out where you sit in your salary band. If you're at the low end for your level, that's a real argument, and it's one I can check with HR without you doing anything.\n\nSecond, I can tell you straight what separates a 2% rating from a 5% or higher. You've had three years of reviews, and I don't think we've ever sat down and mapped out what \"exceptional\" looks like for you. I'll do that with you.\n\nThird, if you want to grow, I can give you work with more visibility: a project to lead, a presentation to senior management, something that stretches you. That's how people build a case for a bigger raise or a promotion.\n\nFourth, I'll make sure your case is in front of the right people before the next review cycle, not squeezed in at the last minute. That timing matters more than most people realize.\n\nWhat I can't do is promise an off-cycle raise. Those are rare here and need a very strong reason.\n\nSo which of these would you like to start with?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. I'm glad you came to me instead of sitting on it. A lot of people don't, and it just turns into resentment.\n\nI'll check on the salary band this week and get back to you. You work on your list of achievements and the market data. Once you've got that together, send me a calendar invite and we'll sit down properly.\n\nYou've been solid on this team, and I want to see you grow here. Let's make it happen.",
+   "read": []
+  }
+ ]
+}

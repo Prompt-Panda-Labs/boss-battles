@@ -1,0 +1,11 @@
+{
+ "prompts": "ee62c553a8f58152",
+ "models": "7f2ec6ed07cbb0e3",
+ "skill": "d5002e5b838f9826",
+ "script:level-2-medium": "054572326c1143b7",
+ "script:level-2-strong": "62f8730d9b15b47a",
+ "script:level-2-weak": "f6e4718acbace4f8",
+ "script:level-3-medium": "5b9afe3b3653b062",
+ "script:level-3-strong": "7c31feb6ff58a40b",
+ "script:level-3-weak": "dadcd543386ded72"
+}

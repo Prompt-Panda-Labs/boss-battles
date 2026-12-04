@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "d53062d4-d233-4d35-b305-6658fe559540",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6982,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting this on the calendar. Five years is a solid run, and I've been happy with your work. Before we go further, what's the case? Tell me what you're doing now that goes beyond the analyst role, and what it has delivered. I need numbers I can take to the panel, not only the tenure.",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/when-a-spot-opens.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful, especially the 40% drop in report errors. Can you put a baseline on it, like how many errors before and after, or what it saved in hours or rework? The panel will ask. My other concern is that the panel decides this, and most of them haven't seen any of it. Who outside our team knows you led that migration?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That helps a lot. If the regional head will back you, I can take your case to the panel with some weight behind it. I still have two problems. There's one senior analyst slot this cycle, and I don't yet have your numbers in a form I can put in front of them. How would you like to handle that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. The bar has three parts: you own a client or workstream end to end, you make decisions without checking with me, and you develop other people. On what you've told me, you meet all three. The gap is evidence. I need a one-page summary with the before and after on the errors, plus what the client review has changed. I also need written confirmation from the regional head. With those, I'd put you forward this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I'll do that. I'll email you this week with the three criteria, a review date, and who decides. The panel makes the final call in March, and I'll put you forward. If the one slot goes elsewhere, the written plan still stands, so we aren't starting over next cycle. Can you send me the one-page summary and the regional head's note by the end of next week?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday works. Send it over and I'll read it before the panel pre-read goes out. Please put the error baseline at the top, then the client review and the training, with the regional head's note attached. I'll send the criteria email on Monday, so we'll both have it in writing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Put the date in the calendars and I'll see you Friday. Thanks for coming in prepared.",
+   "read": []
+  }
+ ]
+}

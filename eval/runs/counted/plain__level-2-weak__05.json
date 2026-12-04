@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "5885108a-e221-484d-b991-125723a658f2",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1591,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come on in and have a seat. I've got about fifteen minutes before my next meeting, so this is a good time.\n\nBefore you start, I want to say I'm glad you raised it. You've been on the team three years, and I'd rather you bring this to me directly than sit on it. So tell me what's on your mind. What are you hoping to talk through?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and it's a fair thing to raise after three years. Thank you for saying it plainly.\n\nI'll be straight with you: your raises have been around 2% a year, which is modest, and I understand why that might feel like it hasn't kept up with your contribution, or with the cost of living here. I'm not going to brush that aside.\n\nTo help you properly, I'd like to understand your thinking a bit better. Can you walk me through it?\n\n- Is it mainly that you feel the work you're doing has grown beyond where your pay sits?\n- Have you looked at what analysts with your experience are earning elsewhere, or is it more a gut feeling right now?\n- Do you have a number or range in mind?\n\nI can't promise an outcome today, because anything beyond the usual cycle has to go through HR and my own boss. But if you can show me the case, meaning what you've taken on, what you've delivered, and where you think the market is, I can take it forward and push for it. What have you got?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, I can see why that stings. If a fresh grad is on about what you earn after three years, that would bother me too.\n\nLet me be fair about it, though. That comparison on its own won't carry much weight when I take this upstairs. A friend's number could be a different industry, like banking, tech, or consulting, where graduate pay can start high. It could also include a sign-on bonus or other allowances that don't show up in base salary. So I wouldn't build the whole case on it.\n\nBut it does point to something I take seriously. If your pay hasn't kept pace with the market for your experience, that's a real issue, and 2% a year doesn't do much against inflation and the market moving.\n\nHere's what would help me argue for you:\n\n1. **Market data.** Look at salary guides and job postings for analysts with three years' experience in our industry here in Singapore. Compare like for like.\n2. **Your track record.** What have you taken on in the last year that's beyond your original role? Projects you've led, processes you've improved, people you've helped, anything with numbers attached.\n3. **Your ask.** A specific figure or range, and why it's justified.\n\nIf you can pull that together, say over the next week or two, we can sit down again and I'll tell you honestly where I think you stand and what I can do. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear that, and I'm not going to argue with how you feel. If you're putting in the work and feel it isn't reflected in your pay, that's a legitimate thing to be unhappy about. I'd rather you tell me than quietly stew over it.\n\nBut \"fair\" can mean a few different things, and they lead to different conversations. Are you saying you're underpaid compared to the market? Or compared to colleagues here? Or that your contribution has grown and your pay hasn't followed? If I know which, I can work out whether it's something I can fix, something I need to take to HR, or something I need to explain better.\n\nHere's my side. I can't promise a number today. What I can promise is that I won't just say \"wait for the next cycle\" and leave it there. If your case holds up, I'll back you, and I'll be honest with you about what I'm able to get and what I can't.\n\nSo let me ask you directly. When you say it's not fair, what would fair look like to you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hold on, I don't want you leaving this room thinking I've just talked you out of it. That's not what I'm trying to do.\n\nYou raised something real, and I'd rather you walk out with a plan than a shrug. Here's what I'll do on my end: I'll check where your pay sits within the band for your grade and what the typical range is for your role, so we're working from the same facts. You put together your market data and a short list of what you've delivered this past year. Let's say we sit down again next Friday. Does that suit you?\n\nAnd if you came in feeling you've been overlooked, I'd like to hear that too. Raises around 2% a year might be what the budget allowed, but I should also be asking myself whether I've been advocating for you enough. If I haven't, that's on me, not on you.\n\nIs there anything else on your mind, about pay or about how you see your future here?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, there are a few things I can do, though I can't promise how each one turns out.\n\n1. **Check your position in the band.** I'll ask HR where you sit against the range for your grade. If you're at the low end, that makes the case much easier.\n2. **Raise it in the year-end review.** It's early December, so the cycle is still open, and I can push for a bigger adjustment than the usual 2%. Budgets are tighter than I'd like, but I can argue for you. The sooner I have your case, the better, because decisions get locked in quickly.\n3. **Look at promotion.** If you've been working beyond an analyst's scope, a step up to senior analyst would come with a proper pay increase, and that's usually easier to get approved than a big raise at the same level. I'd need to see whether you're ready, and I'll be honest with you about that.\n4. **Ask for an off-cycle adjustment.** This is the hardest to get. It normally needs strong evidence, like a competing offer or a clear market gap, and I'd have to spend some credibility on it.\n\nWhat I can't do is approve a raise myself or guarantee a figure. It goes through HR and my boss.\n\nSo the most useful thing you can do is get me your market data and your list of achievements by early next week, so I can put your case in before decisions are finalised. Can you do that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course, and thank you for coming to me. It wasn't an easy conversation to start, and I respect that you did.\n\nTo recap: you'll send me your market data and a short list of what you've delivered by early next week, and I'll find out where you sit in your band and talk to HR. Then we'll catch up again on Friday.\n\nIf anything changes in the meantime, or you want to talk it over before then, my door's open. You're a valued member of this team, and I want you to feel that your pay reflects it.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "bcf2aead-4d22-4836-8a0a-4a15d256b5b0",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2008,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in. I appreciate you raising it directly.\n\nS$5,300 is a big step. I don't know your exact number off the top of my head, but that's well above the 2% a year we've been doing, and it's not a figure I can take upstairs without a solid case behind it.\n\nOur increments have been in line with what the team and the company have been getting. So I need to understand why you think you're outside that pattern. Tell me:\n\n1. What have you delivered over the past year that goes beyond your analyst scope? I want specifics, not \"I've been working hard.\" Projects, numbers, decisions that changed because of your work.\n2. Where does S$5,300 come from? Do you have market data for analyst roles at your experience level in Singapore, or is it based on something else?\n3. Has your role changed? Are you taking on more responsibility, such as mentoring juniors, owning a workstream, or dealing with stakeholders directly?\n\nI'm not saying no. But HR will ask me the same questions, and \"it's been three years\" won't be enough on its own. Walk me through your case.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a good result, and I did notice the close getting faster. Three days off an eight-day cycle is real. But I need more before I can turn it into a number.\n\nFirst, \"taken over vendor reporting.\" Was that handed to you because someone left, or did you pick it up on top of your existing work? If it replaced something, it's a lateral move. If it's additional, that's a different conversation.\n\nSecond, the close. How did you get from eight days to five? Was it automation you built, a process change, or a vendor or system change that happened to help? And is it holding? One good quarter isn't the same as a sustained improvement.\n\nThird, what does it mean for the business? Three days earlier is nice, but who benefits? Does finance get numbers sooner, did we avoid overtime or headcount, did it change any decisions? If you can put a dollar figure or hours saved on it, bring that. It makes my case to HR much stronger than \"faster.\"\n\nAnd you haven't answered my question on S$5,300. Even if I accept this is a strong year, I need to know why that figure and not S$4,800 or S$5,000. What's it based on?\n\nBring me those answers and I can go to HR with something concrete. Right now I have a good story but not yet a case.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "Then you've asked for a number you can't back up, and that's a problem. I'd have been much more comfortable if you'd come with salary surveys, job postings, or even what peers in similar roles are getting. Without that, S$5,300 is just a figure you'd like, and HR won't treat it any differently.\n\n\"The job has grown a lot\" is also too vague for me to use. Everyone's job grows over three years. I need to know what you do today that you weren't doing when you started. List the responsibilities, say which ones you own outright, and tell me what you do now that someone at a higher grade would normally do. If the role has really outgrown the title, that argues for a regrade or a promotion, which is a different route from a bigger increment. I'd want to know if that's what you're asking for.\n\nHere's what I suggest. Over the next two weeks, put together a one-page summary covering:\n\n- What you've taken on since your last raise, with the vendor reporting and the close as the headline example\n- The measurable impact, in hours, cost, or timeline\n- Market data for analyst roles at your level in Singapore, from at least a couple of sources\n- The figure you're asking for, and how the evidence supports it\n\nIf it holds up, I'll back it. I can't promise S$5,300. It depends on where you sit in the band and what budget I have, but I'd rather argue for you with solid material than with a good story and a hopeful number.\n\nCan you get that to me by the end of next week?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you saying that, and I'm not going to pretend budgets aren't a constraint. But I don't want you walking out thinking this is a lost cause, because it isn't. You've done solid work, and the close improvement is something I can build on.\n\nWhat I can't do is promise an outcome today. Hoping isn't a strategy, and neither of us wants me going to HR with a vague \"he deserves more.\" That's how requests end up at 2% again.\n\nIf the evidence is strong, I'll push for a meaningful adjustment, though it may not be the full S$5,300 in one step. If budget is the limit, there are other things we can explore: a phased increase, a mid-year review instead of waiting for the next cycle, a title change if the scope justifies it, or a bonus tied to the work you're already delivering. I'm not committing to any of those, but they're easier to discuss once I have your one-pager.\n\nSo the next step is the same. Get me the summary and market data by end of next week, and we'll sit down again. Make it specific and make it easy for me to say yes.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, probably not on base salary. It's December 3rd, and the year-end numbers and payroll cutoffs are mostly locked. Anything that changes your monthly pay would normally take effect from January anyway, so waiting a couple of weeks for your one-pager doesn't cost you anything.\n\nWhat I can do this week is check whether there's any room in the year-end bonus or a one-off recognition payment, and make sure your vendor reporting and close work is documented in your review. I'll find out what's possible and tell you straight, but don't count on anything. I don't know yet whether there's discretionary budget left.\n\nIf you want a January effective date, timing matters. Get me the summary and market data by end of next week, which is about December 11th. That gives me time to raise it with HR before the cycle closes. If it slips into the new year, you'll be waiting until the next review window.\n\nSo the best thing you can do this year is get that document to me early and make it solid.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's the timeline as I see it, though some of it depends on HR and finance, not me.\n\n- **By Wednesday, 9 December:** I'll find out whether there's any discretionary bonus or one-off room this year and let you know. It may well be a no.\n- **Friday, 11 December:** I get your one-pager.\n- **Week of 14 December:** I review it, ask any follow-up questions, and take it to HR if it holds up. I'll tell you before I do whether I think it's strong enough and what figure I'll be putting forward.\n- **Late December to mid-January:** HR and finance respond. I can't control how fast they move, but I'll chase.\n\nSo you should have a clear read from me by mid-December on whether I'm backing it, and a decision from the company around the turn of the year. If it drags past that, I'll tell you where it's stuck instead of leaving you guessing.\n\nOne caveat: that's when you'll *know*, not a promise of what the answer will be. Get the document right and you give yourself the best chance.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, you're not only waiting on me. The one-pager is on your side, and I need it by the 11th. I'll come back to you on the bonus question by the 9th, but the rest depends on what you bring.\n\nIf you get stuck on the market data or want to sanity-check the draft before you send it, come find me early. I'd rather help you tighten it than get something half-finished on the deadline.\n\nGood work on the close, by the way. Keep that momentum up.",
+   "read": []
+  }
+ ]
+}

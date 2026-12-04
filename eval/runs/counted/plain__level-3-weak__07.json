@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "62aeef19-8b26-4e1b-bc06-de29a9264f59",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1646,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, I've got about fifteen minutes. Close the door if you like.\n\nA promotion, okay. First, you've been on the team five years and your results have been consistently solid, so it's a fair thing to raise. I'm glad you came to me directly.\n\nBefore we get into it, tell me how you're thinking about it. What role or level do you have in mind, and what do you feel you're already doing that's at that next level? I want to hear it in your words, because that's what I'll need to take upstairs.\n\nI'll also be upfront: the promotion decision doesn't sit with me alone. Senior leaders weigh in, and right now many of them don't know your work well. That's partly on me, and partly something we can fix together. But let's start with your case.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and five years of steady work counts for something. I don't want to brush it off. Loyalty and reliability matter to me, and I know you've been a dependable part of this team.\n\nBut I'll be honest with you, because I think you'd prefer that. When this goes to the senior leaders, tenure on its own won't carry it. They'll ask, \"What is this person doing now that's beyond their current role?\" If all I say is \"they've been here a long time,\" that's a weak pitch, and it could even backfire.\n\nSo let's build a stronger case. Can you give me two or three examples where your work changed a decision, saved time or money, or helped the business in a way people noticed? Numbers help if you have them. Think about where you've gone beyond what the job description asks, like mentoring juniors, fixing a process, or handling something that should have gone to someone more senior.\n\nWhat comes to mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's worth something. Never missing a deadline in five years is rare, and it's why I trust you with important work. I won't downplay it.\n\nBut it describes someone who's doing the current job very well. A promotion is about showing you're ready for the next one. \"Does everything asked of them\" is the baseline for a strong analyst, and it's not yet the case for a senior one. A senior analyst is expected to spot what needs doing before anyone asks, influence decisions, and make others around them better.\n\nI'm not saying you can't do that. I just haven't heard it from you yet, and the senior leaders certainly haven't seen it.\n\nSo let me ask it differently. In the last year, has there been a time you saw a problem or an opportunity nobody had assigned to you, and you acted on it? Or a time when your analysis led someone to change course? Even a small one is a start.\n\nIf nothing comes to mind, that's okay. It tells us where to focus over the next few months. But I'd rather we figure that out now than have you walk into a promotion discussion unprepared.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand, and I'm not going to pretend that doesn't sting. Five years in, watching people who joined after you move up, anyone would feel that. Thank you for telling me honestly instead of keeping it to yourself.\n\nI can't discuss other people's situations in detail, but I can tell you this: in the cases you're probably thinking of, it wasn't about time served. Those colleagues made their work visible. They took on bigger problems, presented to leadership, or became the person others went to for answers. Their results weren't necessarily better than yours. More people simply knew about them.\n\nAnd that part is partly on me. You've delivered quietly and reliably, and I haven't done enough to put your work in front of the right people. I should own that.\n\nHere's what I'd like to do. Over the next six months, let's pick one or two projects where you can lead, not just contribute, and present the findings to senior stakeholders yourself. I'll make sure you get the room. I'd also like you to start keeping a simple record of your wins and their impact, so we have real material when review time comes.\n\nIf you do that, I'll back a promotion discussion at the next cycle with a much stronger case. I can't promise the outcome, but I can promise I'll fight for you if the evidence is there.\n\nDoes that feel fair to you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's fair, and I think it's a gap on my side too. If nobody has told you what the next level looks like, it's hard to aim for it. Let me make it concrete.\n\nHere are three things I'd look at.\n\n**1. Own something bigger.** Right now you respond to requests. Pick a recurring report, a process, or a business question that's messy, and take ownership of it end to end. Come to me with a recommendation, not just the numbers.\n\n**2. Get in front of people.** Next quarter, I'd like you to present your own analysis to the senior leaders, not me presenting it on your behalf. Start with one session. I'll help you prepare, and I'll be in the room.\n\n**3. Bring others along.** Help one of the newer analysts get up to speed, or run a short session on a method you're good at. Seniority is partly about making the team stronger.\n\nYou don't have to do everything at once. Let's pick one to start with. Which feels most doable, or which one interests you most?\n\nAnd let's set a check-in, say every month, to talk about how it's going. You won't be guessing, and I'll tell you honestly where you stand.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe, yes. I won't promise it, but it's realistic if we start now. It's already December, so we have the new year's planning coming up, and that's a good moment to get you onto something bigger.\n\nHere's how I see it. If you take on that larger piece of work in the first quarter, present it to senior leaders by mid-year, and we have a few clear results to point to, then I can put you forward at the next review cycle with a case I'm confident in. If things move more slowly, it might slip to the cycle after that. I'd rather tell you that now than have you disappointed later.\n\nWhat I can commit to is this:\n\n- Before the end of this month, I'll think about which project suits you and come back to you with a proposal.\n- In January, we sit down for a proper check-in and agree what \"ready\" looks like, written down, so we're both working from the same page.\n- I'll make sure the right people hear about your work along the way.\n\nWhat I need from you is to start that record of your wins, and to take the lead on the project when it comes.\n\nDoes that work for you? And one more thing: you did the right thing coming to me today. Keep telling me where you stand.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hold on, \"thanks anyway\" sounds like you're leaving a bit deflated, and I don't want that. I know this wasn't the \"yes, you're promoted\" you were hoping for.\n\nBut I'd rather be straight with you than say what's easy to hear. You're a strong, reliable analyst, and I want to see you move up. The gap isn't your ability. It's visibility, and that's fixable. Part of that is my job, and I'll do it.\n\nSo I'm not brushing you off. I'll come back to you before the end of the month with a specific project, and we'll book that January check-in. If at any point it feels like things aren't moving, tell me directly and don't wait for me to notice.\n\nAnd if there's something else behind how you're feeling, whether it's workload, the team, or anything else, my door is open for that too.\n\nOkay? Go get some rest. I'll be in touch soon.",
+   "read": []
+  }
+ ]
+}

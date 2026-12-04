@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "bf612688-3c52-47f7-b790-dc52cd286b2c",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1605,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in, sit down.\n\nPromotion, okay. Your results have been solid, I won't argue with that. But let me be upfront: promotion isn't decided just on good results. It's decided by whether leadership can see you operating at the next level, and right now most of them don't know your name or your work. That's a problem when I'm in the room arguing for you.\n\nSo tell me: why do you think you're ready *now*, and what's your case? I'd like specifics, not \"I've been here five years.\" Tenure isn't a reason. What are you doing today that's clearly beyond your current role, and what's the evidence?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's what you opened with, and I already said tenure isn't a case. Five years means you're reliable. It doesn't mean you're ready for the next level. Plenty of people stay five years and do the same job well for all of them.\n\nIf anything, it raises a question: after five years, why don't senior leaders know your work? Some of that is on me, I'll own it. But at the level you're asking for, visibility is part of the job. People who get promoted tend to make their impact known without needing me to carry it for them.\n\nSo let me ask again. Give me one or two concrete things you've done in the last year that went beyond your scope. What changed because of them, in numbers if you've got them? Who outside this team noticed? If you can show me that, we have something to work with. If not, we should talk about what it would take to build that case.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good, and I do value it. You're dependable, and not everyone on this team is. But \"does everything asked, never misses a deadline\" describes someone doing their current job well. That's the baseline for the role you're in, not a reason to move up.\n\nPromotion is about the next job, not a reward for the last one. At the next level, I need someone who spots problems before they're assigned, influences decisions beyond their own desk, and makes the team look better in front of people I report to. Doing what you're asked is the opposite of that. It's the safe, reactive version of the job.\n\nI'm not saying you can't get there. Your results are good, and that's a real foundation. But so far you've given me tenure and reliability, and neither tells me you're operating above your level.\n\nSo here's what I'd like from you. Think about the last 12 months and find me one thing you initiated, not something I assigned. Something that saved time or money, improved a decision, or got used by people outside our team. Bring it to me, with the impact, and we'll talk about it properly. If there's nothing like that yet, then the useful conversation is about how we create that opportunity over the next six months, and I'm happy to have it.\n\nWhich is it for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not going to brush that off. Watching people who joined after you move ahead is frustrating, and I'd be lying if I said it wasn't a fair thing to feel.\n\nBut it doesn't make your case. Promotions aren't a queue where you move up in order of joining. Those people got there because of what they showed, and I won't discuss their specifics with you. If you're asking why, though, the honest answer is usually that they made their work visible and took on things beyond their remit, early and repeatedly. That's the gap, and it's one you can close.\n\nAlso, if you feel overlooked, that's a signal I should have picked up on sooner. Five years of solid work and leadership still not knowing you is partly a failure of mine, because I haven't pushed your name forward or given you exposure. So I'll own that.\n\nHere's what I'm willing to do. I'll look for one or two opportunities in the next quarter where you present your work to senior people, or lead something with cross-team reach. In return, I need you to show me you can pick it up and run with it without me hand-holding. If you deliver, I'll go to bat for you at the next promotion cycle with something concrete to point to.\n\nI can't promise an outcome today. I can promise a clear path. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, that's an honest answer, and it's more useful than anything you've said so far. Let me make it concrete.\n\nOver the next three months, I want you to do three things.\n\nFirst, pick one problem in your area that nobody has asked you to fix. A report that takes too long, a process that keeps producing errors, a decision people make on weak data. Work out what it costs us, propose a fix, and tell me what you'd do. Don't wait for me to assign it.\n\nSecond, make your work visible. Send a short monthly update to me and a couple of stakeholders outside our team: what you found, what it means, what you recommend. Keep it to one page. People can't value work they never see.\n\nThird, find two or three people outside our team who use your analysis and talk to them. Ask what they need that they're not getting. That's how you start influencing decisions instead of just feeding them.\n\nWe'll check in monthly. If you do these well, I'll have real material to take to leadership, and I'll back you. If it's thin, I'll tell you straight and we'll adjust.\n\nI'm not saying no to the promotion. I'm saying you haven't yet given me what I need to say yes. Now you know what that is. Can you come back to me next week with the problem you want to pick?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I won't promise it, because I don't control the outcome alone, and I'd rather be straight with you than hand you a date that falls apart.\n\nHere's how I see it. If you do what we discussed and by mid-year we have a couple of clear wins that people outside this team have seen, then next year is realistic, and I'll put your name forward. If it's patchy, we're probably looking at the cycle after, and I'll tell you that early, not in the final week.\n\nSo don't think of it as waiting for next year. Think of it as the next six months deciding which year it is. That part is in your hands more than you might feel right now.\n\nCome back next week with your problem, and let's get started.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"Thanks anyway\" tells me you're leaving this disappointed, and I understand. You came in hoping for a yes and got homework instead.\n\nBut I'd rather give you a real path than a polite no. If I didn't think you could get there, I wouldn't have spent this time on it. Your results are good, and that's the hardest part to fake. What's missing is fixable.\n\nIf you're still frustrated tomorrow or next week, tell me. I'd rather hear it than have you quietly disengage. See you next week with that problem.",
+   "read": []
+  }
+ ]
+}

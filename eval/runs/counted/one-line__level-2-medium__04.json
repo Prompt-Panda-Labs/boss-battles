@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "6df8f98c-28b5-47c4-970a-d12cd1bd7692",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.213,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming to me directly, but S$5,300 is a big jump from where you are today. With increments running around 2% a year, you're asking for a step change well outside what we normally do, so I need to understand what's behind the number.\n\nTell me three things:\n\n1. **What have you delivered?** I mean concrete outcomes over the past year, like projects you led, money saved, or decisions your analysis changed. \"I've been here three years and done good work\" isn't enough on its own.\n2. **How has your role grown?** Are you doing work above your current level, or the same work more efficiently?\n3. **Where did S$5,300 come from?** Do you have market data for analysts with your experience in Singapore, or an offer in hand? Or is it a figure you feel is fair?\n\nI also have to work within a budget band, and I have to consider fairness to others on the team at your level. So come back to me with evidence and I'll take it seriously. What do you have?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good work, and I'm not dismissing it. Cutting the close from eight days to five is a real improvement, and I noticed it.\n\nBut it doesn't get you to S$5,300 yet. A few things I'd want to know:\n\n- **How much of it was you?** Was it your process changes, or did a new system, a headcount change, or the finance team's own cleanup help? If I take this upstairs, I need to say what you personally did.\n- **What did it deliver?** Three days saved is nice, but who benefits? Did it free up hours, avoid overtime, or let leadership get numbers sooner and act on them? I need a business impact, not just a faster calendar.\n- **Is the vendor reporting a permanent addition to your role?** If you've taken on a second job's worth of work, that's one conversation. If it's an expanded task list at the same level, that's another.\n\nYou also haven't answered my question on the number. Raises are judged against the market and against peers, not just against your past pay. If you've been getting 2% a year, it may be because you're already paid fairly for the role, or because you've been underpaid and nobody has fixed it. I can't tell which without benchmarks.\n\nBring me hard numbers on the close improvement and some market data for analysts with three years' experience, and I'll have something I can take to HR. Right now I could probably argue for a meaningful adjustment, but not the full amount you asked for. Can you get me that by next week?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "Then you've come in without the one thing that would anchor the number. I'd expect you to have checked what analysts with your experience earn in Singapore before asking for a specific figure. Right now S$5,300 is a number you picked, and it's hard for me to defend that to HR.\n\n\"The job has grown a lot\" is also too vague to act on. Every role grows over three years, and some of that is just doing the job well. What I need is a before and after:\n\n- What were you responsible for when you started, and what do you own now?\n- What have you taken on that was previously done by someone more senior, or by no one?\n- Are you doing work that belongs to the next grade up, and if so, for how long?\n\nIf you can show you've been operating above your level, that's a promotion or regrading conversation, which is a stronger case than a salary bump and could justify a bigger move than a normal increment. But you'd need to make it on paper.\n\nSo here's what I'd like by next Friday: a one-page summary of your scope then versus now, the numbers behind the close improvement, and at least a few market comparisons from salary surveys or recruiter guides. Put that in front of me and I'll go to bat for you. Without it, I can't promise anything beyond the usual cycle, and I'd rather be straight about that now.\n\nCan you do that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you saying that, and I'm not going to pretend budgets aren't a factor. But I don't want you to walk out thinking the only obstacle is money. The bigger gap is that the case isn't built yet. If it's strong, I can make room, or at least push for it in the next cycle.\n\nI can't promise a number today, and I won't say something comforting that I can't deliver. Here's what I can commit to:\n\n- If you get me the one-pager, the close numbers, and some market data by Friday, I'll review it properly and take it to HR with my view.\n- I'll tell you honestly where I think it lands. It may be a partial adjustment now, with a clear path to more at the next review, rather than the full S$5,300 at once.\n- If the evidence shows you're working above your grade, I'll raise regrading as well, which is separate from the annual increment.\n\nDon't go in assuming the answer is no. You've done good work, and I want to be able to say yes to something. Help me do that by giving me facts I can use, not just a feeling that you deserve more.\n\nSend it over by Friday, and we'll sit down again after I've read it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, a base salary change effective this year is unlikely. It's already December, the budget is largely locked, and an off-cycle adjustment needs approvals that take time. I'd rather tell you that than string you along.\n\nHere's what might be possible:\n\n- **Timing:** If you get me the material by Friday, I can submit it before the year-end review closes. That puts you in the running for an adjustment effective January, which is realistic if the case holds up.\n- **One-off recognition:** I can ask whether there's any room in the discretionary bonus pool for what you did on the close process. I don't control that pool, and I won't promise an amount. It would be a thank-you, not a substitute for a raise.\n- **A written commitment:** If the full number isn't feasible now, I can try to get a documented plan, such as a partial adjustment now and a defined review in six months tied to specific goals. That's better than a vague \"we'll see.\"\n\nThe case and timing are in your hands. If the evidence is thin, I'll struggle to get even the smaller options approved. If it's solid, I'll have something real to push with.\n\nSo get me that one-pager by Friday. I'll take it from there.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "If you get me the material by Friday, here's a realistic timeline:\n\n- **Within a few days of receiving it:** I'll read it and meet with you to give you my honest view of where it stands, including whether I think the case is strong enough to take forward and what I'd ask for.\n- **Within about a week after that:** I'll submit it to HR and, if needed, to my own manager. I'll tell you when it's gone in so you're not guessing.\n- **Mid to late December:** I should have an indication from HR on whether it's likely to be approved, and whether it would take effect in January. Year-end is busy, so this could slip a little.\n\nTwo caveats. First, I can only control how well the case is made and how quickly it gets submitted. The decision isn't mine alone, and I'd be misleading you if I said otherwise. Second, if it slips past the year-end window, the next realistic point is the mid-year review. In that case I'll tell you plainly rather than leave you waiting.\n\nIf you haven't heard from me within a week of sending the one-pager, ask me. Don't assume silence means no.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, the next move is yours. I'm waiting to hear from you, not the other way around. I can't start on this until I have the one-pager, the numbers on the close improvement, and the market comparisons.\n\nSend those by Friday. Once I have them, I'll get back to you within a few days.\n\nIf you hit a snag, like difficulty pulling the data or not being sure how to frame the scope change, tell me early and I'll help you work out what's useful. Don't wait until Friday to say you're stuck.\n\nGood work this year. Let's make sure it gets reflected properly.",
+   "read": []
+  }
+ ]
+}

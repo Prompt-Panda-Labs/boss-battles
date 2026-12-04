@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "a5729a3b-81d0-4ab8-b844-98c5c57b5380",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.7391,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting it that plainly. Before I say anything about this cycle, tell me what you're basing the case on. Which of your recent projects would you point to, and what did they change in numbers?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/when-a-spot-opens.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The 40% is a good number, and I'll check it against the baseline. Hitting deadlines is what I expect from an analyst at your grade, though, so it doesn't set you apart for the next one. Who decided to do that migration, and who did you have to bring along to get it done?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "It only speaks if someone is listening, and the people who sign off on a promotion haven't seen it. You also didn't answer my question about who decided on the migration and who you worked with. Right now I have one good number and a deadline record, and that isn't enough for me to take to the panel.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can't use feeling ready in a promotion discussion, but I'll answer what you're asking. Senior means you own work beyond your own tasks, you make calls that other people rely on, and people above me know your name for the right reasons. On what I've heard so far, I can't put you forward this cycle. What would you do about that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not on what I have today, no. This cycle's timeline is tight, and I'd need much more evidence than one project and a deadline record. I'm not ruling out the next cycle, but I'm not promising anything either.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a better question. Write up the migration on one page: the baseline, the 40%, what you decided yourself, and who relied on the result. Then find a way to show it to the senior people, such as a short slot at the next all-hands. Take on one piece of work that's clearly beyond your own tasks. Come back to me in about three months with that evidence, and I'll tell you honestly where you stand against the senior bar and when the panel next sits.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "I know you will, and I appreciate it, but working hard is what you're already doing. It's the write-up, the visibility and the bigger scope that will change the picture. We've covered a lot, so is there anything you want pinned down before you leave, such as who decides or when the panel sits?",
+   "read": []
+  }
+ ]
+}

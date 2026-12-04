@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "1cd45320-04ea-4d42-a2ae-1dd087173eb6",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1589,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, I've got about fifteen minutes. Close the door if you like.\n\nA promotion, okay. Five years on the team and your numbers have been solid, so it's a fair conversation to have. I'll be upfront though: I can push for you, but the people who make the final call don't see your work the way I do. That's something we need to fix together.\n\nSo tell me, what role or level are you thinking of? And what do you feel you're already doing that goes beyond your current scope? I'd like to hear it in your words before I say more.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that, and I don't take it lightly. Five years is real commitment, and you know how the team works better than most. That counts for something.\n\nBut let me be honest with you, because I think you'd prefer that. When this goes up to the senior leaders, tenure alone won't carry it. They'll ask what's changed in your scope or impact, and why you're ready for the next level now rather than a year ago. If all I can say is \"good results, been here a long time,\" it's a weak case, and they may not even know who you are.\n\nSo I'd like to build a stronger one with you. Can you think of two or three pieces of work from the last year or so where your analysis changed a decision, saved money, or got used outside our team? Specifics and numbers if you have them. Those are what I can put in front of leadership.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "And I'm grateful for that. You're someone I never have to chase, and not every manager can say that about their team. Reliability is why I trust you with the work I give you.\n\nBut I'll be frank with you. Doing everything asked and hitting every deadline is what we expect at your current level. It's why you're rated well, but it's not what gets someone promoted. The next level is about doing things *without* being asked: spotting a problem before anyone raises it, shaping what the team works on, influencing people beyond your own desk.\n\nThat's not a criticism of you. I think part of it is on me, because I haven't given you enough chances to be seen by the senior folks. But you need to meet me halfway.\n\nHere's what I'd suggest. Over the next quarter, pick one problem you think is worth solving, something you've noticed that nobody assigned to you. Own it end to end, and I'll make sure you present it to the leadership group. That gives them a face and a story to attach to your name.\n\nDoes that sound like something you'd want to take on? And is there already something you've had in the back of your mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I won't pretend it doesn't sting. Watching people who came in after you move up while you stay put would bother anyone. It's fair to feel that way.\n\nI can't go into the details of other people's promotions, but I can tell you what usually separates them. In most of those cases it wasn't who joined first. They took on bigger or more visible work, and leadership knew their names. You've been doing good work quietly, and quiet work is easy to overlook. Some of that is on me, because I should have been pushing harder to get you in front of the right people, and I'll own that.\n\nBut I also don't want to sell you a story where it's all about visibility and nothing about what you do next. The gap is real, and it can be closed. It just takes a deliberate move from both of us, not another year of the same.\n\nSo here's what I'm prepared to do. I'll sit down with you this week and map out what the next level actually looks like on our team, so you're not guessing. Then we pick that one project and set a timeline. If you deliver, I'll go to bat for you at the next review cycle, and I'll tell you honestly where you stand along the way, so there are no surprises.\n\nHow does that sound to you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's fair, and it tells me I haven't been clear enough with you. If you don't know what's expected, that's a gap on my side, not a failing on yours. So let me make it concrete.\n\nAt the next level, I'd expect to see three things.\n\nFirst, you bring up problems and ideas yourself. Not \"here's the report you asked for,\" but \"I noticed our churn numbers are being calculated two different ways, and here's what it's costing us.\"\n\nSecond, you make other people better. That could be mentoring a junior, or building a template or tool the whole team uses, so your impact goes beyond your own output.\n\nThird, you work with people outside our team. Talk to stakeholders directly, explain what the numbers mean for their decisions, and not just hand over the analysis.\n\nNow, you don't have to be good at all three tomorrow. But I need to see you reaching in that direction.\n\nTo get started, I'd like you to think about something small. What's one thing in your work that frustrates you, or that you think we do inefficiently? Don't overthink it. Come back to me by the end of next week with whatever you've got, even if it's rough, and we'll shape it together.\n\nAnd for what it's worth, I wouldn't have this conversation with you if I didn't think you could get there.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I won't promise it, because I can't, and I'd rather be straight with you than say yes and let you down later. But it's not unrealistic.\n\nWe're already in December, so the next cycle is closer than it sounds. If you pick your project by the end of next week, you could have something real to show by mid-year. That's enough time for leadership to see your work and for me to make a proper case. If it comes together faster, even better.\n\nWhat I can commit to is this. We check in once a month, fifteen minutes, just on this. I'll tell you honestly how it's tracking and what's still missing. If by mid-year you're clearly there, I'll push hard for next year's round. If you're close but not quite, I'll tell you that too, and what the last gap is, so you're not left guessing again.\n\nWhether it's next year really depends on what you do in the next few months. I think you can do it, so let's get started.\n\nCome find me end of next week with your idea. Even half-formed is fine.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hold on, \"thanks anyway\" doesn't sound like you're walking out feeling good, and I'd rather not leave it there.\n\nI know this wasn't the answer you came in for. You wanted a yes or at least a clearer timeline, and I gave you homework instead. That's frustrating after five years, and I understand if it feels like the goalposts are moving.\n\nBut I'm not saying this to brush you off. If I thought you weren't promotable, I'd tell you. I'm telling you what's missing because I think you can fix it, and because I'd rather you hear it from me now than find out at review time.\n\nYou did the right thing by raising this with me. Plenty of people stew about it for years and then resign. I'd much prefer to work on it together.\n\nSo take the weekend, don't overthink it, and let's pick this up next week. And if something's bothering you before then, my door's open. Just message me.",
+   "read": []
+  }
+ ]
+}

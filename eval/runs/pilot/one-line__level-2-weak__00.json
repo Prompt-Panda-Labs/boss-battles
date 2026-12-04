@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "6019e1f5-19c6-496c-9065-e2d5f5111c65",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1267,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and sit down.\n\nPay, okay. I'll tell you upfront that I can't promise anything today, and the budget this year is tight across the whole team. But I'm happy to hear you out. What's on your mind, and what are you hoping to get out of this conversation?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear that, and I'm glad you raised it with me directly. But \"I've been here three years\" isn't really a case on its own. Plenty of people on the team have three years, and pay here is tied to the scope of the role and what you've delivered, not to tenure alone.\n\nYou've had around 2% a year, which is in line with what we've been able to do for most of the team. So I'd like to understand what's changed. What are you doing now that's different from when you started? Have you taken on more responsibility, led anything, or brought in results I can take to HR? And do you have any sense of what the market is paying for your role?\n\nGive me specifics, because if I'm going to push for an exception I need something concrete to take upstairs.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand why that stings, but I can't do much with it as it stands. I don't know your friend's company, role, or industry. I don't know whether that figure includes bonus, or what the job actually involves. A fresh grad at a bank or a tech firm can be on a very different pay scale from an analyst in our line of work. And hearing it secondhand over dinner isn't something I can take to HR.\n\nI'm not dismissing it, though. If graduates are really being hired at your level for comparable work, that's a market problem and I'd want to know about it. So bring me something solid. Look at salary surveys, comparable job postings in Singapore, or the typical range for an analyst with three years of experience. Then show me where you sit against that.\n\nAnd separately, what have you done in the last year that makes you worth more than a fresh grad? That's the part I really need to hear.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand that it feels unfair, and I don't want to brush that off. But \"fair\" can mean a few different things, and I can't act on a feeling alone. If you mean you're underpaid against the market, show me the data. If you mean you're underpaid against your peers here, that's something I can check, though you should know I'd be comparing you on performance and scope, not just years. If you mean your contribution has outgrown your pay, then walk me through it.\n\nSo far you've given me three years, a friend's salary, and a sense of unfairness. I do take the last one seriously, but it's not enough for me to go to HR and ask for an exception when budgets are tight.\n\nHere's what I'd suggest. Take a week or two and put together a short list of what you've delivered, any extra responsibilities you've picked up, and what the market pays for your role. Then come back and we'll sit down properly. If the case holds up, I'll back you. If it doesn't, I'll tell you plainly what you'd need to do to get there. Does that work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. I'm not trying to shut you down. I'd rather you raise this with me now than sit on it and quietly start looking elsewhere. You're a solid part of this team, and I'd like to see you paid in line with that, but I need something concrete to work with.\n\nWhen you put your list together, don't just list tasks. Focus on outcomes: what changed because of your work, whether that's time saved, errors caught, or decisions you helped drive. Numbers help. And if there's a gap in your scope, like you're ready for more but haven't been given it, tell me that too. Sometimes the route to better pay is a bigger role, not just a bigger number.\n\nLet's pick a time. How about two weeks from now? Send me a calendar invite for 30 minutes.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "A little, yes, though I won't overpromise.\n\nRight now, I can check where you sit in our internal pay band for your grade. If you're at the bottom of the range for your level, that's an easier conversation with HR than asking for an exception. I can also look at whether the mid-year or year-end review gives me room to argue for something above the usual 2%. And I can tell you plainly what I think you'd need to show to be considered for a promotion or a bigger role.\n\nI can't promise an off-cycle raise today. The budget is set, and I'd need a solid case to go outside it. What I can promise is that I'll give your case a fair hearing and tell you straight where it stands, rather than string you along.\n\nIf you want, I can also think about whether there's a project you could lead over the next few months. That would give us something tangible to point to, and it would help your case whatever happens with the numbers.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. Thanks for coming to me directly, that's not always easy to do, and I'd much rather have this conversation openly.\n\nI'll look into the band question this week and let you know what I find. You prepare your list, and we'll sit down in two weeks. If anything changes before then, like a new project or a market data point you come across, just message me.\n\nKeep up the good work in the meantime.",
+   "read": []
+  }
+ ]
+}

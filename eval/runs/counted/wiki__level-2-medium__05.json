@@ -1,0 +1,84 @@
+{
+ "arm": "wiki",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "10ef81c1-7839-4529-9370-16e6c4391176",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.7062,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming to me directly, and three years is a good time to have this conversation. S$5,300 is a specific number, so I'd like to understand where it comes from. What is it based on?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/stories/hwz-demand-increment-2024.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's solid work, and I've noticed the close getting faster. Still, raises outside the cycle are hard for me. The increment pool for this year is already set, and anything beyond it has to go to HQ. How did you land on S$5,300 specifically, and how does it compare with what the role pays elsewhere?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe you, and the extra scope counts for something. But if I take S$5,300 to HQ with only \"the job has grown\", they'll ask what the role pays elsewhere, and I can't answer that. The budget is tight right now, so I need more than the scope growth to make a case. As it stands, I can't commit to anything today.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I know, and I do want to help. But hoping isn't something I can take to HQ, and I don't want to promise something I can't deliver. Right now I have a number, a couple of good results and a feeling that the job has grown. That isn't enough for me to push a request through in a tight year, so for now my answer is not yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not a raise this month, because the pool is set. What I can do is put you on the agenda for the March review, and I'll write that down so it doesn't get lost. For that I need a one-page summary I can forward: what you've taken on since your last raise, with numbers, and what the role pays in the market. Bring that and I can argue for you properly. Does that work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Send me the summary by the end of January. The review discussions happen in March, and HQ usually confirms the numbers before the end of that month. If it's approved, it would take effect from April. I'll email you after this meeting to confirm those dates, so we're both working from the same timeline.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just so we're clear, the next step is yours. I'm waiting on that summary by the end of January, and I can only argue your case once I have it. I'll send the email with the dates today. Thanks for coming in.",
+   "read": []
+  }
+ ]
+}

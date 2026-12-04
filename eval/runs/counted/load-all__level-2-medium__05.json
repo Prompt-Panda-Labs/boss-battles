@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "0398ee3b-18c8-456f-9f9e-f40565af18df",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1941,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming to me directly, I appreciate that. S$5,300 is a sizeable jump from where you are now, so help me understand it. What is that number based on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a good result, and going from eight days to five is something I can take upstairs. But it tells me what you've delivered, not why S$5,300 is the right figure. What are you seeing for analyst roles at your level in the market?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I don't doubt the job has grown, and the close improvement counts for something. But without market figures I can't tell if S$5,300 is reasonable or just a number, and I'd struggle to defend it to HR. Our salary review feeds into the March cycle, so if you come back with data for comparable roles plus a short list of what you've taken on since your last raise, I can put a proper case forward. Would you be able to do that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I do hear you, and I'd like to help, but I can't promise anything on hope alone. What I can do is take a proper case to the March review, and for that I need market figures for your role and a short summary of what you've taken on, including the close going from eight days to five. Can you get that to me by the end of January? Then I'll know what I'm taking upstairs and can tell you what's realistic.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, no. This year's budget is already closed and I can't go to HR with only a number. What I can do is agree on a timeline now: you send me the market data and your summary by end of January, I'll put it into the March review, and I'll tell you where it lands. Shall I confirm that by email so it's on record?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I'd expect to have a decision for you by the end of March, once the review closes. I'll also give you a read by mid-February on whether the case looks solid, so you aren't left waiting with nothing. I'll send an email today with those dates and what I need from you, so we're both clear.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good, but remember that the data and your summary by end of January are what I'll be working from, so please don't wait on me for that part. Send it over when you have it, and if anything's unclear on what I need, just ask. I'll get the email out to you today.",
+   "read": []
+  }
+ ]
+}

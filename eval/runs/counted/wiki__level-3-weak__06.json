@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "db73c123-a3f4-407d-ac68-15958c96c3b4",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6614,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes before my next call. Is this about the promotion cycle? Go ahead.",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/when-a-spot-opens.md",
+    "wiki/objections/time-served-isnt-merit.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, five years is a long time, and I appreciate that you've stayed. But I need something I can act on. Can you tell me what you're asking for, and why now? Keep it short, because I'm about to go into another meeting.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good, and I do notice it. Reliable is what I'd expect from someone in your seat, though. A promotion is about doing the next job, not doing this one well. Is there anything you've taken on beyond your current scope?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm sorry it feels that way. But I can't compare you with other people's cases, and I can't promote anyone because they feel demoralised. If I did, it wouldn't be fair to anyone, including you. I'm still waiting to hear what you've done at the next level. Can you give me a couple of examples, with numbers if you have them?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I'd rather you ask it than guess. It's not more hours or more deadlines. It's showing me where you already make decisions, lead work or influence people beyond your own tasks, and what difference that made. Pick two or three examples and send me a short email. Then we can talk about what the next level needs from you and when.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I can't say \"next year\" yet, because I don't know what the case looks like. Right now I have five years of reliable work, and I can't take that to anyone above me. Send me those examples this week. Then I can tell you what the bar is, who decides and when the next cycle closes. After that we can talk about timing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Don't say \"thanks anyway\" like it's a no. It's a \"not yet\", and you now know what I need to see. Send me the email, and I'll make time to go through it with you. I do want to see you grow here.",
+   "read": []
+  }
+ ]
+}

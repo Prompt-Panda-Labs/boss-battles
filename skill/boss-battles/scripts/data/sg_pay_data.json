@@ -1,0 +1,55 @@
+{
+  "_generated": "2026-12-03 by pipeline/collect_facts.py",
+  "cpi_all_items_2024_base": {
+    "values": {
+      "2015": 85.046,
+      "2016": 84.596,
+      "2017": 85.084,
+      "2018": 85.457,
+      "2019": 85.942,
+      "2020": 85.794,
+      "2021": 87.781,
+      "2022": 93.163,
+      "2023": 97.666,
+      "2024": 100.0,
+      "2025": 100.903,
+      "2026": 102.785
+    },
+    "estimated_year": {
+      "year": 2026,
+      "index": 102.785,
+      "months_used": 10,
+      "method": "average of Jan-Oct 2026 vs same months 2025, applied to the 2025 annual index"
+    },
+    "source": "SingStat Table Builder M213801 (annual) and M213751 (monthly)",
+    "url": "https://tablebuilder.singstat.gov.sg/api/table/tabledata/M213801"
+  },
+  "ges_overall_median_monthly_sgd": {
+    "about": "Fresh graduates in full-time permanent jobs, joint autonomous universities Graduate Employment Survey, gross monthly median (basic + overtime + commissions + fixed allowances; excludes employer CPF and bonuses).",
+    "values": {
+      "2023": 4317,
+      "2024": 4500,
+      "2025": 4500
+    },
+    "notes": "The original 2023 release (4 universities, ~12,300 graduates) said S$4,313; later coverage of the 2024 survey restates 2023 as S$4,317, which keeps the series consistent. The 2026 survey is due around Feb-Mar 2027.",
+    "sources": [
+      "https://www.moe.gov.sg/api/media/b26f8eed-8a89-47e3-b82f-c2c239786342/Joint-Web-Publication-GES-2025.pdf",
+      "https://www3.ntu.edu.sg/corpcomms2/Documents/2025/02_Feb/STonline_250224_GES.pdf",
+      "https://ntu.edu.sg/news/detail/higher-salaries-for-the-class-of-2023"
+    ],
+    "checked": "2026-12-03"
+  },
+  "typical_raise_pct": {
+    "about": "Median salary-increase budget for Singapore employers (WTW Salary Budget Planning; excludes zero increases and promotion increases). Individuals vary widely around it.",
+    "values": {
+      "2024": 4.0,
+      "2025": 4.0,
+      "2026": 3.9
+    },
+    "sources": [
+      "https://www.wtwco.com/en-ph/news/2026/07/philippines-employers-focus-on-workforce-stability-and-reward-investments-beyond-salary-increases",
+      "https://www.wtwco.com/en-sg/news/2025/07/salary-increases-in-asia-pacific-including-singapore-remain-stable-amidst-global-uncertainties"
+    ],
+    "checked": "2026-12-03 (search summaries; open the pages before publishing)"
+  }
+}

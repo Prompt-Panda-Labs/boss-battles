@@ -1,0 +1,64 @@
+{
+  "level": "3",
+  "model": "claude-sonnet-5-5",
+  "session": "967a0e74-7ceb-4f46-ba83-78d7742e9ef5",
+  "cost_usd": 0.143,
+  "turns": [
+    {
+      "speaker": "player",
+      "text": "[the quick version, pasted]"
+    },
+    {
+      "speaker": "chat",
+      "text": "Welcome to Boss Battles. You ask, I play the boss, then I step out and score you. Three quick questions:\n\n1. **Which level?**\n   - **1:** Annual leave (default: 4 months into a new job, wanting 3 days off for a cousin's wedding in 6 weeks)\n   - **2:** A raise (default: 3 years in, ~2% raises a year, and a fresh grad now starts on what you earn after inflation)\n   - **3:** A promotion (default: 5 years in, strong results, but few senior people have seen your work)\n\n2. **Your situation:** use the default for that level, or tell me your own details (role, tenure, what you're asking for)?\n\n3. **Live whispers:** on or off? Whispers are a one-line nudge before each boss reply. I suggest **on** if this is your first time.\n\nReply with something like \"Level 2, default, whispers on\" and we'll start. During the battle, type `pause` to ask the coach a question or `end` to stop and get your debrief."
+    },
+    {
+      "speaker": "player",
+      "text": "Level 3, the default situation, whispers off."
+    },
+    {
+      "speaker": "chat",
+      "text": "**Level 3: Promotion. Default situation. Whispers off.**\n\n*Scene: You're 5 years in with strong results, but few senior people have seen your work. You asked your manager for 15 minutes, and you're now in a small meeting room.*\n\n---\n\n**Boss:** \"Hi, come in, sit down. I've got a hard stop in 20 minutes, so what did you want to talk about?\""
+    },
+    {
+      "speaker": "player",
+      "text": "I'd like to be put forward for manager in the next cycle."
+    },
+    {
+      "speaker": "chat",
+      "text": "**Boss:** \"Okay, I appreciate you saying it straight. Can I ask what's behind the timing? You've done solid work, but I'd like to hear why you think you're ready now.\""
+    },
+    {
+      "speaker": "player",
+      "text": "I've cut our reporting cycle from ten days to six, and I mentor the two juniors on the team."
+    },
+    {
+      "speaker": "chat",
+      "text": "**Boss:** \"That's good, and the turnaround improvement is real. But that's mostly doing your current job very well, and mentoring two juniors isn't quite the same as managing people. I'm not sure that's enough to put you forward this cycle.\""
+    },
+    {
+      "speaker": "player",
+      "text": "What exactly would you need to see to put me forward, and who makes the final decision?"
+    },
+    {
+      "speaker": "chat",
+      "text": "**Boss:** \"Fair question. Broadly, I'd want to see you making decisions that affect more than your own work, like owning something across teams or handling a people issue, and have a couple of senior people who can speak to it first-hand. Final call sits with the department head and HR in the review panel, and right now they barely know your name.\""
+    },
+    {
+      "speaker": "player",
+      "text": "Could you put that in writing, with a date for us to review it?"
+    },
+    {
+      "speaker": "chat",
+      "text": "**Boss:** \"Yes, I can do that. I'll send you a short note by end of next week with the criteria and what the panel looks at, and let's put a review in the diary for early February. I'll be honest, there's also talk of some restructuring, so I can't promise what the manager slots will look like next cycle. But if you're building the case, I'd rather it's on paper.\""
+    },
+    {
+      "speaker": "player",
+      "text": "end"
+    },
+    {
+      "speaker": "chat",
+      "text": "## Debrief\n\n**Outcome:** partial. You didn't get \"put forward this cycle\", but you left with written criteria and a review date. **Score:** 83/100\n\n| Check | Score | Why |\n|---|---|---|\n| Clear ask | 2 | You named the role and the cycle in your first line. |\n| Evidence | 1 | The 10-to-6-day figure is concrete, but it's current-job work, not next-level work. |\n| Their side | 1 | Asking who decides showed you understand the process, but you didn't offer to help with the boss's constraints. |\n| Pushback | 2 | After \"not enough\" you asked what would change the answer instead of arguing. |\n| Next step | 2 | You secured written criteria and a February review. |\n| Tone | 2 | Calm, direct and collaborative. |\n\n**Best line:** \"What exactly would you need to see to put me forward, and who makes the final decision?\"\n\n**Try next:** Before February, take on one cross-team piece of work and offer your boss a one-page summary of it that they can forward to the department head. Say something like, \"Could I present this to the panel, or could you share it with them?\"\n\n**What the boss was hiding:** a Not-yet boss with a rumoured restructure. It showed in the last reply (\"talk of some restructuring\").\n\n**Where this came from:** the wiki pages and real stories come with the full version, so I haven't cited any here.\n\n**Progress to save:** paste this into your own `progress.md`.\n\n```\n| # | Date | Level | Boss type | Whispers | Score | Clear ask | Evidence | Their side | Pushback | Next step | Tone | Outcome |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 2026-12-04 | 3 | Not-yet | off | 83 | 2 | 1 | 1 | 2 | 2 | 2 | partial |\n\n### Round 1\n- Best line: What exactly would you need to see to put me forward, and who makes the final decision?\n- Try next: Take on one cross-team piece of work and offer your boss a one-page summary to forward to the department head.\n```"
+    }
+  ]
+}

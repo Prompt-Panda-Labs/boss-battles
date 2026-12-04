@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "0a674424-1b5d-4beb-87ae-70a5cedd59da",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2116,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it, I'd rather you ask me directly than stew on it. Three years is a good run, and I know your increments haven't been big.\n\nS$5,300 is a meaningful jump from where you are now, so I'll need your case for it. I'm not trying to be difficult. I'll have to defend the number to HR and to my own boss, and \"it's been three years\" won't carry it on its own.\n\nCan you walk me through:\n\n1. **What you've delivered**: projects you've owned, impact on the team or business, anything you've taken on beyond your scope.\n2. **Why this number**: have you looked at market benchmarks for analysts at your level in Singapore? Or is there a role or responsibility change you're expecting?\n3. **Where you see yourself**: are you looking to grow into a senior analyst role, or is this mainly about pay catching up?\n\nI'll be upfront: this year's budget was tight, and the usual merit pool is in the low single digits. If the full amount isn't doable at once, there may be other options, like a mid-year review, a promotion track, or a phased increase. But I want to hear your case first.\n\nCan you send me a short summary of your key contributions this year by end of next week? That will give me something concrete to take upstairs.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a solid result. Cutting the close from eight days to five is something Finance and the regional leads actually notice, and I know the vendor reporting wasn't in your original scope. I'm glad you brought it up.\n\nI need a bit more to make it land upstairs:\n\n- **How did you do it?** Was it automation, a process redesign, or fixing handoffs with other teams? If you built something reusable, that's a stronger story than \"worked harder.\"\n- **What did it free up?** If three days a month came back to the team, or it let Finance report earlier, put a number on it. Hours saved, cost avoided, fewer errors, anything measurable.\n- **Is it sustained?** Has it held at five days for several months, or was it a one-off?\n- **What does vendor reporting involve now?** If you're running it end to end, that's a real change in scope, and it supports a case for a bigger adjustment than a normal merit increase.\n\nI'll be honest about the other side too. Process improvement is good evidence, but 5,300 is still a big step up, and I'd like to see how that sits against what analysts at your level earn in the market. Do you have any benchmarks, or have you spoken to anyone who can speak to that?\n\nIf you can get me the specifics in writing, I'll take it to HR and push for a proper adjustment, not just the standard percentage. I can't promise 5,300 today, but I think you have a real case to build on.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I agree the job has grown. You're doing more than the role was scoped for, and I won't pretend otherwise. But \"it's grown a lot\" is a feeling until we can show it, and HR will ask for evidence. The market data matters too, because it decides whether I'm arguing for a correction or for a stretch.\n\nHere's what I'd suggest before we meet again:\n\n1. **Do a quick market check.** Look at salary guides from firms like Robert Walters, Michael Page, or Randstad, plus job postings and any recent offers you've seen. You need a realistic range for an analyst with three years' experience and vendor reporting ownership. If 5,300 sits inside it, great. If it's above, we should know that now.\n2. **Write down the growth.** Compare your duties at the start with what you do today: what you've added, what you now own, who you work with, and what you handle without supervision. A before-and-after list is more persuasive than a general claim.\n3. **Combine it with the close result.** The pitch is \"I took on more, delivered a measurable improvement, and my pay hasn't kept up.\" That's a case I can carry upstairs.\n\nI'd rather you go in prepared than have me take this to HR and get shot down because we didn't have the numbers. If the evidence holds up, I'll back you, and if the gap is real, I'll push for more than a standard 2%.\n\nCan we sit down again in a week or two once you've pulled that together?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I appreciate you saying it that way. You've been patient for three years, and I don't want you to leave this conversation thinking nothing will happen.\n\nI can't promise 5,300. I don't control the budget, and I'd be lying if I said I could guarantee a number. What I can promise is this:\n\n- **I'll take your case upstairs.** Once you send me the market check and the before-and-after of your role, I'll raise it with HR and my own boss, and I'll argue for an adjustment beyond the usual 2%.\n- **I'll look at alternatives if the full amount isn't possible.** That could mean a smaller increase now with a firm review in six months, a title change to reflect the added scope, or a one-off bonus for the close improvement. None of these is the same as what you asked for, but they're not nothing.\n- **I'll give you a straight answer.** If the answer is \"not now,\" I'll tell you why and what it would take to get a yes, not a vague \"maybe next year.\"\n\nOn your side, bring me the numbers and keep the close at five days. If you ever have a sense that things aren't moving, tell me early rather than letting it build.\n\nYou've earned a real conversation about this, and I'll make sure you get one. Let's pick a date now so it doesn't drift. Does next Thursday work for a follow-up?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, not much on base salary. It's early December, and this year's merit cycle and budget are mostly locked. Anything I push through on a mid-cycle adjustment would need exceptional approval, and I don't think I'd win that without the market data in hand.\n\nBut there are a few things I can try before the year ends:\n\n1. **A one-off recognition payment.** I can ask for a discretionary bonus or spot award for the close improvement and the vendor reporting work. It's not a raise, and it doesn't fix your base, but it's the one lever that sometimes has room left in December. I'll ask this week and tell you what I hear.\n2. **Getting you into the next cycle early.** The January or February review is when the real conversation happens. If I submit your case now, with the numbers and a recommendation above the standard increase, you'll be at the front of the queue and not an afterthought.\n3. **Asking for the increase to be effective from 1 January.** If approval takes a few weeks, I'll push for it to apply from the start of the year so you don't lose out on timing.\n\nI'd rather give you a small, real answer than a big promise I can't keep. I'll check on the one-off payment first, and I'd still like to meet Thursday so we can start building the case for the new year.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's how I see the timing:\n\n- **One-off payment:** I'll raise it with HR and my boss by the end of this week. I should have a yes, no, or \"unlikely\" by around 11 December, before people start going on leave. If it's a yes, it would normally come through with the December or January payroll.\n- **Our follow-up meeting:** Thursday, 10 December. By then you should have the market check and your before-and-after list, and I'll tell you where the bonus request stands.\n- **The base salary decision:** This depends on when the annual review window opens. It usually runs in January and February, so I'd expect an answer by end of February. I'll find out the exact dates and confirm them with you on the 10th, along with whether an effective date of 1 January is realistic.\n\nIf anything changes, I'll tell you when I hear it and not wait for our meeting. And if I haven't updated you by the 11th, feel free to chase me. I'd rather you ask than sit wondering.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for handling this so professionally. You made a clear ask and backed it with real results, and that makes it much easier for me to go to bat for you.\n\nTo recap, I'll raise the one-off payment with HR this week and let you know by 11 December. On Thursday the 10th, we'll go through your market check and role summary, and I'll confirm the review timeline. In the meantime, keep the close on track. It's your strongest evidence.\n\nI can't guarantee the outcome, but I'll make sure your case gets a proper hearing. Talk to you Thursday.",
+   "read": []
+  }
+ ]
+}

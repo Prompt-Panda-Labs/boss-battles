@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "fe69a94f-8bd1-4c01-9a0f-a18a4d483632",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1292,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I have a few minutes. Come in and have a seat.\n\nPay, I assume you mean a raise. I'll be upfront: I've got limited room this cycle, and budgets are tight across the whole team. But I'm willing to hear you out. What's your case?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "Three years is a good run, and I'm glad you've stayed. But tenure alone isn't a case for a raise. Plenty of people on the team have been here just as long, and I can't adjust one person's pay on \"I feel like I should be earning more.\"\n\nWhat I need from you is specifics. What have you delivered in the last year that goes beyond your job scope? Have you taken on work that used to sit at a more senior level? Do you have any numbers on market rates for analysts with your experience here in Singapore? Bring me something concrete and I can take it upstairs. Without it, I'm just asking HR for a favour.\n\nSo what do you have?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's one data point, and I can't do much with it. I don't know your friend's company, industry, or role. A fresh grad at a bank or a tech firm can easily out-earn an analyst here, and that's a different market from ours. I also don't know if you're comparing base salary or total package, with bonus, AWS, and so on. Hearing \"my friend makes about the same\" doesn't tell me you're underpaid.\n\nI'm not brushing it off completely. If our pay for your level is out of line with the market, I'd want to know. But then I need real benchmarks, like salary survey data, comparable job postings, or what the market pays analysts with three years of experience. That's a much stronger case than a friend's paycheque.\n\nMore to the point, a comparison to someone else doesn't show what *you've* done. Your raises have been around 2% a year because your performance ratings have been solid, not standout. If you think that's wrong, tell me why. What's the strongest thing you've done this past year?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear that you feel that way, and I don't want to dismiss it. But \"fair\" is doing a lot of work in that sentence, and I can't take it to finance or HR. If I walk in and say \"my analyst thinks it's not fair,\" the first question will be \"based on what?\" and I'd have nothing to answer with.\n\nSo let's make this useful. Here's what I'd suggest: spend the next week or two putting together a short list. First, your concrete contributions over the past year: projects you led, errors you caught, time or money you saved, anything where you stepped up beyond your scope. Second, a few real market benchmarks for analysts at your level in Singapore. Third, a specific number you're asking for, with your reasoning.\n\nBring me that, and I'll give it a fair read and tell you honestly where I land. If it's strong, I'll fight for it. If there are gaps in your performance, I'll tell you what they are and what you'd need to do to close them.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. I'm not trying to shut you down. I'd rather you leave with a clear plan than a vague \"we'll see.\"\n\nLet's say we meet again in two weeks. That gives you time to pull your examples together and get some real numbers. If you want help figuring out what counts as strong evidence, ask me. I'd rather you come in well prepared than have to turn you down.\n\nOne more thing: don't undersell yourself. You've been solid for three years, and I'd like to keep you. But I can only go to bat for you with facts. Put the list together and send me a calendar invite when you're ready.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. Right now, not much on the money side. Off-cycle raises are rare here, and I'd need a strong justification to even ask for one. I'm not going to promise something I can't deliver.\n\nThere are a few things I can do without a business case:\n\n1. **Check your salary band.** I can find out where you sit in the range for your grade. If you're near the bottom, that helps your argument. If you're near the top, it tells us the real issue is promotion, not a raise.\n2. **Give you a clear picture of what \"exceeds expectations\" looks like.** Your 2% raises reflect solid ratings. If you want more, I can tell you what it would take to move up a tier, and I can point you toward work that makes that visible.\n3. **Put you on higher-profile work.** If there's a project that stretches you and gets noticed by people above me, I'll look for a place for you on it. No guarantees, but it builds the case.\n4. **Make sure your case gets in front of the right people at the next review cycle,** if it's solid.\n\nNone of that is a raise today. But it's a real path. Do you want me to look into the salary band first?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. I'm glad you came to me and raised it directly. That's better than stewing on it.\n\nI'll check on the salary band and let you know by end of next week. In the meantime, start on that list of your contributions. Even rough notes will help.\n\nKeep up the good work, and we'll talk again in two weeks.",
+   "read": []
+  }
+ ]
+}

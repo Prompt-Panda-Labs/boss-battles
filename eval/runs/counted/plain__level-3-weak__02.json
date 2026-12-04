@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "cbc9843f-d5b5-4430-852d-4a18e336042b",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1724,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, I've got about fifteen minutes. Have a seat.\n\nFive years on the team is a long time, and your results have been consistently solid, so I'm glad you're raising this. Tell me where you're at. What role are you thinking of, and why do you feel now is the right time?\n\nI'll be upfront about one thing. Promotions here aren't decided by me alone. They go through a calibration with the senior leaders, and many of them haven't seen your work directly. That's partly on me, and we can talk about how to fix it. But I'd like to hear your case first, in your own words.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I don't take five years lightly. It shows commitment, and the team relies on you.\n\nBut I'd be doing you a disservice if I didn't say this: when this goes to calibration, tenure on its own won't carry it. Leaders will ask what you're doing now that's different from what you were doing two years ago, and what the next level looks like for you. \"Been here the longest\" isn't a case they'll rally behind.\n\nThe good news is you have material to work with. Your results are strong. So let's build the case around that.\n\nCan you walk me through two or three pieces of work from the past year that you're proudest of? I'm looking for the problem, what you did, and what changed because of it. Numbers if you have them, like money saved, time cut, or decisions that were influenced. Also, where have you gone beyond your analyst scope, like mentoring juniors, leading a project, or working with other teams?\n\nOnce I know that, I can see how strong the case is, and we can work out how to get it in front of the right people.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's worth something, and I won't brush it aside. Reliability is why I don't worry about your work, and not every analyst can say that.\n\nBut let me be straight with you, because I'd rather you hear it from me than from the calibration room. Doing everything asked and hitting every deadline is what we expect at your current level. A promotion is about showing you're already operating at the next one. That usually means spotting problems before anyone asks you to, shaping decisions instead of just supporting them, and having others look to you for direction.\n\nI'm not saying you aren't doing that. I'm saying I haven't heard it from you yet, and the senior leaders certainly haven't seen it. If all I can tell them is \"reliable and on time\", they'll say \"great, keep it up.\"\n\nSo let me ask it differently. Has there been a time in the last year or two when you went past what was asked? Maybe you found an error, suggested a better way to do something, or your analysis changed what a stakeholder decided. Even a small example is a start.\n\nIf nothing comes to mind, that's okay. It tells us what to work on. I can help you find a project in the next six months that gives you that visibility, and then we'd have a real case to take forward. But I need to know where we're starting from.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see why that stings, and I'm not going to pretend it doesn't. Five years in, watching people who started after you move ahead would bother me too.\n\nI won't discuss other people's cases, but I can tell you how it generally works. Promotions follow scope and visibility, not start dates. Someone who joined later but took on a bigger project, led something that got noticed, or kept leadership informed can move faster than someone with quiet, steady output. That's not always fair, and I'm not going to tell you it is. But it's how the process works.\n\nPart of this is on me. Your work has been good, and I haven't done enough to put it in front of senior people. That's something I can fix.\n\nI don't want you to leave feeling this is just about other people being luckier. The gap isn't your ability. It's that your impact hasn't been visible, and we can change that.\n\nSo here's what I'd like to do. Over the next few weeks, let's pick one or two pieces of work that matter to the business, and you present them directly to the leadership group. Then, in our next one-on-one, we'll write down what the next level requires and where you stand against it. If it looks like you're close, we'll aim for the next promotion cycle and I'll back you in calibration.\n\nDoes that sound fair to you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair thing to say, and it's on me. If you don't know what the next level looks like, I haven't explained it well enough. Let me make it concrete.\n\nHere are three things I'd focus on.\n\n**1. Pick one problem and own it.** Not a task I assign, but something you've noticed that's slow, costly, or unclear in our area. Come to me with the problem and a proposed fix. It doesn't need to be big. What matters is that it started with you.\n\n**2. Get in front of people outside our team.** Next time one of your analyses feeds into a decision, ask to present it yourself instead of me passing it up. I'll find you a slot in the next monthly review. Start small, and it'll get easier.\n\n**3. Help others get better.** Take on a junior, or run a short session on a method you use well. Seniors are expected to raise the people around them, not just their own output.\n\nYou don't have to do all three right away. Start with the first one. Think about it this week and bring me one idea at our next one-on-one. It can be rough.\n\nAnd you're not behind because you're incapable. You've had five years of strong, steady work. We just need to point some of it in a direction that gets noticed.\n\nDoes that feel doable? And if something's holding you back, like workload, confidence, or not knowing where to start, tell me. I'd rather know.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe, and I'd rather be honest than promise something I can't deliver. Next year is possible, but it depends on what we can show between now and then. With the calibration timeline, I'd say the realistic target is the mid-year cycle, or year-end if that takes longer. I won't guarantee it, but I'll back you fully if the evidence is there.\n\nHere's what I'd suggest:\n\n- **Next one-on-one:** you bring me one problem or improvement idea, even a rough one.\n- **By end of Q1:** you've started on it, and you've presented something to people outside our team.\n- **Mid-year:** we review where you stand. If you've shown the kind of impact we talked about, I'll put you forward and make the case in calibration. If not, we'll know exactly what's missing, and you won't be guessing.\n\nI'll also write down what we agreed today so we both stay on track. It shouldn't be only on you to chase this.\n\nI know \"not yet\" isn't what you wanted to hear after five years. But a clear plan gets you further than a vague \"we'll see\". Are you okay with this?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"Thanks anyway\" tells me you're leaving a bit disappointed, and I don't want that to be how this ends. I know you came in hoping for a yes, and I gave you a plan instead. That's not nothing, but I understand it's not the same.\n\nI'm not saying all this because I doubt you. I'm saying it because I want to win this for you, and for that I need something solid to take to the room.\n\nI'll send you a short note by end of week with what we agreed, and I'll book a one-on-one for next week so this doesn't drift. If you want to talk before then, my door's open, whether it's about an idea, a worry, or just feeling stuck.\n\nThanks for raising this with me. It takes some courage, and it tells me you care about where you're going here. Let's make it happen.",
+   "read": []
+  }
+ ]
+}

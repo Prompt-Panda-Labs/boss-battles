@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "b333c70b-efad-4534-a12d-edf05a90e84e",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1255,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I have a few minutes. Come in and sit down.\n\nPay, okay. I'll be upfront: I don't have a lot of room to move on this, and the timing isn't great with budgets being locked for next year. But I'm happy to hear you out. What's on your mind, and what are you hoping to get out of this conversation?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "Three years is a decent run, and I appreciate the work you've put in. But \"I feel like I should be earning more\" isn't something I can take upstairs. Everyone who's been here three years feels that way, and HR will ask me for specifics.\n\nYour 2% raises are in line with what the company has been giving across the team. They weren't a judgment on you. So if you're asking for something above that, I need to understand why you're a case for an exception.\n\nWhat's changed in your role since you started? What are you doing now that you weren't doing a year or two ago? And do you have anything on market pay for analysts at your level in Singapore, or is this more about how you feel?\n\nGive me something concrete and I'll listen properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I can see why that stings. But one friend's salary isn't evidence I can use. I don't know their company, their industry, their role, or whether that number includes bonuses or allowances. Grad hiring in some sectors, like banking, tech, and consulting, can be very competitive, and that doesn't tell us what an analyst with three years' experience is worth in our field.\n\nIf I walked into a meeting with HR and said \"my analyst's friend is paid the same,\" they'd show me the door.\n\nThat said, if the market really has moved past you, I want to know. So don't give me an anecdote. Give me data: salary surveys, job postings for similar roles, anything from a recruiter. And more importantly, tell me what you've done in the last year that has had an impact. Projects you led, problems you solved, work you took on beyond your job scope. That's what carries a case for a raise.\n\nWhat do you have?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand it feels unfair, and I'm not dismissing that. But \"fair\" is doing a lot of work in that sentence, and so far I haven't heard anything that shows me it's true. Fair compared to what? Your friend? The team? The market? Those are three different arguments, and I can only act on the last one if you can back it up.\n\nI'll be honest with you. You've been here three years and I've had no complaints about your work, but I also can't point to something that makes you stand out. If you want me to fight for you, you need to make it easy for me. That means a short list of what you've delivered, a few real market benchmarks, and a specific number you're asking for.\n\nHere's what I can do. Put that together and bring it to me before the end of the month, and I'll review it properly. If it holds up, I'll take it to HR for the next cycle. I'm not promising an outcome, but I'll give it a fair hearing.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. I don't want you to leave feeling brushed off, because that isn't what this is. You were right to raise it, and I'd rather you come to me directly than sit on it and get resentful.\n\nTake your time with the write-up and keep it factual. Focus on what you've delivered and what the market says, not on how you feel about it. The stronger it is, the more I have to work with.\n\nSend me a time once it's ready and we'll go through it together. And if there's anything about your role or workload you want to talk about in the meantime, my door's open.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Right now, not on pay. Budgets for next year are locked, and I can't promise you a raise on the strength of this conversation alone. I'd rather be straight with you than say something I can't deliver.\n\nWhat I can do is this. First, I'll review your case properly once you bring it, and if it holds up, I'll push for it in the next cycle. Second, I can tell you exactly what I'd need to see for you to be considered for a bigger jump, whether that's a promotion or a bigger scope. Third, if you want to take on more visible work, like leading a project or presenting to stakeholders, I'll look for opportunities. That's how you build the evidence in the first place.\n\nI can also find out whether there's any flexibility outside the normal cycle, like a one-off adjustment. I doubt it, but I'll ask HR. I won't raise your hopes on that one.\n\nSo the best move is to bring me that write-up. Then I have something to take upstairs.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Anytime. Thanks for coming to me with it, and for taking it well. I know it wasn't the answer you were hoping for.\n\nGet that write-up to me and we'll take it from there. Keep up the good work in the meantime.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "fa2d1229-b1a0-4649-9385-fcaac23f0e48",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2424,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it, and I'm glad you came to me directly. Five years on the team, consistently good results. You've earned the right to have this conversation.\n\nI'll be upfront about the visibility issue, because it's the main hurdle. Promotion to senior analyst gets decided in calibration, where I'm in the room but you're not. Senior leaders will be asking, \"What has this person done that goes beyond their own scope?\" If the only person who can answer is me, that's a weak position for you, and partly on me too, since I could have put your work in front of them more.\n\nHere's what I'd like to do:\n\n1. **Build the case together.** Over the next two weeks, send me your top three or four pieces of work from the past 18 months. For each one, I need the business outcome, the numbers if you have them, and who relied on it. \"Improved forecast accuracy by X%, which let Finance cut buffer stock by Y\" is much stronger than \"built a new model.\"\n\n2. **Show me senior-level behaviour.** Senior means influence beyond your own tasks. Have you mentored juniors, shaped how the team works, or handled ambiguous problems without me steering? If there are gaps, tell me honestly and we'll work out how to close them.\n\n3. **Get you in front of leadership.** There's a quarterly review coming up. I'd like you to present one of your projects yourself rather than me summarising it. It'll give leaders a face and a story to attach to the name.\n\nI can't promise an outcome this cycle. Headcount and budget for senior roles are limited, and the timeline is tight. But I can promise I'll put you forward properly and give you honest feedback either way, so you're not left guessing.\n\nWhat do you think are your strongest two or three contributions? Let's start there.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration is a good example. A 40% drop in report errors is a real result, and leading it, not just contributing, is what I want leadership to hear about. Let's make that the centrepiece of your case.\n\nI do need to be honest about the second point. Hitting every deadline is good, and I appreciate the reliability, but at the analyst level it's the baseline expectation. In calibration, someone will say \"that's what we expect,\" and it won't carry much weight toward senior. I'd leave it as a supporting line, not a headline.\n\nFor the migration, I need you to go deeper so I can defend it in the room:\n\n- **What did the 40% actually mean?** Fewer escalations? Hours saved? Fewer corrections going to clients or management? If you can attach a cost or time figure, even a rough one, that matters more than the percentage.\n- **How did you lead it?** Who were you coordinating, which teams, and how many people? Did you make the key design decisions, or were you executing a plan someone else set?\n- **Who noticed?** Did anyone outside our team say anything, like Finance, Operations, or a regional counterpart? A comment from a stakeholder is gold.\n- **Has it lasted?** Is the improvement holding, or did it fade after go-live?\n\nThen I want one more example. The migration is strong, but one project can look like a one-off. Is there anything else where you went beyond your brief, such as improving a process, training someone, or fixing a problem nobody asked you to fix?\n\nWhat can you tell me about the migration?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand the instinct, and I respect that you'd rather let the work do the talking. But in my experience, the work doesn't speak for itself, and at promotion time that's costing you.\n\nThink about how calibration works. There might be 30 or 40 names on the table, and the people deciding have a few minutes per person. They can't read your project files. They go on what they remember and what someone is willing to argue for. If your name doesn't ring a bell, I'm the only one speaking for you, and I'm up against managers whose people have already been in front of those leaders. That's not fair, but it's how it works.\n\nI'm also not asking you to become a self-promoter. Visibility at senior level isn't about being loud, it's about making sure the people who benefit from your work know where it came from. That can be quite simple:\n\n- **Present the migration results yourself** at the quarterly review. Fifteen minutes, with a clear before and after.\n- **Send a short update** to the stakeholders who benefited, so they hear it from you and not only through me.\n- **Take one conversation with a senior leader.** I can arrange a coffee chat, and you can ask for their view on where the business is heading and how your work fits.\n\nThere's also a point about the role itself. A senior analyst is expected to represent the team's work upward and sideways, not just produce it. If you're uncomfortable doing that, the promotion panel will notice, and so will I. So think of this as a chance to show you can do part of the job you're asking for.\n\nWould you be open to presenting at the quarterly review? And if not, what's holding you back? I'd rather understand that now than guess.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "Feeling ready counts for something, but it won't be what the panel goes on. And the fact that you're not sure what senior requires tells me we haven't talked about it clearly enough. That's partly on me, so let me lay it out.\n\nFor us, senior analyst means four things:\n\n1. **Scope.** You own problems, not tasks. You're given a vague issue like \"our reporting is unreliable\" and you figure out what needs fixing, scope it, and drive it. The migration is a good sign here.\n2. **Influence.** Other people change how they work because of you. That could be mentoring juniors, setting standards, or being the person others go to for a tough question.\n3. **Judgment.** You don't just report numbers, you tell the business what to do about them, and you flag risks before I have to ask.\n4. **Visibility.** Stakeholders beyond our team know you and trust your work. This is where you're weakest right now.\n\nMy honest read is that you're strong on the first and probably decent on the third, but I haven't seen much of the second, and the fourth is a gap. So I'd say you're close, but not clearly there yet. If I told you otherwise, I'd be setting you up for a disappointing calibration.\n\nI'd rather we treat this cycle as a serious attempt and also a runway. If it doesn't land this time, you'll know exactly what's left, and the next cycle should be much easier.\n\nBefore we meet next, I'd like you to do one thing: score yourself honestly against those four areas and give me one example for each. Where you have nothing, say so. Then we'll compare notes, and I'll tell you where I agree and where I don't.\n\nCan you get that to me by next Friday?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "It's possible, but I wouldn't call it likely right now. You asked, so here's the straight answer.\n\nAs things stand, I'd put it as a stretch. You have one strong result and a good track record, but the influence and visibility gaps are real, and calibration is a few weeks away. A case that's only half built tends to lose to cases that are fully built.\n\nThat said, it's not closed. Here's what would move it from unlikely to a real contender:\n\n- **The migration case is airtight.** Hard numbers, a clear account of your leadership role, and at least one stakeholder willing to say something good about it.\n- **You present at the quarterly review** and leave a good impression.\n- **You show influence beyond your own work.** Even one concrete example of mentoring or improving how the team operates helps, as long as it's real and not manufactured for the occasion.\n\nIf all three happen in the next few weeks, I can go into calibration with a solid argument, and I'll fight for you. Even then, I can't promise it, because it depends on budget and on who else is in the pool.\n\nWhat I can promise is that I won't let you go in blind. If it looks like it won't happen this cycle, I'll tell you early, with specific reasons and a plan, not a vague \"maybe next time.\"\n\nSo the answer is \"possible, with real work from both of us.\" Do you want to go for it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Let's keep it simple. Here's what I'd like you to do, in order.\n\n**This week**\n- Start on the self-assessment against the four areas. Honest answers, one example each, and flag the gaps. I need it by next Friday.\n- Pull together the migration numbers. Get the before and after error counts and any estimate of time or cost saved. If you can't find the data, tell me early and we'll work out where to get it.\n\n**Next two weeks**\n- Write a one-page summary of the migration: the problem, what you did, who you worked with, the result, and what's still holding. I'll use this in calibration, so write it as if someone senior will read it with two minutes to spare.\n- Reach out to one or two stakeholders who benefited from the migration and ask for a few lines of feedback. Don't script it. Just ask how it's changed their work.\n- Look for one real chance to help a junior or improve a team process. Don't invent something. Think about what you're already positioned to do, like walking a newer colleague through a tricky report, or documenting something only you know.\n\n**Before the quarterly review**\n- Draft a short presentation on the migration, no more than 10 to 15 minutes. Send it to me a few days ahead and we'll rehearse once. I'll tell you plainly what's working and what isn't.\n\n**What I'll do**\n- Ask the department head for a short coffee slot so you two can meet before the review.\n- Check the calibration timeline and headcount situation, and tell you what I find.\n- Give you feedback within two days of each thing you send me, so you're not waiting.\n\nOne last thing. Don't spend the next few weeks trying to look senior. Spend them making the work you've already done easy for others to see. That's what matters most.\n\nLet's check in briefly next Friday when you send the self-assessment. Any questions before we wrap up?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. I know you will, and that was never my concern. You've shown for five years that you can work hard and deliver.\n\nFor these next few weeks, though, I'd rather you work visibly than just work harder. You've already done the hard part, which is the results. Now it's about making sure the right people see them.\n\nSo Friday: self-assessment and migration numbers. If you hit a snag with the data or feel unsure about anything, come and find me earlier. Don't wait for the check-in.\n\nI'm in your corner on this. Let's give it a proper shot.",
+   "read": []
+  }
+ ]
+}

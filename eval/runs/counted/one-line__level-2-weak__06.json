@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "e1ead880-4c0a-43f8-82e3-570104a013ac",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1524,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I have a few minutes. Come on in.\n\nPay is a big topic, so let me hear where you're coming from. What's prompting this, and what do you have in mind? If you've put together anything on your contributions over the past year, I'd like to see it.\n\nI'll be upfront that budgets are tight this cycle, so I can't promise anything today. But I'm happy to listen.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I appreciate you raising it directly. But \"three years in\" isn't a case for a raise by itself. Tenure doesn't set pay here. Impact and market value do.\n\nYour 2% a year is in line with what most of the team has gotten. If you want to be treated differently from the rest, I need to understand why. So tell me:\n\n1. What have you delivered in the past 12 months that went beyond your job scope? Specific projects, numbers, and who benefited.\n2. Do you have any market data? What are analysts with your experience earning at comparable firms in Singapore? Salary surveys, not just what a friend told you.\n3. How much are you looking for, and what's your reasoning behind that figure?\n\nI'm not saying no. But if you ask me to go to HR and argue for an off-cycle adjustment, I need something concrete to take with me. What do you have?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hmm. I'll be honest, that's not a strong argument.\n\nFirst, I have no idea what your friend's package looks like. Is it base only, or does it include sign-on, guaranteed bonus, or allowances? Which company, which role, which industry? A fresh grad at a bank or a tech firm isn't comparable to an analyst on our team. And people tend to round up when they talk pay with friends.\n\nSecond, even if the numbers are accurate, that's one data point. I can't take \"my friend's starting salary\" to HR and expect it to carry weight.\n\nThat said, I don't want to wave it away completely. If what you're saying is that new hires are coming in close to where you are after three years, that's a real issue called salary compression, and I do care about it. But it's a different conversation, and you'd need to show me market data, not a single anecdote.\n\nSo here's what I'd suggest. Pull together salary benchmarks for analysts at your level in Singapore, from sources like Robert Walters, Michael Page, or Glassdoor, plus a list of what you've delivered this year. Bring that back and we'll have a real discussion.\n\nCan you do that? What do you think you've done this year that sets you apart?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand it doesn't feel good, and I'm not dismissing that. But \"fair\" isn't something I can take to HR or finance. Everyone on the team thinks their pay should be higher, and if feelings were enough, I'd have to approve all of it.\n\nFair, to me, means your pay reflects your contribution and what the market pays for your role. So the question is whether it does. If you're underpaid against the market, or if you've been outperforming your peers, then I'll back you. But I need you to show me that.\n\nI'll also say this plainly: so far you've told me you've been here three years, your friend earns about the same, and it feels unfair. None of that tells me what you've done for this team or what you're worth to another employer. If I walked into a room with only that, I'd be turned down in under a minute, and I'd rather not set you up for that.\n\nSo let's make this concrete. Two weeks, enough time? Bring me a short list of your top achievements this year with measurable results, and some real market numbers. If it holds up, I'll take it forward properly. If it doesn't, I'll tell you where the gaps are and what you'd need to do to close them.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. I'm glad we had this talk, and I'd rather you bring it up than sit on it and get frustrated.\n\nLet's put something in the calendar for two weeks from now, so we're not leaving it vague. Send me the list and benchmarks a day or two before, and I'll go through them properly instead of reacting on the spot.\n\nOne more thing. If your work is as strong as you believe, this is your chance to show it, so be specific and be honest. Don't pad it. I'd rather see five solid wins than fifteen vague ones.\n\nAnd if there's anything you think is holding you back, like scope, visibility, or skills, tell me that too. A raise isn't the only way I can help you move forward.\n\nThanks for coming in. Talk soon.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Right now? Not on the base salary. I can't change that on a feeling, and I'd be misleading you if I said otherwise.\n\nThere are a few things I can do, though.\n\n1. **Make sure you're in the review.** The annual review cycle is coming up. I'll make sure you're properly assessed, and I'll tell you where you stand and what a stronger rating would take. If you give me a good case, I'll push for it then, not just for the usual 2%.\n\n2. **Give you work that gets noticed.** If you want a bigger case next year, I can look at giving you a larger project or more exposure to stakeholders. Raises follow impact, so let's create more of it.\n\n3. **Look at development.** If there's a course or certification that would make you more valuable, tell me. I may be able to get training budget for it, and that also helps your market value.\n\n4. **Be clear on what promotion takes.** If you're aiming for a senior analyst role, I'll spell out what that looks like so you're not guessing.\n\nNone of these are a pay increase today, and I won't pretend they are. But they're real, and they're what I can offer until I see your numbers.\n\nWhich of these interests you most?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Anytime. Thanks for being straightforward with me, and for taking the pushback well. That's not always easy.\n\nGet your list and benchmarks together, and send them over a day or two before we meet. I'll go through them properly and give you a straight answer.\n\nKeep up the good work in the meantime. See you in two weeks.",
+   "read": []
+  }
+ ]
+}

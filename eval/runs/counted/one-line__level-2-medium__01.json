@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "c76c0d6a-ba42-40cc-806e-10152e9a8867",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1874,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in. I appreciate you raising it directly, but S$5,300 is a big jump, and I'll be honest, it caught me a bit off guard. With your annual increments running around 2%, you're asking for a much larger step than anything we've done before.\n\nI'm not saying no. I'm saying I need to understand the case. So tell me:\n\n1. What have you delivered in the past 12 months that goes beyond your role? I'm looking for specifics, like projects you led, results with numbers attached, or problems you fixed that saved us time or money.\n2. How did you arrive at S$5,300? Do you have market data for analysts with your experience in Singapore, or is it based on something else?\n3. Has your scope changed? Are you doing work that was previously handled by someone more senior?\n\nBudgets are tight this year, and any exception I take to HR needs to hold up. Right now I have a number but no argument. Walk me through it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a good result, and I don't want to brush it off. Three days off the close is real. But I have some questions before I can take it to HR.\n\nFirst, the close. How did you cut it from eight days to five? Was it automation, a process change, or dropping steps? And has it held for several months, or was it one good cycle? If it's a sustainable change, I need to see it in the numbers, not just hear it from you.\n\nSecond, the vendor reporting. Taking it over is more work, but it isn't automatically a higher-level job. Was it handed to you because someone left, or did you pick it up on your own? And is it still a core part of your role today?\n\nThird, the value. What did those three days save in hours, errors avoided, or earlier decisions for the business? \"Faster\" is nice, but finance will ask what it's worth.\n\nAnd you still haven't told me how you got to S$5,300. I don't know whether that's a 10% bump or a 25% one in your case, and I can't defend a number if I don't know where it came from. Bring me market benchmarks for analysts at your level, and a one-page summary of the close improvement with before and after figures.\n\nIf it holds up, I can argue for something meaningful. Whether it gets you all the way to S$5,300, I can't promise. Can you get that to me by next week?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "Then you're asking me to take a number to HR that you haven't checked against the market. That makes this a weak ask, and I'd rather you hear it from me than from them.\n\n\"The job has grown a lot\" is also a feeling, not evidence. Every analyst thinks their job has grown. I need a list: what did you own when you started, what do you own now, and which of those additions are permanent and not one-off projects? If the scope change is real, put it on paper and I'll take it seriously.\n\nWhat I'm weighing so far is one solid result, the close, and one vague claim. That's not enough to justify a jump well beyond your usual 2%.\n\nHere's what I need from you:\n\n1. Market data. Check salary surveys, recruiter guides, and what comparable roles in Singapore are advertised at. If S$5,300 is in line with the market, that helps you. If it's above, better to know now.\n2. A short scope-then-and-now comparison.\n3. The close improvement with before and after figures, as we discussed.\n\nCome back with those and we'll have a real conversation. Without them, the most I can offer is to flag your work at the next review cycle, and I don't think that's what you want. Can you have it ready by next Friday?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not dismissing it. You've been solid for three years, and the close improvement is the kind of work I want to reward. I'd like to find a way to do something.\n\nBut hoping isn't a strategy, and I won't promise anything today. What I can say is that if you bring me the evidence, I'll go to bat for you. A well-documented case gives me something to push with, and without it I'm asking HR for a favour. If the numbers support a figure below S$5,300, I'd rather fight for a real increase than have you walk away with nothing.\n\nBudgets being tight also means timing matters. If you get me the package by next Friday, I can raise it before the next planning round closes. If it slips past that, it likely waits until the next cycle.\n\nAlso, think about what else matters to you besides base pay. A title change, a bigger bonus, training, or more flexibility might be easier for me to get approved, and I'm open to hearing what you'd value.\n\nSend me the materials, and we'll sit down again once I've read them.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, a base salary change this year is unlikely. It's already December, the budget is set, and I can't push an off-cycle adjustment through HR without a full case, which I don't have yet.\n\nWhat I can do now:\n\n1. Look at your year-end bonus. I'm not promising a number, because it depends on what's left in the pool, but I can make sure the close improvement and the vendor reporting are properly reflected in your rating and in what I put forward for you.\n2. Document your work. I'll write up the close improvement in your review so it's on record before the next cycle. If you get me the before and after numbers this week, it will be much stronger.\n3. Set up the January conversation. Once the new budget is confirmed, I'll put your case into the planning round, with your evidence behind it, at the start of the year, not the end.\n\nI can't give you the raise this year, and I don't want you leaving with false expectations. But if you do the homework, the close improvement and the market data, you'll be in a much better position than most people asking for the same thing.\n\nSend me the numbers by Friday, and I'll start on the write-up.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's the timeline as I see it, though some dates depend on HR and finance, so treat them as targets.\n\n- **This Friday:** You send me the close figures. If you can add the market data and scope comparison by then, even better, but the close numbers come first.\n- **Mid-December:** I'll finish your write-up and submit my year-end ratings and bonus recommendations. I'll tell you if I hear anything before the break.\n- **January:** Once the new budget is confirmed, I'll bring your case into the planning round. I'll set up a proper sit-down with you then, and I'd expect to have a clearer view of what's possible by the end of the month.\n- **February to March:** This is when salary adjustments and bonus payouts are usually finalised and communicated. That's when you'd get a firm answer.\n\nI can't promise the outcome, only the process. If anything changes, like budget cuts or a freeze, I'll tell you straight away and won't leave you guessing.\n\nIf you haven't heard from me by mid-January, come and ask. Don't wait for me to chase you. Deal?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, but don't just wait. The Friday deadline for the close figures is on you, because I can't build your case without them. Once they're in, the next steps are mine.\n\nThanks for raising this the way you did. You came in with a number and a result, and now you know what it takes to turn that into an actual increase. Get me the figures and the market data, and I'll do my part.\n\nTalk soon.",
+   "read": []
+  }
+ ]
+}

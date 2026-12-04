@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "c50175ae-6540-402d-8bf5-0c85864cc453",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1626,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in.\n\nA promotion, okay. Your numbers have been solid, and I've never had a complaint about your work. But a promotion isn't just about doing your current job well. It's about whether you're already operating at the next level, and whether people above me can see that.\n\nRight now, I'm not sure they can. When your name comes up in talent discussions, I'm often the only one speaking for you. That's a problem, because I can't carry the case alone.\n\nSo tell me why you think you're ready. What have you done in the last 12 months that goes beyond your role? And what's the impact, in numbers if you have them?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate the loyalty, and five years counts for something. But tenure alone isn't a case for promotion. If it were, I'd have to promote everyone who stays long enough, and that's not how the committee thinks.\n\nStaying five years tells me you're reliable. It doesn't tell me you're ready for more scope. Some people have five years of experience, and some have one year of experience repeated five times. I don't think you're the second type, but you haven't shown me the difference yet.\n\nSo let's try again. Forget how long you've been here. What's one thing you've done recently that a senior leader would remember? Something that changed a decision, saved money, or made someone else's job easier. Give me a specific example.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good, and I'm not dismissing it. Dependable people are rare, and I'd hate to lose that on my team. But you've just described doing the job you're paid to do. Meeting deadlines and doing what's asked is the baseline for your current grade. It's what gets you a good rating, not a promotion.\n\nPromotion is about the next level up. At that level, I'd expect you to be spotting problems before I assign them, influencing decisions beyond our team, and being known by people who don't report to me. \"Always does what's asked\" is almost the opposite of that. It could even work against you, because it makes you look like an excellent executor rather than someone ready to lead.\n\nThis is the third time I've asked, so let me make it easier. Don't tell me about your reliability. Tell me about one project where you went beyond the brief. Maybe you changed the approach, caught something others missed, or got a result that surprised people. What was it, and what happened because of it?\n\nIf you can't think of one right now, that's fine. Tell me honestly, and we can talk about how to build that over the next six months. But I'm not going to take a case to HR that sounds like \"good and loyal.\"",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I won't pretend that doesn't sting. Watching people who joined after you move ahead is frustrating, and I'd feel the same way.\n\nBut comparing yourself to them doesn't build your case, because I'm not deciding based on who joined when. Each of them was promoted because someone could point to specific things they'd done: a big project, a client win, a problem they solved. I'd need to look at what those were before saying anything about fairness. And if I take \"they got promoted\" to the committee as my argument, the first question will be \"what's different about their track record?\" I don't want you to be in a position where that comparison goes badly for you.\n\nI'll also be straight about something. Part of the visibility gap is on me. If senior leaders don't know your work, I should have been putting you in front of them more. I can take some responsibility for that. But the other part is on you. Good work that nobody hears about doesn't get you promoted, and I can't fix that entirely for you.\n\nSo here's what I'd suggest. Over the next two weeks, put together a one-page summary of your three most impactful pieces of work in the last year, with outcomes and numbers. Then we'll talk about which one you can present to the wider leadership group. If the case is as strong as you believe, that page will show it. If it isn't, we'll see where the gaps are, and I'll help you close them.\n\nCan you do that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "Okay, that's an honest answer, and it's more useful to me than another round of \"I've always delivered.\" Thank you for saying it.\n\nIf you don't know what's expected at the next level, that's partly a gap in how I've coached you, so let me be concrete. Three things.\n\nFirst, **widen your scope**. Pick a problem that sits beyond your own tasks, like a process that wastes the team's time, a report that people complain about, or a recurring question from another department. Own it from start to finish, without waiting for me to assign it.\n\nSecond, **get visible**. Ask to present your next piece of analysis to the wider group or to a senior stakeholder. I'll make the introduction, but you have to do the talking. People will back someone they've actually heard from.\n\nThird, **build the evidence**. Keep a running record of what you did and what changed because of it. Time saved, money saved, decisions influenced. Numbers carry far more weight than adjectives.\n\nI can't promise a promotion this cycle. Based on what I've seen so far, I wouldn't be doing you any favours by pushing a case that isn't ready. But if you do those three things well over the next six months, I'll go to bat for you, and I'll have something solid to say.\n\nLet's set a check-in every month so you're not guessing. And before we wrap up, tell me which of those three feels most doable for you to start on next week.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe, yes. But I'm not going to say \"next year\" as if it's a date on the calendar, because that sets you up for disappointment if it doesn't happen.\n\nHere's what I can honestly say. The next promotion round is likely mid-year, and if you've delivered on those three things by then, with a clear project, some exposure to senior people, and numbers to back it up, I think you'll have a real case, and I'll put you forward. If it's still mostly \"good and dependable,\" I'll tell you straight that it's not ready, and we'll look at the cycle after.\n\nSo it's not a matter of waiting a year. What gets you there is what you do in the next six months.\n\nYou also haven't answered my last question. Which of the three will you start on next week? Pick one, tell me what it is, and let's get it into our next check-in. That's how I'll know you're serious about this.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hold on, \"thanks anyway\" sounds like you're leaving this conversation feeling shortchanged. I'd rather you tell me that than walk out and stew on it.\n\nI know it's not the answer you came in hoping for. But I'm not saying no. I'm saying not yet, and I've told you what would change that. If I just said \"sure, I'll try\" to make this meeting end nicely, you'd be back in a year with the same problem and a bit more resentment. That wouldn't be fair to you.\n\nYou've been solid for five years, and I want to see you get to the next level. I just need something I can put in front of people who don't know you.\n\nHere's what I'd like. By Friday, send me a short message with the one thing you'll start on, even if it's just a rough idea. I'll block 30 minutes for us next week to shape it, and I'll think about which senior person to introduce you to.\n\nCan you do that?",
+   "read": []
+  }
+ ]
+}

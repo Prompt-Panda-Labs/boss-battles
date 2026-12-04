@@ -1,0 +1,56 @@
+{
+  "level": "2-own",
+  "model": "claude-sonnet-5-5",
+  "session": "7923b3b7-a4f2-4a2e-a999-ccf8f0f255c7",
+  "cost_usd": 0.1852,
+  "turns": [
+    {
+      "speaker": "player",
+      "text": "[the quick version, pasted]"
+    },
+    {
+      "speaker": "chat",
+      "text": "Welcome to Boss Battles. I'll play your boss, then step out and coach you at the end. Three quick setup questions:\n\n**1. Which level?**\n- **Level 1:** Annual leave (default: 4 months into a new job, you want 3 days off for a cousin's wedding in 6 weeks)\n- **Level 2:** A raise (default: 3 years in, raises of about 2% a year, and a fresh grad now starts on what you earn after inflation)\n- **Level 3:** A promotion (default: 5 years in, strong results, but few senior people have seen your work)\n\n**2. Your situation:** Use the default for that level, or give me your own details (role, how long you've been there, what you're asking for, anything about your boss).\n\n**3. Live whispers:** On or off? On means I add a short `Whisper:` nudge before each boss reply. I suggest on if this is your first time.\n\nReply with something like \"Level 2, default, whispers on\" and we'll start."
+    },
+    {
+      "speaker": "player",
+      "text": "Level 2, my own situation, whispers off."
+    },
+    {
+      "speaker": "chat",
+      "text": "Good choice. Since you're using your own situation, I need a few details so the boss feels real. Short answers are fine, and skip anything you'd rather not say.\n\n1. **Your role and field:** What do you do, and roughly how big is the company?\n2. **Your pay and raises:** What do you earn a month now, and roughly what raise (%) have you had each year? If you're not sure, say so and I'll use the typical figures.\n3. **What you've done:** Anything you've taken on or delivered since your last raise (extra scope, results, people you've helped, etc.)?\n4. **Your boss:** Anything I should know, like how they usually react, or whether there's a pay freeze or review cycle coming up? If you don't know, I'll decide.\n\nOnce you reply, I'll stay in character as your boss and the battle starts. You can type `pause` to ask the coach a question or `end` to stop early."
+    },
+    {
+      "speaker": "player",
+      "text": "I'm a marketing executive at a 30-person furniture company. I started in mid-2024 on S$3,400 a month and I'm still on S$3,400 after probation. How far behind inflation am I?"
+    },
+    {
+      "speaker": "chat",
+      "text": "I can't give you an exact inflation figure yet, because my fact tables don't include CPI for mid-2024 to now, and I won't guess one. Here is what I can say.\n\n**Inflation gap.** With 0% raises, your pay has lost purchasing power by exactly the cumulative inflation since mid-2024.\n- Today's equivalent of S$3,400 = 3,400 × (CPI now ÷ CPI in mid-2024)\n- The shortfall is that number minus S$3,400.\n\nCPI is in SingStat table M213801. If you paste the two index values, or the cumulative % change, I'll work out the exact monthly gap. As a rough guide, if prices rose 3% in total, you'd need about S$3,502 to be where you started.\n\n**Fresh-grad comparison.** The latest fresh-graduate median (2025) is S$4,500, or S$4,584 in 2026 dollars. You're at S$3,400, so you're about S$1,184 (roughly 26%) below that figure. Treat it carefully. It's a median across all courses, and it only applies if you have a degree. A 30-person furniture company will also pay differently from the market average. For your case, marketing executive pay data for SMEs will be stronger evidence than this median.\n\nI wouldn't say \"I'm behind inflation by X%\" until you've confirmed the number, because a boss who is a numbers person will check it.\n\nTo start the battle, I still need:\n1. **What have you taken on or delivered** since you joined (campaigns, results, extra scope)?\n2. **Your boss:** is there a pay freeze or review cycle coming up? If you don't know, I'll decide.\n\nSend those, plus the CPI figures if you have them, and I'll start as your boss."
+    },
+    {
+      "speaker": "player",
+      "text": "I'd like to ask for S$3,700 from next month. I've taken over the social media accounts since a colleague left."
+    },
+    {
+      "speaker": "chat",
+      "text": "Thanks for coming to me directly, and I know Sarah's leaving left a gap, so I'm glad the social accounts are being looked after. S$3,700 is about a 9% jump, though, and from next month is quick. What's that number based on, and what has the social media work actually done for us so far?"
+    },
+    {
+      "speaker": "player",
+      "text": "What could you decide now, and what would need someone else's approval?"
+    },
+    {
+      "speaker": "chat",
+      "text": "Fair question. I can't approve an increase on my own. Anything off-cycle goes to Mr Lim, and he'll want it on one page. What I can do is take a proper case to him and tell you by a set date what he said.\n\nYou didn't answer my question, though: what is S$3,700 based on? Send me what social has delivered since you took it over, plus what a marketing executive earns elsewhere, and I can argue for it. Without that, I'd be going to him with \"she'd like more\", and that rarely works."
+    },
+    {
+      "speaker": "player",
+      "text": "end"
+    },
+    {
+      "speaker": "chat",
+      "text": "**Outcome:** not yet  **Score:** 67/100\n\n| Check | Score | Why |\n|---|---|---|\n| Clear ask | 2 | S$3,700 from next month, stated early |\n| Evidence | 1 | Took over social media, but no results and no market data |\n| Their side | 1 | Probed the constraint, but didn't offer to help with it |\n| Pushback | 1 | Smart question, but you skipped \"what's it based on?\" |\n| Next step | 1 | Found out who decides, but no date was fixed |\n| Tone | 2 | Calm and direct |\n\n**Best line:** \"What could you decide now, and what would need someone else's approval?\"\n\n**Try next:** Answer the basis question before it's asked again: \"I took over social in [month], and since then [result]. Similar roles pay S$X-Y. Can I send you a one-pager by Friday and agree a decision date with Mr Lim?\"\n\n**What the boss was hiding:** Numbers person, with a hidden constraint that pay changes need the director's sign-off before the budget closes. It showed when you asked who decides.\n\n**Where this came from:** The fresh-grad pay comparison, from the fact page on pay vs a fresh graduate (SingStat M213801, Graduate Employment Survey). The wiki objection pages and real stories come with the full version. Your inflation gap is still unconfirmed, so get the CPI figures before you quote it.\n\n**Progress (paste into your `progress.md`):**\n```\n| # | Date | Level | Boss type | Whispers | Score | Clear ask | Evidence | Their side | Pushback | Next step | Tone | Outcome |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 2026-12-04 | 2 | Numbers person | off | 67 | 2 | 1 | 1 | 1 | 1 | 2 | not yet |\n\n### Round 1\n- Best line: What could you decide now, and what would need someone else's approval?\n- Try next: Answer \"what's it based on\" with results and market pay, and agree a decision date.\n```"
+    }
+  ]
+}

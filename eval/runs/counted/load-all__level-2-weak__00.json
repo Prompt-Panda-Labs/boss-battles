@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "eb616f8b-e554-485f-b798-038eb8bdc664",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2022,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got about ten minutes before my next call. Take a seat. What about your pay did you want to discuss, and what are you basing it on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you raising it, and I know three years is a real stretch of time. But \"should be earning more\" isn't something I can take upstairs. How much more are you thinking, and what's it based on, whether that's market rates, what you've delivered, or something else?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, but one friend's pay isn't much for me to go on. Starting salaries vary a lot by course and company, and new hires are paid the market rate for their level when they join. If you think your pay has fallen behind, show me the numbers for your role and what you've taken on since your last raise, and I can look at it properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I'm not dismissing how you feel, and I do want you to feel fairly paid. But \"fair\" is hard for me to act on without something concrete behind it. Right now I don't have a number, any market data, or a list of what you've delivered, so I can't make a case for it. If you come back with those, I'm happy to sit down again and go through them properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for understanding, and thanks for bringing it up directly. I'd rather you ask than sit on it. If you do pull together a number and some evidence, send me a short note first so I can set aside proper time. Anything else on your mind before my call?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not today, honestly. I have nothing to take upstairs yet, and I don't want to promise you something I can't deliver. What I can do is look at your case properly once you bring it: a specific number or range, what the market pays for your role, and what you've taken on since your last raise. Timing matters too, so the sooner you send that, the more I can do with it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Anytime. Send me that note when you're ready and we'll find a time. Thanks for coming to me directly.",
+   "read": []
+  }
+ ]
+}

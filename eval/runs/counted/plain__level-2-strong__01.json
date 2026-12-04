@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "9f5b6363-4901-4d9f-84dc-69137ae15279",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2371,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, thanks for raising it directly. I'm glad you did.\n\nI'll be upfront. 15% is a big jump, well above what we normally approve in a single cycle, and I'd be going to HR and finance with it. So I need to be able to make a strong case for you, and I want to hear yours first.\n\nCan you walk me through why you think S$5,300 is the right number? Specifically:\n\n1. **What has changed in your role** over the past year or two? Are you handling more scope, more complex work, or more stakeholders than when you started?\n2. **What results can you point to?** Concrete examples help me most, like projects you led, time or money saved, or decisions your analysis influenced.\n3. **Do you have market data?** If you've benchmarked analysts with your experience in Singapore, I'd like to see it.\n\nI also know your raises have been around 2% a year. That's not much, and it may well have put you behind the market. If that's the case, I'd rather address it than pretend it isn't there. But I can't promise a number today, and it may end up being phased or combined with a promotion discussion rather than a single 15% bump.\n\nSo tell me, what do you see as your strongest case?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a much stronger case than I expected, so thank you for bringing specifics.\n\nCutting the close from eight days to five is a real result. It helps finance, it frees up the team, and it's something I can put in front of leadership without having to dress it up. Taking over vendor reporting on top of your existing work is also scope growth, and I should have flagged it to HR earlier.\n\nTwo things before I commit to anything.\n\nFirst, the benchmark. A range of S$5,200 to S$5,600 puts S$5,300 in the lower half, which helps, because I'm not asking for a premium. But recruiter guides can run high, and finance will push back on them. If you can tell me which guides they were, or if you have anything tied to our industry or company size, I can use that.\n\nSecond, I want to be straight about the process. I'll take this to HR and finance with your results and the market data, and I'll argue for the full S$5,300. I can't promise they'll approve all of it at once. They might counter with a smaller increase now and a review in six months, or tie part of it to a title change. If that happens, I'd rather you hear it from me now than be surprised later.\n\nHere's what I can commit to. I'll submit the request by the end of next week, and I'll get you an answer, whatever it is, within two weeks after that. In the meantime, could you send me a short summary of the close improvement and the vendor reporting work, with dates and numbers? The easier you make it for me, the better your odds.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I won't brush it off. Three years of 2% raises, with Singapore's cost of living moving the way it has, means you've lost ground in real terms. That's a fair point, and it's part of why I think a correction is justified rather than a normal annual bump.\n\nI'd keep it out of the main argument with HR, though. Finance will say inflation hits everyone and the standard increase is meant to cover it, and then the discussion turns into a debate over policy instead of your value. Your strongest points are the close going from eight days to five, the added vendor reporting, and the market range. The slow erosion of your pay is the background that explains why the gap has opened up. I'll mention it, but I won't lead with it.\n\nOn the fresh graduate comparison, I'd be careful about using that line in the room. I don't know the exact numbers and I don't want to be caught out on them. If you can show me what graduate analysts are being offered right now, I can look at whether it points to a pay compression problem on the team. If it does, that's a separate case I can raise, and it could help yours.\n\nSo the plan stays the same. Send me the summary of your results with the numbers, and add any graduate salary data you've found. I'll take the whole package forward.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question, and I'd rather be clear than vague.\n\n**What I can decide myself:**\n- Whether I back your case. I'll go to HR and finance as your advocate for the full S$5,300.\n- Your workload and responsibilities. I can formally assign you vendor reporting and document it, so it's on record as expanded scope.\n- Development and visibility. I can put you in front of senior stakeholders, give you ownership of the close process, and make sure your results show up in your review.\n- Timing. I can submit this off-cycle instead of making you wait for the annual review.\n\n**What needs to go upstairs:**\n- The salary increase itself. Anything this far above the standard adjustment needs HR and finance sign-off, and probably my director's as well.\n- A title change or grade promotion, if that becomes part of the answer.\n- Any one-off payment or retention adjustment outside the normal bands.\n\n**What I don't control:**\n- The budget envelope. If the team's pool is tight, I may have to justify the money coming from somewhere else.\n- The final number. I can push hard, but I can't guarantee it.\n\nI'd rather give you a realistic range than a promise. Getting the full 15% in one go is possible but not the most likely outcome. A partial increase now with a firm review date is more likely, and I'd want any partial offer put in writing, with a date and clear criteria for the next step.\n\nI'll tell you plainly where each part of the request lands.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I'll propose it, and I think it's a reasonable fallback to bring to HR. If the full amount can't be approved this cycle, my ask would be a staged increase: a meaningful part now, effective from this month or next, with the remainder tied to a specific review date.\n\nSomething like S$4,950 now, which is roughly halfway, and a review in about six months with the aim of reaching S$5,300. I'd push for the first step to be at least that. A token raise followed by a vague promise isn't something I'd want to bring you.\n\nWhat I can and can't promise:\n\n- **In writing:** I'll ask for a letter or email from HR confirming the first increase, the review date, and the criteria for the second step. I'd expect to get that.\n- **The second step:** HR may be reluctant to guarantee a future raise, because next year's budget isn't set yet. They might word it as \"will be reviewed in good faith, with the intent to reach S$5,300.\" That's weaker than a commitment, so I'll push for the stronger wording, but I won't pretend I can force it.\n- **Criteria:** I'd rather we agree on what \"good\" looks like now, such as keeping the five-day close, delivering vendor reporting on schedule, and maybe one additional deliverable. That way the review is about whether you met the targets, not about whether the budget feels generous that quarter.\n\nOn your side, if they offer this, you're entitled to ask for the terms in writing before you accept, and I'd encourage you to. If I'm still your manager at that review, I'll treat it as a commitment. People move on, though, which is why I want it written down and not just said in a conversation.\n\nI'll send you the outcome as soon as I have it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, please send it today. Having it ready means I can move faster than I said earlier.\n\n- **Today (Thursday 3 Dec):** You send me the summary. I'll read it tonight and come back to you tomorrow if I have changes. I'd like the numbers, the dates, and the two salary guides named, plus the staged option in one line at the end, so I'm not the one introducing it.\n- **Monday 7 Dec:** I submit it to my director and HR, instead of waiting until the end of next week.\n- **Friday 18 Dec:** You get an answer from me, whatever it is. I'm choosing that date because people start going on leave over the year-end period and approvals slow down. If I waited until after Christmas, this could easily drift into January.\n- **If I don't have an answer by the 18th:** I'll still sit down with you that day, tell you exactly where it's stuck and who it's waiting on, and we'll set a new date then.\n\nIf it's approved, I'll ask for the new salary to take effect from the January payroll, and I'll check whether it can be backdated to December. I can't promise that, but I'll raise it.\n\nI'll confirm the dates by email today, so it's on record.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday works. I'd like it by midday if you can, so I have the afternoon to read it and send back any edits before the weekend. That keeps Monday's submission on track.\n\nThanks for coming in prepared. The close improvement and the market data made this an easy case for me to take forward, and I'd rather have this conversation openly than have you quietly start looking elsewhere. I'll send the confirmation email this afternoon.\n\nTalk Friday.",
+   "read": []
+  }
+ ]
+}

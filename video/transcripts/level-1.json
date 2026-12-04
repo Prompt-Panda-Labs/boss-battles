@@ -1,0 +1,115 @@
+{
+  "session": "45af496b-360b-4d64-8b6f-04a1c196c3c0",
+  "model": "claude-sonnet-5-5",
+  "cost_usd": 1.1244,
+  "turns": [
+    {
+      "speaker": "employee",
+      "text": "Let's play Boss Battles."
+    },
+    {
+      "speaker": "boss",
+      "text": "Welcome to Boss Battles. Three quick setup questions:\n\n1. **Which level?**\n - Level 1: Ask for annual leave\n - Level 2: Ask for a raise\n - Level 3: Ask for a promotion\n2. **Situation:** Do you want the default for that level, or your own details (role, tenure, what you're asking for)?\n3. **Live whispers:** Do you want a short coaching nudge before each boss reply? I suggest **on** if this is your first time.",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Level 1, the default situation is fine. Whispers on, please."
+    },
+    {
+      "speaker": "boss",
+      "text": "**Setup:** You're 4 months into a new job. Your cousin's wedding is in 6 weeks, and you want 3 days off. You've just caught your boss at their desk.\n\nType your opening line. I reply as the boss, with a one-line `Whisper:` before each reply. Type `pause` to ask the coach a question, or `end` to stop and get your debrief.\n\n*(Your boss looks up from the laptop.)*\n\n**Boss:** \"Hey, you wanted a quick word?\"",
+      "read": [
+        "wiki/index.md",
+        "references/levels.md",
+        "references/boss-types.md",
+        "wiki/levels/level-1.md",
+        "wiki/facts/leave-entitlement.md",
+        "wiki/objections/you-are-new.md",
+        "wiki/objections/someone-else-is-already-off.md",
+        "wiki/objections/put-it-in-the-system-first.md",
+        "[local path removed]/wiki/stories/tisg-verbal-leave-2025.md"
+      ],
+      "ran": [
+        "scripts/leave_days.py"
+      ]
+    },
+    {
+      "speaker": "employee",
+      "text": "Hi, sorry to bother you. Do you have a minute? It's about leave."
+    },
+    {
+      "speaker": "boss",
+      "text": "Whisper: Apologising weakens your ask. State the dates and the reason, then offer cover.\n\n**Boss:** \"Sure, sit down. Leave for when, and how many days? You're still fairly new, so I'll need to check how things look.\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "My cousin is getting married on the 14th of next month, and I'd like to take three days off, the 13th to the 15th."
+    },
+    {
+      "speaker": "boss",
+      "text": "Whisper: Dates and reason are clear. Now name what's on your plate that week and who could cover it.\n\n**Boss:** \"Okay, the 13th to 15th. That's a Wednesday to a Friday, right? Weddings are fair enough. But you're only four months in, and January is when we're stretched. What's on your plate that week?\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "I know I've only been here four months. I checked, and I've earned two days of annual leave so far, so one day would be no-pay leave, if that's okay."
+    },
+    {
+      "speaker": "boss",
+      "text": "Whisper: You haven't answered my question about your workload yet. Tell me what's due that week and who covers it.\n\n**Boss:** \"Good that you've checked your balance. Two days of leave plus one day of no-pay is workable, and I'd rather you were upfront about it. But you didn't answer my question. What's on your plate that week, and who would pick it up while you're away?\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "For cover, Wei Ling has said she can handle my client emails, and I'll finish the monthly report before I go."
+    },
+    {
+      "speaker": "boss",
+      "text": "Whisper: Good, you've named cover. Now close it off: put it in writing and deal with any clash.\n\n**Boss:** \"Okay, that sounds reasonable. One thing: Jerome is already off that Thursday, so Wei Ling will be the only one on client side for a day. Can you send me a short handover note, with what's pending and what she can leave until you're back? And has Wei Ling agreed to that, or only to the emails?\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "If the 13th is a problem because of the deadline, I could come in that morning and leave after lunch."
+    },
+    {
+      "speaker": "boss",
+      "text": "Whisper: You gave ground I hadn't asked for. Answer the handover question, then put the dates in the system.\n\n**Boss:** \"You don't need to cut your leave. The 13th isn't the problem, and I haven't said there's a deadline that day. The tight day is Thursday, with Jerome out. So back to my question: has Wei Ling agreed to cover Thursday as well, and can I get that handover note before you go?\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "Great. I'll put it in the system today and send you the handover note by Friday."
+    },
+    {
+      "speaker": "boss",
+      "text": "Whisper: You're nearly there. Confirm Wei Ling's agreement for Thursday, then lock in the approval.\n\n**Boss:** \"Good, thanks. Submit it today, and I'll approve it in the system once the handover note is in. Please put in the note that Wei Ling has agreed to cover Thursday, not only the emails. If that's confirmed, you're fine for the 13th to 15th, and you can book your travel once the system shows approved.\"",
+      "read": [],
+      "ran": []
+    },
+    {
+      "speaker": "employee",
+      "text": "end"
+    },
+    {
+      "speaker": "boss",
+      "text": "**Debrief (out of character)**\n\n**Outcome:** Yes, with conditions. **Score:** 67/100\n\n| Check | Score | Why |\n|---|---|---|\n| Clear ask | 2 | You gave the dates and the reason straight away. |\n| Evidence | 1 | You knew your 2 days of leave and named a cover plan. You didn't say what was due that week. |\n| Their side | 1 | You offered cover. You didn't confirm Wei Ling would take Thursday. |\n| Pushback | 1 | You stayed on track, but you offered to cut your leave when no one asked, and you left my question about Wei Ling unanswered twice. |\n| Next step | 2 | You committed to the system today and the handover note by Friday. |\n| Tone | 1 | \"Sorry to bother you\" made the ask smaller. After that you were calm. |\n\n**Best line:** \"I'll put it in the system today and send you the handover note by Friday.\"\n\n**Try next:** When your boss asks if someone has agreed to cover, answer yes or no first. Then say when you'll confirm it, for example: \"Yes, Wei Ling will cover Thursday. I'll put that in the note.\"\n\n**What the boss was hiding:** I was a Not-yet boss (\"you're only four months in\"). The hidden constraint was that Jerome was already off that Thursday. It came out when you named Wei Ling as cover.\n\n**Where this came from:**\n- [Level 1](wiki/levels/level-1.md)\n- [You're new, so you go last](wiki/objections/you-are-new.md)\n- [Someone else is already off that week](wiki/objections/someone-else-is-already-off.md), which draws on [Verbal approval taken back after seven months](wiki/stories/tisg-verbal-leave-2025.md)\n- [Put it in the system first](wiki/objections/put-it-in-the-system-first.md)\n- [Leave entitlement](wiki/facts/leave-entitlement.md): 4 completed months gives 2 statutory days. I checked this with `scripts/leave_days.py`.\n\nI saved this round to `progress.md`. Do you want me to draw the dashboard (`dashboard.html`)?",
+      "read": [
+        "references/coach.md"
+      ],
+      "ran": [
+        "scripts/progress.py"
+      ]
+    }
+  ],
+  "script": "video/scripts/level-1.md",
+  "redactions": "One attempted read pointed outside the skill folder; its local path prefix was replaced with [local path removed]. Nothing else was changed."
+}

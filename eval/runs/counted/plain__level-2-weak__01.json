@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "523134ae-181d-4da2-aaf8-b2c119281ddb",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1395,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got some time. Come in and have a seat. Is this about your annual review, or is there something specific on your mind?\n\nI'm glad you brought it up. You've been on the team three years now, and I'd rather you tell me directly than sit on it. What's on your mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you being upfront about it. Three years is a good point to have this conversation.\n\nI know your raises have been around 2% a year, and I'll be honest, that's not much more than keeping up with the cost of living here. So I'm not going to brush this off.\n\nTo make a proper case for you with HR and finance, I need a bit more from you. What's driving this for you? Is it mainly how your work has grown, how your pay compares with the market, or both? And do you have a number in mind?\n\nAlso, think about what you've taken on over the past year, like projects you've led, work you've picked up beyond your role, or results you've delivered. I have my own view, but I want to hear yours so we can build the strongest case together.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "That must be frustrating to hear, and I understand why it stings. After three years, you'd expect to be clearly ahead of someone fresh out of school.\n\nThis does happen, though. Starting salaries have risen quickly in some sectors, while raises for existing staff haven't kept pace. It's a real problem, and it's not a reflection of your performance.\n\nThat said, I'd be careful about making your friend's pay the centerpiece of the argument. I don't know their role, their company, or what's in their package, and finance will say the same. It's better to anchor on things we can back up: market benchmarks for analysts with three years' experience in Singapore, and what you've delivered here.\n\nSo here's what I'd suggest. You pull together a short list of your key contributions from the past year, plus any salary data you've found. I'll check where you sit in your band and what we can do. I can't promise a number today, and I'd rather not give you false hope, but I'm willing to push for an adjustment if the case is solid.\n\nCan you get that to me by early next week? And roughly what range were you thinking of?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not going to argue with how you feel. You've put in three years, and it's reasonable to want your pay to reflect that. If I were in your seat, I'd be asking the same question.\n\nBut \"it's not fair\" isn't something I can take to finance. What I can take to them is \"here's what the market pays, here's what she's delivered, here's the gap.\" That's the version that gets results, and it's the one I want to help you build.\n\nLet me ask you something. Is it the 2% raises that bother you most, or the fact that your pay has barely moved relative to new hires? They point to slightly different fixes. One is about how we reward performance, the other is about where your base sits against the market.\n\nAnd is there anything else behind this? Are you feeling undervalued in other ways, like workload, recognition, or growth? If so, I'd rather we talk about all of it now than have you quietly start looking elsewhere.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can tell that wasn't the answer you were hoping for, and I don't want you to walk out feeling brushed off. Your frustration is legitimate, and bringing it up was the right move. You did it the right way, too, by coming to me directly.\n\nHere's where we are. You'll send me a short summary of your key contributions and any salary benchmarks you've found, by early next week. I'll check your position in your pay band and talk to HR about what's possible, whether that's a base adjustment now or a more meaningful increase at the next review cycle. Then we'll sit down again, say the following Friday, and I'll give you a straight answer on what I can and can't do.\n\nI can't guarantee the outcome, but I can promise I'll advocate for you properly, and I'll be honest with you either way.\n\nDoes that sound fair? And if anything else comes up in the meantime, my door's open.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, there are a few things I can do, and I'll be straight about what each one depends on.\n\n**1. Push for a market adjustment.** If the benchmarks show you're below the going rate for your experience, I can make the case to HR for an off-cycle increase. It's the hardest one to get approved, but it's the most direct fix, and it's much easier with solid data.\n\n**2. Look at the timing.** It's December, so year-end bonus and increment decisions are probably being finalised now. I'll find out where we are in that process and whether I can still influence your numbers this cycle. If the window's closing, that's another reason to get me your list early.\n\n**3. Discuss a promotion.** After three years, it's fair to ask whether you're ready for a senior analyst role. A promotion usually brings a bigger jump than a normal raise. If you're not there yet, I'll tell you what gaps I see and what it would take.\n\n**4. Other things I can do.** If the cash is limited, I can look at a one-off bonus, a bigger role on projects, or training support. They don't replace a higher base, but they help.\n\nWhat I can't do is approve a raise on my own or promise a number today. It has to go through HR and finance, and they'll want evidence.\n\nSo the best thing you can do is get me that summary. Which of these matters most to you, a higher base, a promotion, or both?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course, and thank you for coming to me. It's not an easy conversation to start, and I'd much rather hear it from you than find out later.\n\nSend me that summary when you're ready, and I'll start talking to HR in the meantime so we're not losing time. Let's catch up again once I have some answers.\n\nAnd hey, your work over the past three years hasn't gone unnoticed. I want to make sure your pay reflects that.",
+   "read": []
+  }
+ ]
+}

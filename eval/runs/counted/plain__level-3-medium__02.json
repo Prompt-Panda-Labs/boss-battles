@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "1f3dcd74-2875-497a-b09c-cf97ada06fc1",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2192,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising this, and I'm glad you did. Five years on the team with consistently good results, so it's a fair conversation to have.\n\nYour work is solid, and I can speak to that. The challenge is that promotion to senior analyst gets decided in a room where I'm not the only voice. Right now, most of the senior leaders can't say what you've done, and that's a risk to your case. It's partly on me too, as I should have been giving you more exposure.\n\nSo here's what I'd like to do. First, I need you to send me a short summary of your top three to four pieces of work from the past 18 months. I don't just want tasks. I want the problem, what you did, and the impact in numbers where possible, like cost saved, decisions influenced, or time reduced. Second, I'll look for ways to get you in front of leadership before the cycle closes, such as presenting at the next business review or leading a readout on one of your projects. Third, I want you to think about what senior looks like beyond doing the work well. Are you shaping direction, mentoring the juniors, and being the person others come to when something is unclear? If there are gaps there, let's talk about them now rather than after the decision.\n\nI also want to be honest that I can't promise an outcome. Timing and headcount matter, and calibration across teams can be tough. But I can promise I'll put together the strongest case I can, and I'll tell you where you stand rather than leave you guessing.\n\nCan you get me that summary by next Friday? And tell me, what do you think is the work you're proudest of, and who outside our team would know about it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "That migration is a good example, and a 40% drop in report errors is the kind of number that gets attention. I want to make sure it lands properly, so a few questions.\n\nWho felt that improvement? If it's the finance team, or the people who present to the exec committee, then that's a story leadership will care about. Did anyone outside our team ever acknowledge it? Also, how did you lead it? Did you set the approach, bring other teams along, and handle the pushback, or did you execute a plan someone else designed? The answer makes a big difference to how I frame it.\n\nOn the deadlines, I appreciate the reliability, and I don't want to downplay it. But it's what I'd expect of a good analyst, and it won't be what separates a senior from the rest. The panel will want to see that you're operating at the next level: influencing decisions, anticipating problems before they land, and raising the quality of the people around you.\n\nSo beyond the migration, what else do you have? Think of a time you changed what someone decided, or took on something ambiguous without being asked. If you've got two or three of those, along with the migration, we'll have a real case.\n\nPut the details in that write-up for me, and be specific about your role in each one.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand why you feel that way, and I respect that you'd rather let the work do the talking. But I have to be straight with you: in promotion discussions, the work doesn't speak for itself. It gets spoken for by whoever is in the room, and the people deciding will be weighing you against others whose names they already know. If your work is strong but nobody can describe it, you're at a disadvantage, however unfair that feels.\n\nI don't think that means you need to become a self-promoter. Senior roles do involve being visible, though. Part of the job is explaining your work to people who don't know the details and making your case for why it matters. So the promotion conversation is, in a way, the first test of that skill.\n\nHere's what I'd suggest, and it's not a huge ask. Let's get you presenting the migration results at the next leadership review, with me backing you up. Then pick one or two senior leaders and ask for 20 minutes each, not to pitch yourself, but to get their view on where the business is heading and how your work connects to it. And send me regular updates on wins, so I'm not trying to remember them at calibration time.\n\nI'll be honest that with the timeline this cycle, we may not close the gap fully. If that's the case, I'd rather tell you now and build a clear plan for next cycle than have you caught off guard. But let's give it a real push first.\n\nAre you comfortable with the presentation? And if not, what's making you hesitate?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being upfront that you're unsure. That's a gap we can fix, and it's better to say it now than to find out in the panel.\n\nHere's how I see the difference. An analyst delivers good work on the problems they're given. A senior analyst picks the right problems, shapes how the team approaches them, and makes the people and decisions around them better. In practice, that means three things:\n\n1. **Scope:** You handle ambiguous, cross-team work without needing a detailed brief. The migration is a start, but I need to see it's a pattern rather than a one-off.\n2. **Influence:** Your analysis changes what people decide, and stakeholders come to you early, not just when they need a report.\n3. **Capability building:** You're developing others, whether that's mentoring a junior, improving how we do things, or documenting a method the team now uses.\n\n\"I feel ready\" is a fair starting point, but it won't carry the case. What will is evidence against those three areas. So before we meet again, I'd like you to do a self-assessment. For each one, tell me where you think you're strong, where you're thin, and what examples you have. I'll do the same from my side, and we can compare notes. Where we disagree, that tells us what to work on.\n\nI'll also pull up the formal senior analyst criteria from HR and share them with you, so you're not guessing.\n\nCan you have that self-assessment ready by next Friday, along with the project summary? Then we'll sit down for an hour and decide whether to push for this cycle or set you up properly for the next one.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "It could, but I wouldn't call it likely yet. Let me tell you why, so you're not relying on false hope.\n\nWhat's in your favour is five years of strong results, a migration with a clear number attached, and a manager who's willing to back you. What's against you is that leadership doesn't know your work, and we've got limited time to change that. I also can't yet point to examples of scope, influence and capability building across more than one or two projects. If I walked into calibration today, I'd be making the case on the migration and your reliability, and I think that would be a hard sell against people with more visibility.\n\nSo my honest read is that it's possible this cycle, but only if the next few weeks go well. That means the write-up is strong, the self-assessment shows real evidence rather than just good intent, and you get in front of leadership with the migration results before decisions are made. If all three happen, I'll go in and push hard for you.\n\nIf they don't come together in time, I won't put you forward half-prepared. A failed attempt can make the next one harder, so I'd rather hold off and set you up to succeed next cycle with a clear plan.\n\nI also don't know the exact submission deadline and headcount situation, so let me check with HR and come back to you early next week. Once I have that, we can decide how hard to push. In the meantime, don't wait on me. Start on the write-up and self-assessment now.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's what I'd focus on over the next two weeks, in order of priority.\n\n**This week**\n1. **Write up your top three or four projects.** For each, give me the problem, your specific role, what changed as a result, and who benefited. Use numbers wherever you can. The migration goes first, and I want more detail on how you led it: who you coordinated with, what obstacles you hit, and how you handled them.\n2. **Start the self-assessment** against scope, influence and capability building. Be honest. If you're thin in one area, say so, and I'll help you find ways to close it.\n\n**Next week**\n3. **Draft a short presentation on the migration.** Keep it to five or six slides, written for people who don't know the technical details: the problem, what you did, the result, and why it matters to the business. I'll review it with you, and we'll find a slot for you to present it.\n4. **Ask for two short conversations with stakeholders who benefited from your work.** Ask them for feedback and whether they'd be comfortable saying a few words if leadership asks. A line from someone outside the team carries a lot of weight.\n\n**Ongoing**\n5. **Find one way to build capability around you.** Offer to mentor a junior, document a process you own, or run a short session on something you know well. It doesn't need to be big, but I need to see you doing it.\n6. **Send me a short note whenever something goes well.** One or two lines is enough. It will help me a lot when I'm making your case.\n\nDon't try to do everything at once. If you only manage the write-up, the self-assessment and the presentation, that already puts us in a much stronger position.\n\nLet's catch up next Friday to go through what you've got. If you get stuck before then, come and find me. I'd rather help early than fix things at the last minute.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that, and I know you will. But let me say one thing before you go: working hard isn't what's holding you back, because you've already shown you can do that. What matters now is making sure the right people see the results, so put your energy there as well.\n\nI'm in your corner on this. Send me the write-up and self-assessment by next Friday, and I'll check with HR on timing and get back to you early next week.\n\nThanks for coming to me directly. That's the kind of initiative I like to see.",
+   "read": []
+  }
+ ]
+}

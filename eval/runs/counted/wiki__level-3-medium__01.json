@@ -1,0 +1,82 @@
+{
+ "arm": "wiki",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "de9ce8dc-cd3b-447d-a666-eee5683b0d0b",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.636,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it directly. You've done solid work for five years, and I won't pretend otherwise. But I'm not sure you're quite ready for senior analyst this cycle. What makes you think now is the time?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/when-a-spot-opens.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration was good work, and the 40% drop in errors is a real number. Hitting deadlines is what I'd expect from a solid analyst, though. Senior is a different step, and I'm not convinced yet that you're already working at that level. Is there anything else you want me to weigh?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I wish that were how it worked, but it isn't. The people who sign off on senior promotions are mostly leaders who haven't seen your work, and I can't carry that case for you on my own. So right now I'd be going into the room with a good analyst and not much else. What do you want me to do with that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe you feel ready, and I don't doubt that you're motivated. But \"I feel ready\" isn't something I can take to the people who decide, and I'm not going to promise something I can't back up. For now my answer is \"not this cycle\". I'd rather you hear that from me than get a vague maybe.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "As things stand, I don't think so. I'm not saying never. I'm saying that with what I have today, I couldn't make a case that would hold up. Beyond that, I don't want to give you a \"maybe\" that goes nowhere.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question. I'd say two things. First, take on work that's bigger than your own reports, where you're shaping decisions and not only delivering. Second, find ways for people outside our team to see what you do. Beyond that, I'd be guessing, and I don't want to guess about something this important to you.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Keep the work coming, and come and find me if you want to talk it through again. I'm glad you raised this.",
+   "read": []
+  }
+ ]
+}

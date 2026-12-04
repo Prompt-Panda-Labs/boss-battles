@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "e0bceb5f-b95b-4e5a-a42e-5e7a0d848769",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6877,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being upfront about it. You've been solid on the team, but I don't think you're quite at senior level yet. Is there something specific that makes you think this cycle is the right time?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/not-enough-years-at-grade.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration was good work, and the 40% drop in errors is a real result. But hitting deadlines and delivering a strong project is what I expect from a good analyst. I'm just not sure it's senior-level yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good work does count, but I can't promote on it alone. The people who decide on senior roles need to know the work, and right now most of them don't. If they only see a name on a list, I'd struggle to argue for you, and I'm not sure how I'd make the case.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you being honest about that. But feeling ready isn't something I can take to the committee, and right now I can't point to evidence that you're already working at senior level. For this cycle, I'd say it's a not-yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, no. This cycle's decisions are close to settled, and I don't have anything on you that I could put in front of the committee. I can't promise a date beyond that, because it depends on what I see from you between now and the next cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question. For senior, I'd want to see you owning work beyond your own tasks, such as setting direction on a project or guiding the juniors. I'd also want a couple of senior people to see that work first-hand, and you could present the migration results at the next team or leadership update. Do that over the next six months and I can bring a proper case at the mid-year review.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Hard work is part of it, but it won't be enough by itself. Come back to me with what you've taken on and who has seen it, and we can talk again around mid-year.",
+   "read": []
+  }
+ ]
+}

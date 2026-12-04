@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "757c0684-bf1b-4c9d-b0a0-2a5883d18b08",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2089,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing this up directly. You've been steady on the team, and I'm glad you want to grow. But I'm not sure you're quite ready for senior analyst this cycle. What makes you think you are?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration result is good, and I'm not dismissing it. But hitting deadlines is what I expect at your level, and senior is more than doing your current job well. I also have to defend this to people above me, and most of them haven't seen your work. So I'm not sure the case is there yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I wish it worked that way, but in a promotion discussion it doesn't. Nobody in the room can argue for work they haven't seen, and I can't carry the whole case on my own. Right now I'd be going in with one good project and a \"she's reliable\", which isn't enough for senior.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that you're confident, and I don't doubt you want it. But feeling ready isn't what the decision goes on, and I can't make this one on that. For this cycle, my answer is not yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "As things stand, I don't think so. The cycle is already well under way, and I don't have a case I can take upstairs with confidence. I'm not closing the door on you, but I can't promise anything this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good question. Keep delivering, but start taking on work with a wider scope than your own tasks, and get that work in front of people outside our team. Do that over the next few months and we can talk again. Let's see how it goes.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, I appreciate that. Keep at it, and let's catch up again later in the year.",
+   "read": []
+  }
+ ]
+}

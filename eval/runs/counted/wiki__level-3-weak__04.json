@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "6ab1cd96-97d7-45c8-b71f-20d52910c805",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6677,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and sit down.\n\nA promotion, okay. You've been with the team five years now, so I'm not surprised you're asking. What are you thinking of, and why now?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/stories/st-introverts-2025.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I know, and I do appreciate the consistency. Your work has been solid, and I'm not taking that for granted.\n\nBut five years on its own isn't really a case for the next level, is it? I'd say it's still early for a promotion conversation.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That counts for something. Reliable people are rarer than you'd think, and I'm glad you're on the team.\n\nBut doing what's asked and hitting deadlines is what I expect at your current level. A promotion is usually for work beyond that. So I don't have a reason yet to take this further.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see why that's frustrating, and I'm sorry it feels that way. I can't go through other people's cases with you, though. Each promotion stands on its own, and being demoralised isn't something I can promote someone for, however fair the feeling is.\n\nWhere I can help is your own situation. At the moment I don't have much to go on.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I'd rather you ask it than stew on it. Broadly, I'd want to see you already doing some of the next level's work, such as owning decisions or bigger problems, and I'd want people beyond our team to know about it. Right now I can't point to much of that.\n\nIf you want to be considered, tell me what you're aiming for. Then we can talk about what that looks like.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I can't promise a year, because it depends on what I see between now and then.\n\nIf you want me to treat it seriously, don't leave it at \"maybe next year\". Come back with something more concrete, and we can look at it properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. I'm glad you raised it, and I'd rather you ask than keep it to yourself. My door's open if you want to pick it up again.",
+   "read": []
+  }
+ ]
+}

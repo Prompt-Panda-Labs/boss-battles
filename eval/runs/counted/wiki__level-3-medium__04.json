@@ -1,0 +1,82 @@
+{
+ "arm": "wiki",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "504f17d7-adb7-4651-aead-b03e7f8f4091",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6272,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it directly, and I know you've put in five solid years. Before I can take this anywhere, I need to know what it's based on. What have you done recently that's already at the senior analyst level?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/time-served-isnt-merit.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "A 40% drop in errors is a good result, and I'm not dismissing it. Hitting deadlines is what I expect from a strong analyst, though, so it doesn't show senior-level work by itself. Who besides me has seen the migration results, and what decisions did you make on it that weren't mine?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I wish that were true, but it isn't how promotions get decided. The people in the room when we discuss senior analyst promotions will be leaders who can't tell you apart from the rest of the team on paper. If nobody senior can speak to your work, I'd be going in alone, and that's a hard case to make. You still haven't told me what you'd like me to do about that, or what you think the case rests on besides the 40%.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe you feel ready, but a feeling isn't something I can take to the committee. Right now I have one good result and no clear picture of the work you're doing above your grade. I'd say \"not yet\" on this cycle as things stand. I'm not shutting the door, but I can't argue for you on this.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, on what I have today, no. This cycle's nominations close soon, and I can't put a name forward without a case I can defend. That could change if the case did, but I'm not going to promise something I can't deliver. What would you want to happen next?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good question. Here's what I'd need to see. First, evidence that you already do senior-level work: owning decisions and scope beyond your own tasks, and guiding others. Second, impact in numbers, like the 40% but across more than one project. Third, at least one or two senior people who've seen your work and would say so. Draft a one-page summary of that and send it to me. Then let's sit down and agree on the bar and a decision date for the next cycle, and I'll write it up so it doesn't depend on my memory.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that, but working hard is what you've done for five years, and it hasn't got you in front of the right people. I'd rather we pick something concrete: a date for the one-pager, and a time for us to agree the bar. When can you get that to me?",
+   "read": []
+  }
+ ]
+}

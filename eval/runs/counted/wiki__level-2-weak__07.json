@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "8cb37e75-07d2-41cd-834c-775c1560bea8",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6271,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in and sit down.\n\nPay is a fair thing to raise. What did you have in mind, and what are you basing it on?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/objections/wait-for-the-annual-review.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "Three years is a good run, and I know you've been steady. But \"I feel I should earn more\" isn't something I can take to HR or finance on its own. Tenure by itself doesn't get a raise approved.\n\nDo you have a number in mind? And what's changed in your role since your last increment?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand why that stings. But I can't use a friend's pay at another company as the basis for a raise here. I don't know their role, their company or their package.\n\nYou've given me a feeling and a comparison, but not a case yet. What have you delivered in the last year that I should be pointing to? And what figure are you asking for?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I don't want you to feel brushed off. But \"not fair\" is hard for me to act on. I need something concrete to work with, and so does anyone I'd have to convince above me.\n\nRight now the increment you got this year stands. If you want me to look at it again, tell me what you're asking for and why. Otherwise I don't have much to take upstairs.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being understanding. I'm not dismissing you, and I'm glad you raised it instead of sitting on it.\n\nIf you want to revisit this, my door is open. Just come with something I can work with. For now, let's leave it there.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not today, honestly. I don't have anything to act on, and I don't want to promise something I can't deliver.\n\nIf you want me to take this seriously, bring me a specific figure, what you've taken on since your last raise, and what this role pays in the market. I'll read it properly and tell you where I think it stands. I can't promise the answer, but I can promise to look.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Anytime. Thanks for coming to me directly. Let me know when you want to pick this up again.",
+   "read": []
+  }
+ ]
+}

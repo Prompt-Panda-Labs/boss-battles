@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "c6754712-7c12-4b1d-a83e-484f934f70e5",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1851,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it, I appreciate you coming to me directly. S$5,300 is a specific number, so what is it based on? Walk me through how you got there.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a real improvement, and three days off the close is something I can take to people. But you've told me what you delivered, not why S$5,300 is the right figure. What are you seeing in the market for an analyst with your scope, and how far is that from where you are now?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe the job has grown, and the close improvement is a good example. But \"it's grown\" doesn't tell me whether S$5,300 is fair, and I can't take a number upstairs without something behind it. Can you pull together market figures for your role, and put your results in a short note with the numbers? Then we can look at it properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I do want to help, but \"something can be done\" is hard for me to act on. If you tell me what you're asking for, whether that's the full S$5,300, a smaller step now, or a dated review, I can see what I can take forward. And as I said, market figures and a short note on your results would give me something concrete to put in front of my own boss.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, not much on pay itself. It's December and this year's numbers are closed, so I can't promise a change before year-end. What I can do is commit to a proper review in the new cycle. If you send me the market figures and a one-page note on your results by mid-January, I'll take it up properly and give you an answer by a set date. Can we agree on that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "If you send the note by 15 January, I'll go through it with HR and give you an answer by the end of February, ahead of the March cycle. I can't promise the full S$5,300, but you'll get a clear yes, no or partial, with reasons. I'll put the dates in an email today so we both have it in writing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, the next step is on your side: I'm waiting for your note and the market figures by 15 January, and then I'll come back to you by the end of February. Without them I'll have nothing to take to HR. I'll send the email with those dates today.",
+   "read": []
+  }
+ ]
+}

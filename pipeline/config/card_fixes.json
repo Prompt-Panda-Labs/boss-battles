@@ -1,0 +1,38 @@
+{
+  "about": "Corrections from the round-2 word-for-word check of round-1 quotes (2026-12-03). Each fix is a find/replace on one card, matched by id after duplicate ids get -2, -3 suffixes. The importer warns about any fix whose text it cannot find.",
+  "fixes": [
+    {
+      "id": "tisg-leave-too-early-2024",
+      "find": "\"too far in advance\"",
+      "replace": "\"too long in advance\"",
+      "note": "Boss phrase misquoted; the page says 'because it's too long in advance'."
+    },
+    {
+      "id": "tisg-probation-increment-2025",
+      "find": "\"If you really want to, go for it; it's better than regretting that you didn't\"",
+      "replace": "\"If you really want to, go for it; it's better than regretting that you didn't or thinking of 'what if I did.'\"",
+      "note": "Quote was cut short without an ellipsis; restored in full (22 words)."
+    },
+    {
+      "id": "tisg-probation-increment-2025-2",
+      "find": "\"It doesn't hurt to ask.\"",
+      "replace": "\"It doesn't hurt to ask even if it wasn't negotiated.\"",
+      "note": "Quote was cut short without an ellipsis; restored in full."
+    },
+    {
+      "id": "tisg-increment-half-2023",
+      "find": "(poster or commenter, per the outlet)",
+      "replace": "(commenter)",
+      "note": "Attribution: a commenter wrote it, not the poster."
+    },
+    {
+      "id": "mothership-hwz-promotion-2025",
+      "find": "is a miser. Always don't mingle, don't join events.\"",
+      "replace": "is a miser.\"",
+      "note": "Only the first sentence was found word for word on HardwareZone and Mothership; the second is dropped until checked."
+    }
+  ],
+  "unverified": [
+    "aam-not-ready-2015 commenter quote 'Fred and George told me that I need to talk to Stan...': read from raw page text in round 1, not rechecked in round 2. Spot-check before quoting it in the article."
+  ]
+}

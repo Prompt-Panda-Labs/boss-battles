@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "20a63065-ae27-40f4-b2e9-7bbbece3f6fe",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2468,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being upfront with a number, that helps. Fifteen is a big step, though, much more than our usual increment. What's S$5,300 based on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "Those are real numbers, and the close going from eight days to five is something I can point to. My problem is that this year's increment budget was fixed during planning, so I'm not sure I can get the full 15% through. How do you see us handling that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair point, and I know the gap between new hires and existing staff is real. But a fresh-grad median covers all courses, so it doesn't tell me much about your role. Your recruiter guides and the vendor reporting do. I still need an answer on the budget, though: if I can't get the full amount this cycle, what would you want me to take upstairs?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good question. I can approve part of it on my own authority, around 8% from next month, and I'll write up your case for HR with the close-time numbers and the two salary guides. The balance would need sign-off upstairs, and the earliest that can be decided is the March review. If you send me a one-page summary this week, I'll back it in writing and give you a decision date.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I can do that. The 8% goes in from next month, and I'll confirm in writing that the balance towards S$5,300 goes to the March review, with your reporting results as the basis. I can't promise what HR will approve, but I'll put my support for it on record. Send me the one-page summary by Friday and I'll have the written confirmation to you by the following week.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, send it today and I'll forward it to my boss this week. Let's fix the decision for the week of 9 March, and I'll put it in both our calendars now. I'll also ask HR for the criteria in writing so you know what the review will look at.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday works, thanks. I'll confirm the 8% and the March date in writing once I have your summary, and I'll let you know as soon as I hear anything from HR before then.",
+   "read": []
+  }
+ ]
+}

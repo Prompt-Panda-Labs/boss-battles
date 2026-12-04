@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "57af6b86-783d-47ad-ada3-e99fdcb78248",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.7027,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting this on my calendar. Five years is a solid run, and I've seen your numbers. Before we go further, tell me what you're basing \"senior analyst\" on. What are you doing now that sits above the analyst role?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/when-a-spot-opens.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful, and the 40% is a real number. What was the baseline, and what did it save in hours or rework? Also, who outside this team has seen that work, and would any of them speak up for you if the promotion came up in the room?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That helps, and I'm glad she's on side. You still haven't answered my question, though. If I take this upstairs, I need the baseline and the hours or dollars saved. I can't carry \"40%\" into a calibration room on its own.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. The bar is three things: you own an outcome that crosses teams, you can show its impact in numbers, and others already rely on you to develop people and brief leadership. You're close on the second and third. The gap is the numbers, because I still don't have your baseline or the savings. I'd also like to see you own something beyond our team's reports.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I'll agree to that. I'll write up the three criteria and send them to you this week. The final call sits with the calibration panel, which I sit on and which meets in March, so we'll review your progress in February before it goes in. Send me a one-page summary with the baseline, the savings and your regional head's support, and I'll take it to the panel myself.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday works. Send it to me, and I'll book 30 minutes the following week to go through it before it goes to the panel. I'll also confirm the criteria and the February review date by email, so we both have them in writing.\n\nI'm glad you pushed on the specifics today.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. Talk Friday.",
+   "read": []
+  }
+ ]
+}

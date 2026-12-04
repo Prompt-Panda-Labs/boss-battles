@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "82392441-7747-4b0a-b764-d613ca443c16",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.7193,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it. Five years is a solid run, and I'm glad you told me what you want. What's the case you'd put to the promotion panel for senior analyst? I'd like to hear specifics: what you've delivered, and where you're already working beyond your current grade.",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/when-a-spot-opens.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The 40% drop in report errors is a good number. Hitting deadlines is what I'd expect at your current grade, so it doesn't make the case for senior. On the migration, how big was it, who was affected, and did you set the approach or carry out a plan someone else made? I'm trying to see whether that was analyst work or senior work.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I wish that were how it worked, but the people who sign off on a senior promotion mostly judge what they've seen or what someone has told them. Right now I'd be arguing your case to them mostly on my own word. You also haven't answered what I asked: was the migration your design and your decisions, or were you carrying out a plan? That's the part I'd need to know about.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "Feeling ready matters to you, but I can't take it to a panel. It isn't evidence. As things stand, I can't put you forward this cycle. All I have is one good project, a clean delivery record and a gap in what leadership knows about you. You say you're not sure what senior requires, and that's a fair thing to be unsure about. What would you want to do about it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "On what I have today, no. I'd be sending the panel a good project and a feeling. That could change if the evidence changes, but I won't promise a \"maybe\" I can't back up. Saying \"could it happen\" doesn't tell me what you'd put in front of me.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a better question. For next-level work, I'd want to see you owning decisions beyond your own tasks: setting the approach on a project, influencing how others on the team work, and quantifying the effect. The migration could be the start of that if you tell me what was yours. I'd also want two or three senior people to have seen your work. If I see that by the mid-year review, I can take you to the panel next cycle. That's about six months from now.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Working hard is the baseline, though, and it won't get you to senior on its own. If you want me to take this seriously, come back to me with a short plan covering what you'll take ownership of and who you'll show it to. We can look at it together then.",
+   "read": []
+  }
+ ]
+}

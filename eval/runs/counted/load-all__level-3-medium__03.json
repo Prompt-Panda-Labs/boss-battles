@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "afd95697-2cd2-4be7-a817-238444c89b0b",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2339,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it directly. Your work has been solid, and I know the team relies on you. But I'm not sure you're quite at senior analyst level yet, and promotion cycles are tight this year. Why do you think now is the right time?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The 40% reduction is a good result, and I won't take that away from you. But delivering well on your own deadlines is what I expect at your current level. Senior is a step up from that, and the people who sign off on promotions haven't really seen you work at that level. I'd be going into that room without much to show them.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I wish that were true, but in promotion discussions it usually isn't. Nobody in that room can speak up for work they haven't seen, and I can't make the case on my own. So right now I'd say it's not this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe you feel ready, and that confidence counts for something. But a feeling isn't something I can take to the people who decide, and right now I don't have much else to put in front of them. So my answer for this cycle stays the same.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, no. This cycle's submissions are nearly settled, and I can't put your name forward on what I have in front of me today. I'm not saying it will never happen, and I don't want you to leave thinking the door is closed.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good question. Senior here means you're scoping work and making calls on your own, and a few people above me can speak to that firsthand. So pick one piece of work with real impact, present it at the next leadership update, and I'll make sure the right people hear about it. Let's sit down in January to write the criteria down and agree what you'd need to show by the next cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Appreciate that, and I know you will. But working hard isn't what's been missing, so let's not leave it there. Can you send me an invite for early January so the criteria conversation actually happens?",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "e69a8909-dfe7-4edc-a16d-13152b3bc80c",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6981,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting a number on it, S$5,300 is clear. A 15% jump is well above what we normally approve, though, so I need to understand what it's based on. What are you comparing it to, and what's changed in your work since your last increment?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "Those are real points. Cutting the close from eight days to five is a concrete result, and the guides support your range. I do have a couple of questions. Are those guides for our sector and company size? And can you put a number on what the faster close and the vendor reporting save or deliver? My concern is that raises outside the cycle are tight this year, and I'll have to justify any figure to my own boss.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair point, and I won't wave it away. Starting pay has moved faster than our increments, and that's a gap I know about. But it's an argument about why, not about how much, and the company's usual answer is that new hires are paid market rate and existing staff get the annual increment. You haven't answered my two questions yet: are those guides specific to our sector, and what's the faster close worth in time or cost? I need those to take this upstairs, especially with the budget as tight as it is.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question. On my own I can't approve 15%. Anything off-cycle needs my director's sign-off, and the budget for this cycle closes in March. What I can do is take a recommendation upstairs and commit to a written review date. If the case holds up, I could also push for part of the increase to be effective now and the rest at the March cycle. To do that I need a one-page summary from you with your results in numbers, the sector the guides cover, and your figure. Can you get that to me this week?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I'm willing to work on that basis. Once I have your one-pager, I'll put in writing that I'm recommending part now and the balance at the March review. I'll email you the amounts and effective dates once my director confirms them, so you have something in writing and not just my word. I can't promise he'll approve the full S$5,300. What split would you propose, and what would you accept as the minimum now?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, let's set one. Send me the one-pager today, and I'll forward it to my director by Friday. I'll ask him for a decision before the end of next week, and I'll tell you the outcome by then, even if the answer is only partly yes. I'll confirm the date in the email when I reply to your summary. You still haven't told me the split you'd propose or your minimum for now, so put those in the one-pager too.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday is tight. I said I'd forward it to my director by Friday, so I need it in my inbox by Friday morning at the latest. If it comes later, the decision date moves with it. Please send the split and your minimum in the same email. Once it's in, I'll reply to confirm the dates.",
+   "read": []
+  }
+ ]
+}

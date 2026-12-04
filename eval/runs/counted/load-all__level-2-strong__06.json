@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "69dda8d3-5796-488e-bbcc-4a26f16bb9ac",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2367,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming to me directly, I appreciate that. S$5,300 is a big jump from where you are now, though. What is that figure based on?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful, and the close going from eight days to five is a real result. I'd want to see the two guides, and I'd need to check where you sit against others at your grade. The catch is that increment budgets for this year are already locked, so anything outside the March cycle means me taking a case upstairs. What would you want me to take to them?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand the squeeze, and I won't pretend a 2% increment keeps up with what new hires are starting on. But a fresh-grad median covers every course and company, so it's the weaker part of your case. The recruiter guides and the faster close are what I could actually put in front of HR. So back to my question: if I can't promise 15% today, what exactly would you want me to take upstairs?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. On my own, I can back your case, send it to HR this week with my support, and give you a decision date in writing. What I can't do is approve an off-cycle increase myself, and the amount and timing sit with HR and the March cycle. If you send me a one-page summary of the close results and the two guides by Friday, I'll push for the S$5,200 end of that range now, and for the rest to be locked in at March.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's a reasonable structure, and I'll propose it that way: part of the increase now, the balance at the March review, with the amounts and dates written in the submission. I can't promise HR will approve it, but I'll back it and tell you their answer by a set date. Send me the one-page summary by Friday, and I'll confirm by email what I've submitted.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, please send it today and I'll forward it to my boss first thing tomorrow. I'll come back to you with an answer, or at least a clear status, by Friday 18 December. If it's approved, the split goes into a written confirmation, and if it isn't, I'll tell you what they need to see before the March review.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. If you can get it to me today I can forward it tomorrow, but Friday still works as long as it's a single page. I'll see you in the calendar for 18 December.",
+   "read": []
+  }
+ ]
+}

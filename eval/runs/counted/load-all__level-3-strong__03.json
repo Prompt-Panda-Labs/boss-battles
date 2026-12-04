@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "316a631a-ea38-4ab8-8016-8cc19f533211",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2095,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting this on my calendar. Your results have been solid, I'll say that. But senior analyst is a real step up from what you do now, so tell me: what makes you think you're ready this cycle?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good work, and the 40% is a number I can take to people. But the decision doesn't sit with me alone. The panel is mostly leaders who don't see your work day to day, and right now I'm not sure they'd know your name. How do you see that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That changes things. A regional head backing you is exactly what the panel needs to hear, and it's more than most candidates bring. I'm leaning towards putting you forward, but there's a catch: senior headcount for this cycle is tight, and I'd need to know the panel will treat this as a real case. What would you want from me to make that happen?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. The bar is three things: you own a workstream end to end, you grow other people, and you show measurable impact beyond your own team. On the first two you're already there, and the migration covers the third. The one gap is that your impact has mostly been described by you and me, so I'd want the regional head's support in writing and one more senior stakeholder who can speak to your work directly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, let's do that, and I'd rather not wait on it. I'll send you the written criteria by next Friday and put you forward this cycle, on the condition that the regional head's support is in writing and one more senior person can speak to your work. If headcount blocks it this round, we'll sit down again in the March review with the same criteria, and the promotion panel makes the final call on my recommendation. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "That would help a lot, thanks. Keep it to one page with the three criteria, your numbers, and the names of the two people backing you, so I can forward it as is. One thing I need from you now: who's the second senior person who can speak to your work directly?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, calendar invites will make it real. But you didn't answer my question: who's the second senior person who can speak to your work? Without a name, the case is just you and the regional head, and I'd like the panel to hear from more than one person.",
+   "read": []
+  }
+ ]
+}

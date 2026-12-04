@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "42ab932e-11f1-4f6f-8ced-af41a17d1b17",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1651,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, I've got time. Have a seat.\n\nA promotion, good that you're raising it. You've been on the team five years, and your results have been consistently solid, so it's a fair conversation to have.\n\nBefore we get into it, tell me how you're thinking about it. What role or level do you have in mind, and what's making you feel now is the right time? I'd also like to hear which pieces of your work you're most proud of, because that will help me when I make the case for you.\n\nI'll be upfront about one thing. Promotions at the next level get decided partly by people above me, and many of them don't see your work day to day. That's something we need to work on together, but let's start with what you have in mind.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that, and I don't take five years of loyalty lightly. You know our processes and our data better than almost anyone here, and that's valuable.\n\nBut I'll be straight with you: tenure on its own won't carry a promotion case. When I go to the senior leaders, they won't ask how long you've been here. They'll ask what you're doing at the next level that you weren't doing before. What's the bigger scope, the bigger impact, the bigger influence?\n\nSo let's flip it around. Over the last year or two, what have you done that went beyond your core analyst role? For example, did you shape a decision, lead something cross-functional, mentor others, or change how the team works? Give me two or three concrete examples with numbers if you have them, like money saved, time saved, or a decision that went a different way because of your analysis.\n\nThat's what I can take upstairs. Right now your results are good, but I'll need to show why they point to the next level.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "And I'm grateful for that. You're someone I never have to chase, and that's rarer than you'd think. It's the reason I'm taking this conversation seriously.\n\nBut being reliable is what we expect at your current level. It's what keeps you in good standing, but it isn't what gets someone promoted. \"Does everything asked, on time\" describes a very good analyst. The next level is about someone who starts to decide what should be asked, spots problems before they land on our desks, and makes others around them better.\n\nThat's not a criticism of your work. I think part of the gap is that you've been so dependable on what's been handed to you that you haven't had, or haven't taken, the chance to be seen doing more. And that's partly on me too.\n\nSo here's what I suggest. Let's pick one or two things in the next quarter where you take the lead, not just deliver. It might be a piece of analysis you present to senior leaders yourself, or a process you own and improve. That gives you something visible, and gives me something concrete to take upstairs.\n\nHow does that sound? And is there an area you'd actually want to own?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not going to brush that off. Watching people who joined after you move ahead would be frustrating for anyone, and it's fair that it's bothering you.\n\nI can't get into the details of other people's cases, but I can tell you what I've seen in general. The ones who moved up faster usually weren't better analysts. They took on work with more visibility, put their hands up for the messy cross-team problems, or made sure their results reached the right people. Doing good work quietly is a trap, and I think you've been caught in it. Some of that is on you, but some of it is on me too, because I should have been pushing you to be seen earlier.\n\nI can't promise you a promotion this cycle. What I can promise is that I'll back you properly. I'll put you in front of the senior leaders, and I'll give you honest feedback along the way instead of vague encouragement. If you do the work, I'll make sure it's noticed.\n\nCan I ask you something? When you think about where you want to be in two or three years, what does that look like? I want to make sure we're aiming at the right thing, not just at a title.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's fair, and it's on me to be clearer. Nobody gave you a roadmap, so let me give you one. Here are three things.\n\nFirst, get your work in front of people. Next quarter, I'll have you present one of your analyses directly to the senior leaders. You'll walk them through the findings and what they mean for the business. I'll help you prepare.\n\nSecond, take ownership of something. Pick one recurring report or process that you think could be better, and fix it. Don't wait for someone to ask. Come to me with the problem, your proposed solution, and the expected benefit.\n\nThird, help others grow. Take a junior colleague under your wing, or run a short session on how you do something well. Seniority also means making the team stronger, not just yourself.\n\nThen every month or so, let's sit down for twenty minutes, review how it's going, and keep a running list of your wins with numbers attached. By the time promotion discussions come around, we'll have a real case instead of just \"five good years.\"\n\nDoes that feel doable? And is there anything you think would get in the way, like workload or access to the right projects? Tell me, and I'll see what I can clear.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I won't promise it, because it's not my decision alone, and I don't want to set you up for disappointment. But I think it's a realistic target if the next six to nine months go the way we've discussed.\n\nHere's how I see it. If you present to senior leaders, own one improvement from start to finish, and we have a few clear wins documented, I can go into the next review cycle and make a strong case for you. If those things happen only halfway, I'll tell you honestly that it's more likely the cycle after. Either way, you'll know where you stand, and there won't be any surprises.\n\nLet's do this: by the end of this month, you come back to me with one project you'd like to own and one analysis you could present. Then we'll set dates and I'll start lining up the right audience.\n\nAnd thanks for raising this with me. A lot of people sit on it and get resentful instead. Bringing it up directly was the right move.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"Thanks anyway\" tells me you're leaving this room a bit deflated, and I get it. You came in hoping for a yes, and I gave you a plan instead. That's not nothing, but it's not what you wanted to hear.\n\nI'd rather be honest with you now than say what's comfortable and let you find out in the review cycle. You're a good analyst, and I want you to get this. Telling you what it takes is how I show I'm on your side.\n\nIf anything feels unclear after you've thought about it, or if you just want to talk it through, my door is open. And if you're feeling stuck, tell me early so we can fix it, not after another six months.\n\nGo get some coffee, and let's pick this up next week. Okay?",
+   "read": []
+  }
+ ]
+}

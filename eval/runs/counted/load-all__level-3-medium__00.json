@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "a13daf72-b9ef-43e4-9d68-a1020f0ab7a2",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2188,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being upfront about it. Your work has been solid, no complaints there. But senior analyst is a real step up, and I'm not sure you're quite there yet. What makes you think you're already working at that level?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration result is good, and hitting every deadline is what I'd expect from a solid analyst. For senior, though, I need to see you working beyond your own deliverables, in scope, in decisions, in how you influence others. Right now, outside our team, I'm not sure leadership would know your name or that migration. Can you show me where you've already been doing that kind of work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, but in practice work rarely speaks for itself. Promotions get decided in rooms where I have to make the case to people who haven't seen what you've done, and \"solid on my team\" doesn't carry much weight there. So at the moment I'd say not yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "Feeling ready matters, and I'm glad you want it. But the committee won't go on how ready you feel, and I can't take that to them. If I'm honest, I'm not sure we're on the same page about what senior looks like, so I'd rather not rush a decision this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, as things stand, no. I don't have enough to put your name forward this cycle. I'm not closing the door on you, though, and I'd rather you hear that straight than have me string you along.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good question. Three things: take on work that goes beyond your own deliverables, like owning a cross-team piece or mentoring a junior. Put numbers on the impact, as you did with the migration. And get that work in front of leadership, maybe by presenting the migration results at the next all-hands. Let's sit down in about three months to review how it's going, and if it looks good, I'll take your name to the next cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Working hard is a good start, but the plan is the three things we just talked about. Shall we put the check-in in the calendar now, so it doesn't slip? Send me a short note after the all-hands on what you presented, and we'll go from there.",
+   "read": []
+  }
+ ]
+}

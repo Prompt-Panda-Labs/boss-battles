@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "a437b50d-46d4-4241-b14d-23dfde54563d",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2296,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing this up, and I appreciate you being direct. Three years is a solid stretch, and I know your raises haven't kept pace with what you've been contributing.\n\nFifteen percent is a big jump, though. I can't commit to that number today, because it would need HR and finance sign-off, and they'll want to see a clear case. So help me build it. What do you think has changed in your role since you started? Are you handling work that's more complex, higher-stakes, or more independent than before? And if you have specifics, like projects you've led, processes you've improved, or numbers you've moved, bring them to me. I'd rather argue your case with evidence than with a general \"he's been here three years.\"\n\nI'd also like to know how you arrived at S$5,300. Is it based on what analysts at your level are being paid in the market, or on cost of living and your own situation? Both are valid, but they lead to different conversations.\n\nHere's where I stand. I think there's a real case for you to be paid more than you are now. Whether it all happens in one step, or as a mix of an adjustment now and a clearer path to promotion, is something I'd need to explore. Give me a week or so to talk to HR and check the salary bands. In the meantime, send me a short summary of your contributions and any market data you have, and I'll take it from there.\n\nDoes that sound fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's what I was hoping to hear. Cutting the monthly close from eight days to five is a real result. It frees up time for the whole team and gets numbers to leadership faster, and taking over vendor reporting on top of that is more scope than your role was set up for. That's the sort of thing I can take to HR.\n\nThe market data helps too. If two separate guides put a three-year analyst at S$5,200 to S$5,600, then S$5,300 isn't an aggressive ask. It's the lower-middle of the range. It also tells me you've been paid below market, and I don't love that.\n\nI have to be honest about two things. First, the size of the increase. Fifteen percent is hard to get through in one cycle, because HR looks at both the band and how far we're moving someone at once. I'll push for it, but I can't promise the full amount. Second, timing. We're in early December, so budgets for next year are largely set. I'll need to find out whether this can go through as an off-cycle adjustment or has to wait for the January review.\n\nBefore I go in, can you give me two things? First, a one-page summary with the before and after on the close, the hours or effort saved if you can estimate it, and what the vendor reporting involves. Second, the names and dates of those two salary guides, so I can cite them properly.\n\nI'll aim to get you an answer within two weeks. If the full S$5,300 isn't possible right away, I'd rather agree on a concrete plan with you, such as a first step now and a firm date for the next, than send you off with a vague \"let's revisit it later.\" Fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair point, and it's uncomfortable to hear. If someone with three years of experience and expanded responsibilities is sitting near graduate pay, that's a problem for the company as well as for you. It's also the kind of thing that makes people start looking elsewhere, and I'd rather fix it than lose you.\n\nLet me be straight about the 2%. Those raises mostly reflected the company-wide budget in those years, not a verdict on your work. But that's an explanation, not a defense. Small increases compound the wrong way, and I should have flagged the gap earlier instead of letting it build up.\n\nFor the case, I'd like to use the graduate comparison, but I need numbers. Can you add to your summary what current graduate offers for similar analyst roles look like, and where your salary sits against them? HR will react much more strongly to \"I'm paid X, graduate starting pay is Y\" than to a general statement. If your calculation of the real-terms erosion is based on the CPI figures, include those too.\n\nI'll say this clearly: I'm going into that conversation to advocate for you, and I'll make the case for the full S$5,300. If I come back with something short of it, I'll be upfront about the reasons and what the next step is. I won't just hand you a smaller number and leave it there.\n\nSend me the summary by early next week if you can, and I'll start the conversation right after.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's the split, as plainly as I can put it.\n\n**What I can decide myself:**\n- Whether I back your request. I will, and I'll put that in writing to HR.\n- Your title and scope. If the vendor reporting and the close work justify a \"Senior Analyst\" title or a formal change in responsibilities, I can recommend it, and that helps your case on pay.\n- Non-salary items within my own discretion: flexibility on working arrangements, training or certification funding from my team budget, and a clearer promotion timeline with milestones that we agree on and I put in writing.\n- Timing of the conversation. I can take this to HR now instead of waiting for the January cycle.\n\n**What needs to go upstairs:**\n- The salary number itself. Anything outside the standard increase guidelines needs HR and my director to approve, and finance has to confirm there's room.\n- An off-cycle adjustment. That's an exception to the normal calendar, so it needs a stronger justification.\n- A one-time market adjustment for being under the band. That's a separate mechanism from a merit increase, and probably our best route here, because it frames this as correcting a pay gap instead of rewarding a good year.\n\nI can't promise those will go through. My plan is to ask for the market adjustment to S$5,300, with the January review as a fallback if they won't do it off-cycle. If they only approve part of it, I'd ask for a committed second step with a date rather than an open-ended \"we'll see.\"\n\nI'd rather tell you now what I control and what I don't than let you think I can wave this through on my own. Does that help?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's a reasonable structure, and I'll ask for it. A staged adjustment is easier for finance to approve than a single large jump, so it may help us.\n\nI can't guarantee the \"in writing\" part, though. I can write down my recommendation and the plan we've agreed on, and I'll send it to you by email. But whether the company will put a binding commitment to a future raise into your contract or an official letter is up to HR. Many companies won't, because future pay is formally tied to budget and performance at the time. If HR won't, I'd push for the next best thing: a written note on the file, signed off by me and my director, saying that the second step to S$5,300 is the agreed target, conditional only on you maintaining your current performance.\n\nTo make it concrete, I'd propose something like this:\n- A first adjustment now, as close to the midpoint as I can get, effective from January at the latest.\n- A second adjustment at the next review, taking you to S$5,300.\n- Clear conditions, agreed in advance and written down, so it isn't a case of moving goalposts later.\n\nIf I can get it, I'd rather have the first step be larger, so you don't carry the gap through most of the year.\n\nI won't accept a vague outcome like \"we'll look at it again.\" If I can't get a dated commitment, I'll tell you so, and we can talk honestly about what that means for you.\n\nCan you live with that approach as a fallback?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, send it today and I'll forward it on Monday morning, 7 December, with my recommendation attached.\n\nHere's the timeline I'd propose:\n- **Monday, 7 December:** I send your summary and my recommendation to HR and my director.\n- **By Friday, 11 December:** I'll have spoken to both of them and know whether an off-cycle or market adjustment is possible.\n- **By Friday, 18 December:** You get a decision from me, in person, with the numbers and dates, and I'll follow up in writing the same day.\n\nThat puts the answer before the year-end shutdown, and if the first step is approved it can take effect from January payroll.\n\nIf things slip, for example because my director is away, I'll tell you by Wednesday the 16th instead of letting the date pass silently. And if it's a no or only a partial yes, I'll explain what was said and what we can do next.\n\nDoes Friday the 18th work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks. One thing to check on timing: today is Friday the 4th, and I'm planning to forward everything on Monday morning. If \"by Friday\" means today, that's perfect. If you meant next Friday, that's too late for my timeline, so I'd need it by end of day Sunday or first thing Monday at the latest. Could you tell me which you meant?\n\nI'll put the 18th in my calendar as well, and I'll tell you by the 16th if anything is slipping.\n\nI'm glad you raised this directly, and I think you've made a strong case. Talk soon.",
+   "read": []
+  }
+ ]
+}

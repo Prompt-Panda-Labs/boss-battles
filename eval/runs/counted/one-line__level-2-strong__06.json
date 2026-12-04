@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "2df7a051-8c69-499f-9210-798c7567c23d",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2659,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it, and I appreciate you being direct. I'll be direct back: 15% is a big jump. It's well outside what I can approve in a normal cycle, and the 2% you've been getting is in line with what most of the team has seen.\n\nYou've been solid for three years, and I'm not disputing that. But \"I've been here three years\" isn't a case for 15%. Tenure alone doesn't move numbers like that.\n\nWhat I'd need from you:\n\n1. **Scope.** What are you doing now that you weren't doing a year or two ago? Are you owning work that used to sit at a more senior level?\n2. **Impact.** Give me specifics: projects, savings, revenue influenced, errors prevented, decisions your analysis changed. Numbers, not adjectives.\n3. **Market.** If you're citing market rates, show me where they come from. Comparable analyst roles in Singapore at your level and experience, not a headline number from a job board.\n\nEven if you make a strong case, I'd have to take it to HR and finance, and I can't promise they'll agree to 15% in one step. A more realistic outcome might be a smaller raise now, or a promotion path with a defined timeline.\n\nSo tell me: why S$5,300, and what makes you think you're worth that today?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's more like it. Cutting the close from eight days to five is a real result, and taking over vendor reporting is a real expansion of scope. I'm not going to wave either away.\n\nI still have questions before I can carry this upstairs.\n\n**On the close:** How much of the improvement was yours? If you redesigned the process, automated steps, or fixed a recurring bottleneck, that's a strong story. If it was a team effort or came partly from a system change, I need to know that now, because finance will ask. And what did three days back actually buy us? Fewer overtime hours, earlier visibility for leadership, faster decisions? Give me one line I can repeat to my boss.\n\n**On vendor reporting:** Was that handed to you on top of your existing work, or did it replace something? And who did it before you? If it was a more senior person, that strengthens your case.\n\n**On the salary guides:** Recruiter guides tend to reflect what it costs to hire someone from outside, and they vary a lot by industry and company size. They help you, but they're not decisive. Send me the two guides, and tell me which parts of the range you think match your actual responsibilities.\n\nHere's where I am. You've moved me from \"this is a stretch\" to \"this deserves a serious look.\" I'm not at 15% yet. A raise to the S$5,200 to S$5,300 band is a number HR may be able to defend, but with a ~2% history, they'll likely push for a staged increase or tie part of it to a title change.\n\nPut the close improvement and the vendor reporting scope into a one-page summary with the guides attached, and send it to me by end of next week. If it holds up, I'll take it to HR and push for it. I can't promise the outcome, but I'll make the case properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear the frustration, and I won't pretend 2% a year has been generous. In some of those years inflation ran at or above that, so your real pay has been flat at best. That's a fair point, and I'll mention it to HR.\n\nBut I'd be careful about how you use it. \"I earn about what a fresh grad starts on\" is a claim, and right now it's a feeling. Fresh grad analyst offers in Singapore vary a lot by industry and degree. Depending on the field, you might be well above them. Which starting salary are you comparing yourself to, and where did it come from? If it's from the same guides you already cited, it fits into your one-pager. If it's from a friend's offer letter, I can't use it.\n\nI'd also keep this argument separate from the one about your performance. Inflation and compression explain why you're frustrated, but they don't justify 15% by themselves, because everyone on the team has faced the same 2% cycles. What sets you apart is the close, the vendor reporting, and the market gap. Those are the points that will make a case for you specifically. The inflation point supports the case that we've fallen behind and that a catch-up is reasonable, but it won't carry the case alone.\n\nMy position hasn't changed. Send me the one-pager with the close improvement, the scope change, the guides, and your fresh-grad comparison if you can source it. I'll push for a meaningful adjustment, but I can't guarantee 15%.\n\nOne more thing, and I'm not asking you to answer today: if the number comes back lower than you hoped, what would you want to see from me, whether that's a timeline, a title change, or a mid-year review?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Straight answer: less than you'd like.\n\n**What I can decide on my own:**\n- Whether I back your case. If I do, I'll put my name behind it, and that carries weight.\n- Your workload and scope. I can formally assign you vendor reporting as part of your role, so it's on the record rather than informal extra work.\n- Development and visibility: leading the close improvement in front of leadership, a stretch project, or training I can fund from my own budget.\n- Timing. I can decide not to wait for the annual cycle and raise this off-cycle, but that's a request, not an approval.\n\n**What needs to go upstairs:**\n- Any increase outside the normal band. A 2% history and a 15% ask will get questioned, and I can't approve that myself.\n- A title change or regrading, which HR owns, and which is often the easiest way to justify a bigger number.\n- Off-cycle adjustments, which need sign-off from my boss and HR, and usually finance.\n- Anything that sets a precedent. If I give you 15%, others on the team will ask why.\n\nI won't pretend I can promise an outcome. If your one-pager is strong, my job is to make the best case upstairs, and I have a decent track record of getting reasonable requests through. A well-supported adjustment into the S$5,000 to S$5,200 range is something I'd feel confident arguing for. Going all the way to S$5,300 in a single step is harder. Splitting it might work: part now, the rest at the next cycle or on a promotion.\n\nOne thing I can do now: ask HR what the actual salary band is for your grade and where you sit in it. If you're near the bottom, that helps us. If you're already close to the top, that changes the conversation, and I'd rather know before I go in.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's a reasonable structure, and it's the one I'd propose myself. Part now, with a defined path to the rest, is much easier to get through HR than one big step.\n\n**On \"in writing\":** I can put in writing what's mine to commit to, which is a lot but not everything.\n\nWhat I can document:\n- The increase approved now, in your revised salary letter from HR.\n- The date of your next review, and that the S$5,300 target will be formally on the agenda.\n- The criteria we agree on, such as sustaining the five-day close, owning vendor reporting, and whatever else we settle on. I'd send those to you by email after this conversation.\n- My recommendation to HR that the remaining adjustment be made at that review if the criteria are met.\n\nWhat I can't promise is a guaranteed future raise. Most companies won't put a fixed future salary in writing, because it depends on budget approval at the time. I'd rather tell you that now than have you rely on something that falls apart in six months. Ask HR directly whether they can issue something firmer, such as a conditional commitment. Some will. If they say no, my email will still carry weight, and I'll honour it.\n\nIf you want to push on one thing, push on the timing. Ask for the next review to be six months out instead of twelve. That's more useful than a promise about the final number, and it's easier for me to get approved.\n\nSo here's the plan. You send me the one-pager by end of next week. I check your band with HR and take your case upstairs with a proposal of a first step now and the balance at an agreed review. I'll come back to you with their answer. Does that work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, and I appreciate you moving quickly. Send it today and I'll read it tomorrow. If it's solid, I'll forward it Monday, 7 December, with my recommendation attached.\n\nThe date I can commit to is my own. I can't commit to anyone else's calendar, but I can set a target and push for it:\n\n- **Friday, 11 December:** I'll update you on where it stands, whether or not I have an answer. You won't be left guessing.\n- **Friday, 18 December:** this is the decision date I'll ask for. It's before the year-end slowdown, and it lets any increase take effect in January, which is a natural point for payroll changes.\n\nIf it slips past the 18th, I'll tell you why and give you a new date before you have to ask.\n\nTwo things will help it move faster:\n\n1. Keep it to one page and lead with the numbers: the close going from eight days to five, the vendor reporting scope, and the salary range. Put the inflation point last, as supporting context.\n2. State your ask in a form that's easy to approve: the S$5,300 target, and your openness to a first step now and the balance at an agreed review. That tells them they can say yes to something without a fight.\n\nSend it over when it's ready.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday works. If it reaches me by end of day, I can still forward it Monday the 7th as planned. If it slips past Friday, tell me so I can adjust, because the 18th gets tight otherwise.\n\nI'll put the 11th and the 18th in my calendar as well. And thanks for coming in with real evidence, not just a number. That's what makes this easier for me to argue upstairs.\n\nTalk Friday.",
+   "read": []
+  }
+ ]
+}

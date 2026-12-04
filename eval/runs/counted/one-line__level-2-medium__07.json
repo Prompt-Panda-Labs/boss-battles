@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "5e698214-be0e-41f9-91e6-1544a355af22",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1793,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming to me directly, I appreciate that. But S$5,300 is a big jump from where you are now, well beyond the 2% we've been doing. I can't take that number to HR on \"it's been three years.\"\n\nWalk me through your case. What have you delivered in the last 12 months that goes beyond the analyst role? I'm looking for specifics: projects you led, measurable impact on revenue, cost or time saved, anything you took over that wasn't in your job description. And have you looked at what analysts with your experience earn in the market? If you have data, bring it.\n\nAlso, you know the budget cycle is tight. Even if you make a strong case, I may not be able to get you all the way there in one step. But convince me with evidence, and I'll hear you out.\n\nSo what have you got?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a good start, and I'll give you credit for it. Cutting the close by three days is real, and I noticed the vendor reporting handover went smoothly.\n\nBut it doesn't get you to S$5,300 yet. A few things I need to understand:\n\nFirst, how much of that improvement is yours? Was it process changes you drove, or did a system upgrade or a headcount change help? If Finance or IT contributed, I need to know what you personally did.\n\nSecond, what's it worth? \"Three days faster\" is nice, but what did it free up? Fewer overtime hours, earlier numbers for leadership, fewer errors? Give me something I can put in front of my director in dollars or hours.\n\nThird, taking on vendor reporting is good, but did you take it on *in addition to* your existing work, or did it replace something? That matters for whether this is a bigger role or just a different one.\n\nAnd you still haven't told me what the market says. Pull together some salary benchmarks for analysts with three years' experience in Singapore, and a short one-pager on the close improvement with numbers.\n\nBring me that and I can make a proper case upstairs. I won't promise S$5,300, but I can see a path to a meaningful adjustment if the numbers hold up. When can you get that to me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"The job has grown a lot\" is a feeling, not evidence. I believe you've taken on more, but I can't walk into a budget discussion with that.\n\nYou came in asking for a specific number and you haven't checked what the market pays. That's the first thing I'd expect you to do before asking. Without it, S$5,300 is just a number you picked, and it's the first thing anyone upstairs will challenge.\n\nIf the job has grown, show me. Write down what you were hired to do and what you do now: the extra responsibilities, the hours, who relies on you that didn't before. Put it next to the close improvement and the vendor reporting. That's a story I can sell. \"It's grown\" isn't.\n\nThen do the market homework. Check salary guides from the big recruiters, MyCareersFuture, and anyone you know in similar roles. If you're underpaid against the market, that's your strongest argument, and I'd rather hear it from you with data than guess at it.\n\nI'm not saying no. I'm saying you're not ready yet. Take a week or two, come back with the one-pager and the benchmarks, and we'll talk properly. Fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I don't want you to leave thinking this is a flat no. You've done solid work, and three years of 2% isn't nothing to me either. If you're behind the market, I'd want to fix that.\n\nBut hoping isn't a plan, and I can't promise anything today. What I can do is this: if you bring me the benchmarks and the one-pager, I'll take them seriously and push for you. Whether that lands at S$5,300 or somewhere short of it, I can't say. Budgets are tight, and a number backed by data has a much better chance than one that isn't.\n\nIf cash is limited, we can also look at other things: a title change, a bigger bonus at year-end, or a clearer path to promotion next cycle. Those are easier to get approved, and they set up a stronger raise down the line. But I'd only go there once I've seen your case.\n\nGet me those two things in the next two weeks and I'll book time with you to go through them. Deal?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, probably not much on base salary. It's December, the year-end cycle is mostly locked, and anything outside it needs sign-off I'd struggle to get without a fully built case.\n\nWhat I can do this year is limited but real. I can put your name forward for the year-end discretionary bonus pool with a note on the close improvement and vendor reporting. I can't promise an amount, since that depends on what's left in the pool. I can also make sure your work gets in front of my director before the new budget is set, so you're not a surprise when the proper conversation happens.\n\nFor base pay, the realistic window is the start of next year, when budgets reset. That's why I want your benchmarks and one-pager soon. If I have them by mid-December, I can raise it before the numbers are fixed. If they come in February, you're probably waiting for the next cycle.\n\nSo the best move for you this year is to get me that material fast. I'll do my part on the bonus note. Can you have the draft to me by the 15th?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Roughly, this is how it goes. The bonus decision usually comes out with the year-end payout, so late December or January. I'll tell you as soon as I hear, but I don't control that timing.\n\nFor a base salary change, if I have your material by the 15th, I can raise it before the new budget is finalised. Realistically, I'd expect an answer from upstairs in January or February, with any adjustment effective from the new cycle, probably March or April. I don't want to give you a firm date and then miss it.\n\nI'll check in with you in the first week of January, even if I have nothing concrete, so you're not left guessing. If anything moves sooner, you'll hear it from me first.\n\nAnd to be clear, this isn't a guarantee. It's a process you now have a fair shot at, and the stronger your numbers, the better your odds. So the 15th, yes?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, you're not waiting on me yet. The next step is yours: the benchmarks and the one-pager by the 15th. If I don't have those, I have nothing to take upstairs, and the bonus note on its own won't change your base pay.\n\nOnce I have your material, then it's my turn, and I'll get back to you in the first week of January regardless.\n\nGood conversation today. Thanks for raising it directly, plenty of people just sit and stew. Send me the draft when it's ready, and if you want a quick sanity check on it before the 15th, come find me.",
+   "read": []
+  }
+ ]
+}

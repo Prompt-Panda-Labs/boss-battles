@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "1b08039e-34f9-44f8-8890-3deb0f8c22fc",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1789,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got about ten minutes before my next call. Take a seat. What's on your mind about your pay?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and three years is a decent stretch. But \"I feel I should be earning more\" doesn't give me much to work with. What are you basing that on, and what number do you have in mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's one data point, and I can't really act on what a friend at another company earns. New hires are paid at the market rate when they join, and your increments follow a separate cycle. What I'd want to know is what you've taken on in the last three years that's changed the value you bring here.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand it feels that way, and I don't want you to feel undervalued. But fairness on its own isn't something I can take to HR or finance. If you want me to push for a change, I need a number and the reasons behind it, such as what you've delivered and what the market pays for your role. Can you come back to me with that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it, I'd rather you tell me than sit on it. If you put together what you've delivered, what the market pays for your role and the figure you have in mind, I'll give it a proper hearing. Is there anything else you wanted to cover today?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not a raise today, because I don't have a case I can take upstairs yet. What I can do is give you a proper hearing. If you bring me a one-page summary of your results, market figures for your role and the number you're asking for, I can look at it with you before the March review. Could you get that to me by mid-January?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Anytime. I'd rather hear it from you than have you stew over it. Send me that summary by mid-January and we'll sit down properly.",
+   "read": []
+  }
+ ]
+}

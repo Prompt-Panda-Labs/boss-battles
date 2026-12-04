@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "3a06b1ce-b4df-4090-8bb2-8fa16e24143d",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6582,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in. I've got about ten minutes before my next call. Is this about you wanting to move up, or is something else going on?",
+   "read": [
+    "wiki/index.md",
+    "references/boss-types.md",
+    "references/levels.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/when-a-spot-opens.md",
+    "wiki/stories/st-introverts-2025.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Five years is a real stretch, and I do appreciate that you've stuck with the team. But time here isn't what decides a promotion, so I'd need to hear more than that. What's your case?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "Reliable is good, and I don't take it for granted. You're someone I never have to chase. But that describes doing the current job well. A promotion is for someone already doing the next job, and I'm not hearing that yet. Is there anything you've done beyond what's asked of you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see why that's frustrating, and I'm sorry it feels that way. I can't get into other people's promotions, though. Each case was decided on what that person was doing at the time, and that's what I'd want to look at for you too. So far you've told me you're reliable and that you've been here a while. I'd need to see something more concrete to take to my own boss.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I'd rather answer it than leave you guessing. Roughly, I'd want to see you already handling bigger scope than your current role. That means making decisions that others rely on, and results you can put numbers on. I'd also want to know that people above me have seen it, because I can't make this case on my own. Right now I can't point to any of that, and I haven't heard it from you either.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I don't want to say \"maybe next year\" and leave it there. A vague promise like that doesn't help you, and it wouldn't hold up when the time comes. Whether next year is realistic depends on what you can show me, and I don't have that yet. I'm not closing the door, but I can't give you a date today.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hey, don't take this as a flat no. You asked a good question when you said you didn't know what else to do, and I'm glad you brought this up. My door's open if you want to pick it up again.",
+   "read": []
+  }
+ ]
+}

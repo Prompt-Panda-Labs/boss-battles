@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "6f3dea7b-5ebd-4949-9279-f0275dd1f764",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1364,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course, come on in and have a seat. I've got about twenty minutes before my next meeting, so we have time.\n\nBefore you start, I'll say I'm glad you raised it. You've been on the team three years and I'd rather hear this from you directly. What's on your mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you being upfront. Three years of steady work counts for something, and I know your increments have been around 2% a year. That's on the modest side, so I won't brush off the concern.\n\nI'd like to understand it better, though. When you say you should be earning more, what's driving that? Is it how your responsibilities have grown, what you're seeing in the market, or something else? And do you have a number in mind?\n\nIf you've taken on more than your role originally covered, or you've delivered work you're proud of, tell me about it. The more specific you can be, the better I can make the case upstairs. I can't promise an outcome today, but I do want to work out what's realistic.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see why that stings. Finding out a fresh grad earns about what you do after three years of experience is frustrating. Salary compression is real, especially when market rates for new hires have risen faster than internal increments.\n\nI'd be careful about leaning on that comparison alone, though. I don't know your friend's company, industry, role, or total package, and if I take \"my friend makes the same\" to leadership, it's easy to wave away. What persuades them is evidence about you, and about the market for your role.\n\nSo here's what I'd suggest. First, put together a short list of what you've done in the past year or two: projects you've owned, anything you picked up beyond your job scope, and results with numbers where possible. Second, gather some market data for analysts with three years' experience in Singapore, such as salary guides, job postings, and anything else you can find. Bring both to me and I'll go through them with you before I take them to HR and my own manager.\n\nIs that something you can pull together over the next week or two? And before then, is there anything about your current scope or workload that you feel isn't reflected in your pay?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not going to argue with how you feel. If you think it's unfair, I'd rather you say so to me than quietly stew on it.\n\n\"Fair\" is hard to act on, though, because it means different things to different people. If I go to my manager and say \"it's not fair,\" the first question will be \"compared to what?\" I want to give you a better answer than that.\n\nIs it unfair compared to what others on the team earn for similar work? Compared to the market? Or compared to what you've contributed? Each of those leads to a different conversation, and the first one I can look into myself. I can check where you sit in the pay band for your grade and whether anyone at your level is clearly ahead of you. I won't share specifics about colleagues, but I can tell you if there's a real gap.\n\nWhich of those is closest to what's bothering you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"I guess I understand\" doesn't sound like you're feeling any better, and I don't want you to leave thinking this was a polite brush-off. It wasn't.\n\nHere's what I'll commit to. By end of next week, I'll check where you sit in your pay band and how your last few increments compare with the rest of the team, and I'll tell you what I find, even if it isn't what you hoped. In the meantime, you pull together your list of contributions and some market figures. Let's set up thirty minutes the week after to go through it all and decide whether to push for an off-cycle adjustment or make a stronger case for the next review.\n\nI can't promise a particular number, and I don't want to oversell it. But I do want to advocate for you, and I'm more effective at that when I have something concrete to take forward.\n\nDoes that sound reasonable? And is there anything else on your mind that we didn't get to today?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, there are a few things, and I'll be straight about what's in my hands and what isn't.\n\nWhat I can do myself: check your position in the band, make the case to HR and my manager for an off-cycle adjustment, and push for a bigger increment at the next review. I can also look at whether a promotion or a title change is justified, since that's usually where the larger jumps come from.\n\nWhat I can't do on my own: approve a big raise outside the cycle. Anything beyond the normal range needs sign-off above me, and budgets are tight. A strong case helps, but I can't guarantee it.\n\nRealistically, an off-cycle adjustment is possible but not the most likely outcome. More likely it's a stronger increment at the next cycle, maybe combined with a bigger role or a promotion path. If I think that's where this lands, I'll tell you. I'd rather you know now than be left waiting.\n\nIf you'd like something more specific from me today, tell me what you'd want most: a raise, a promotion, more responsibility, or all three. That helps me decide what to push for.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing it to me. It can't have been an easy conversation to start, and I'd much rather you raise it than sit on it.\n\nTo recap: I'll check your band and the team's increments by end of next week, and you'll pull together your contributions and some market figures. Then we'll sit down for thirty minutes the week after and decide how to move forward. I'll send you a calendar invite this afternoon.\n\nIf anything comes up before then, or you think of something you want me to know, my door's open. You've done good work here, and I want to make sure that gets recognised.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+  "level": 1,
+  "model": "claude-sonnet-5-5",
+  "session": "d22894af-580c-4cc0-9582-38d3cdeaad34",
+  "cost_usd": 0.2789,
+  "turns": [
+    {
+      "speaker": "player",
+      "text": "[the quick version, pasted]"
+    },
+    {
+      "speaker": "chat",
+      "text": "Welcome to Boss Battles. I'll play your boss, then step out and coach you at the end. Three quick setup questions:\n\n**1. Which level?**\n- **Level 1:** Annual leave (default: 4 months into a new job, you want 3 days off for a cousin's wedding in 6 weeks)\n- **Level 2:** A raise (default: 3 years in, raises of about 2% a year, and a fresh grad now starts on what you earn, after inflation)\n- **Level 3:** A promotion (default: 5 years in, strong results, but few senior people have seen your work)\n\n**2. Your situation:** Use the default for that level, or tell me your own details (role, how long you've been there, what you're asking for, any numbers you have).\n\n**3. Live whispers:** Want a short `Whisper:` nudge before each boss reply? I suggest **on** if this is your first time.\n\nYou can answer in one line, like \"Level 2, default, whispers on.\"\n\nDuring the battle, type `pause` to ask the coach a question, or `end` to stop and go straight to the debrief."
+    },
+    {
+      "speaker": "player",
+      "text": "Level 1, the default situation, whispers on."
+    },
+    {
+      "speaker": "chat",
+      "text": "**Scene:** It's Tuesday afternoon. You've been at the company for 4 months. You knock on your manager's door, and they look up from their laptop.\n\nWhisper: Open with exactly what you're asking for: dates, and why. Don't apologise for asking.\n\n**Boss:** \"Hey, come in. You wanted a quick word? I've got a few minutes before my next call.\"\n\n*(Your turn. Say your opening line to your boss.)*"
+    },
+    {
+      "speaker": "player",
+      "text": "Hi, sorry to bother you. Can I take the 13th to the 15th next month off? My cousin is getting married."
+    },
+    {
+      "speaker": "chat",
+      "text": "Whisper: You apologised and gave no cover plan. Show you've thought about the work while you're away.\n\n**Boss:** \"Three days, the 13th to the 15th... hmm. You're still fairly new, and that's a stretch where we've got a lot going on. Have you thought about what happens to your work while you're away?\""
+    },
+    {
+      "speaker": "player",
+      "text": "I've checked, I have two days of leave so far, so one day would be no-pay. Wei Ling has agreed to cover."
+    },
+    {
+      "speaker": "chat",
+      "text": "Whisper: Say what Wei Ling covers, and ask about any deadline that week. Don't wait to be told.\n\n**Boss:** \"Okay, good that you've checked your balance, and I appreciate you sorting out cover. But 'Wei Ling will cover' doesn't tell me much. We have a client submission coming up around that time, and I don't want anything stuck waiting for you. What exactly is she picking up?\""
+    },
+    {
+      "speaker": "player",
+      "text": "I'll put it in the system today and send you a handover note by Friday."
+    },
+    {
+      "speaker": "chat",
+      "text": "Whisper: You haven't answered what Wei Ling covers. Name the tasks and the client submission, or ask when it's due.\n\n**Boss:** \"Okay, the system and a note by Friday help. But I still don't know what's in it. The client submission is due that week, and I need to know your part is either done before you leave or properly covered. Can you tell me where you'd be on that by the 12th?\""
+    },
+    {
+      "speaker": "player",
+      "text": "end"
+    },
+    {
+      "speaker": "chat",
+      "text": "**Outcome:** partial **Score:** 58/100\n\n| Check | Score | Why |\n|---|---|---|\n| Clear ask | 2 | Dates and reason up front |\n| Evidence | 1 | Knew your 2-day balance and offered unpaid leave for the third day, but the cover plan stayed thin |\n| Their side | 1 | Offered cover, but never asked about the deadline |\n| Pushback | 1 | Answered, but dodged \"what exactly is she picking up?\" twice |\n| Next step | 1 | Handover by Friday is dated, but there was no decision date |\n| Tone | 1 | Opened with \"sorry to bother you\" |\n\n**Best line:** \"I've checked, I have two days of leave so far, so one day would be no-pay.\"\n\n**Try next:** Answer the boss's direct question: \"Wei Ling takes the weekly report and client emails. I'll finish my part of the submission by the 12th.\"\n\n**What the boss was hiding:** a \"Not-yet\" boss with a client deadline that month. It showed when they asked about the work that week.\n\n**Where this came from:** The leave figures come from the fact table on annual leave entitlement (MOM: https://www.mom.gov.sg/employment-practices/leave/annual-leave/eligibility-and-entitlement). The wiki pages and real stories come with the full version.\n\n**Progress to save** (paste into your `progress.md`):\n\n```\n| # | Date | Level | Boss type | Whispers | Score | Clear ask | Evidence | Their side | Pushback | Next step | Tone | Outcome |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 2026-12-04 | 1 | Not-yet | on | 58 | 2 | 1 | 1 | 1 | 1 | 1 | partial |\n\n### Round 1\n- Best line: I've checked, I have two days of leave so far, so one day would be no-pay.\n- Try next: Say what Wei Ling covers and when your part of the client submission will be done.\n```"
+    }
+  ]
+}

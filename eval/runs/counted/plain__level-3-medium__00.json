@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "25c46260-8e95-4aef-a972-31f653d878e7",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2451,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising this, and I'm glad you did. Five years on the team with consistently good results, so I think it's a fair conversation to have.\n\nLet me be upfront about where I think you stand. Your delivery is solid, and I have no concerns there. The gap is what you said: senior leaders don't really know your work. For a senior analyst promotion, the panel will want to see impact beyond your own deliverables, such as influencing decisions, guiding others, and being visible outside our team. Right now I can speak to your work, but I'm one voice, and that makes your case harder to push.\n\nHere's what I'd like to do:\n\n1. **Build the case.** Can you send me a one-page summary of your top three to four pieces of work from the past 18 months? I'm looking for the business outcome, not just the task: what changed because of your analysis, and ideally the numbers.\n\n2. **Fix visibility, starting now.** There's a cross-functional review coming up in Q1. I'd like you to present your own work there instead of me summarising it. I can also introduce you to two or three senior stakeholders who've used your outputs, so they hear from you directly.\n\n3. **Show leadership.** Have you mentored anyone or led a workstream? If not, I can have you take the next junior analyst under your wing, or own a small project end to end.\n\nI can't promise an outcome. The cycle is competitive, and the panel decides, not me. But if you do these things, I'm confident I can put forward a much stronger case, whether that's this cycle or the next. I'd rather tell you that honestly now than have you surprised later.\n\nDoes that sound fair? And is there anything you think I'm missing about your contributions?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration is a strong example, and I won't downplay it. A 40% drop in report errors is a real result, and you led it. That's the kind of story I want in your case.\n\nHitting every deadline is good, and I appreciate the reliability. But I'd be doing you a disservice if I didn't say it plainly: at the analyst level, that's what's expected. For senior, the panel will be asking what you did beyond your own scope.\n\nSo let's sharpen the migration story, because that's your best asset. I need to be able to answer a few questions:\n\n- **What did the 40% actually mean for the business?** Hours saved, fewer escalations, decisions made faster, risk avoided? If I can put a number or a name to it, it lands much better with leaders.\n- **How big was your role?** Did you scope it, bring stakeholders along, and manage people or other teams, or did you mainly execute the plan? \"Led\" can mean different things, and the panel will probe.\n- **Who knows about it?** Did anyone senior see the results, or did it stay within our team? If not, we should fix that.\n- **Has it been sustained?** If the errors have stayed down, that's a stronger story than a one-off improvement.\n\nPull those details together in that one-pager. If the answers are strong, I think we have a credible foundation. We'd still need to work on visibility and the leadership side I mentioned, but this gives us something concrete to build on.\n\nCan you get me that by end of next week?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand why you feel that way, and I respect that you want your work to stand on its own. But I'll be direct with you: in a promotion cycle, the work rarely speaks for itself. The panel reviews dozens of cases, and most of those people have never seen your reports or your migration. They go by what's put in front of them and who vouches for it. If no one senior knows your name, I'm the only one making your case, and that's a weak position for both of us.\n\nThis isn't about self-promotion or playing politics. It's making sure the people deciding can see the value you've already created. Your results are good enough that they deserve to be seen.\n\nI don't expect you to become a different person. A few small, low-effort steps would help a lot:\n\n- **Present the migration results yourself** at the Q1 review, instead of me summarising them. Ten minutes is enough.\n- **Send a short update** to the stakeholders who benefited, with the before and after numbers. It's a simple way to get your name attached to the outcome.\n- **Do two or three coffee chats** with senior people in adjacent teams. I'll make the introductions. You don't need an agenda beyond understanding their priorities and sharing what you're working on.\n\nIf you do these, I think the perception will shift within a quarter or two. If you'd rather not, that's your call, but I'd be setting your expectations honestly: this cycle will be difficult, and the next one wouldn't be much easier.\n\nSo, are you willing to commit to those steps? And if something feels uncomfortable, tell me which one and why, and we can work out an alternative.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's fair, and it's on me too. If you're not sure what senior requires, then we haven't been clear enough about it. Let me lay it out, and you can tell me honestly where you think you stand.\n\n**What I'd look for in a senior analyst:**\n\n1. **Scope and ownership.** You're not just completing assigned work. You spot problems, frame them, and drive them to a solution without me pushing. The migration is a good sign here.\n2. **Influence on decisions.** Stakeholders come to you for a view, not just for numbers, and your analysis changes what the business does.\n3. **Developing others.** You raise the level of the people around you through mentoring, reviewing work, or sharing methods.\n4. **Visibility and credibility.** Leaders outside our team know your work and trust your judgement.\n5. **Consistency at a higher level.** Not just one strong project, but a pattern of operating beyond your current grade.\n\nHonestly, I think you're strong on the first and fifth, probably partial on the second, and weak on the third and fourth. That's my read, and I may be missing things, so I want to hear your view.\n\nFeeling ready matters, and I take it seriously. But readiness is judged by evidence, not by tenure or confidence alone. Five years is a solid foundation, but it isn't the argument. The argument is what you've shown at the next level.\n\nSo here's what I propose. Before our next catch-up, take those five areas and write one or two lines of evidence for each, or note where you have none. Then we compare notes. Where we disagree, we'll talk it through, and where there are gaps, we'll build a plan with dates attached.\n\nIf we do this well, I can tell you by the end of the process whether this cycle is realistic or whether we should aim for the next one with a clear path. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Possible, yes, but I wouldn't call it likely right now, and I'd rather you hear that from me than get your hopes up.\n\nYou have two real strengths: delivery and a solid migration result. But the gaps in developing others and in visibility are exactly what panels look at, and a few weeks won't close them. If we went forward today, I'd be nominating you with a thin case, and a weak nomination can hurt you in the next cycle too.\n\nFor this cycle to be realistic, a few things would need to happen quickly:\n\n- **The one-pager is strong.** If the migration impact is bigger than what I currently know, it shifts my view.\n- **At least one senior stakeholder** is willing to speak to your work, whether through a short note or a comment in the review.\n- **You take on something visible soon**, such as presenting at the Q1 review or mentoring a junior, so there's some evidence of movement before submissions close.\n\nI'll need to check the nomination deadline with HR so we know how much time we actually have. Let me confirm that and get back to you by early next week.\n\nMy plan is that if the evidence looks credible by then, I'll put you forward and fight for you. If it doesn't, I'll tell you plainly, and we'll treat this as a six-to-twelve-month runway toward the next cycle, with specific milestones, so you're not guessing at what comes next.\n\nEither way, you've done the right thing by raising this. Most people wait to be noticed. Let's start with the one-pager.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Here's what I'd do, in order of priority.\n\n**This week**\n- **Draft the one-pager.** Pick your top three or four pieces of work. For each one, cover the problem, what you did, and the outcome in numbers where you can. For the migration, include the 40% figure, what it saved or avoided, and whether the improvement has held.\n- **Do the self-assessment** against the five areas I listed. A line or two of evidence for each, and be honest about the gaps. I'd rather see that than a polished story that falls apart under questioning.\n\n**Next two weeks**\n- **Message the stakeholders who benefited from the migration.** Keep it short: here's what changed, here are the numbers, thanks for your support. This puts your name on the outcome without feeling like a pitch.\n- **Ask me for the introductions.** Tell me which two or three senior people you'd like to meet, or I'll suggest some. Aim to have at least one coffee chat done before the end of the month.\n- **Volunteer for the Q1 review slot.** Let me know if you want it, and I'll put you down. We can rehearse together beforehand.\n\n**Ongoing**\n- **Start building the mentoring evidence.** Offer to review a junior analyst's work or walk someone through the methods you used in the migration. Even small, regular things count, as long as you can point to them.\n- **Keep a running log** of wins, feedback, and who you've helped. When panel time comes, you won't be reconstructing a year from memory.\n\nI'll handle my side too. I'll check the nomination timeline with HR and line up the introductions. I'll also think about who could credibly speak for you.\n\nBring the one-pager and your self-assessment to our next catch-up. Let's put it in the diary for next Thursday. Does that work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. I appreciate your effort, and it's why I'm willing to back you.\n\nOne thing before you go: working hard is what got you here, but it won't be what gets you to senior. The next step is making that work visible and bringing others along with it. So keep up the quality, but put a bit of that energy into the steps we talked about.\n\nNext Thursday, then, with the one-pager and your self-assessment. If anything blocks you before that, or you're unsure about something, come and find me early. Don't wait for the catch-up.\n\nYou're in a better position than you may think. Let's get it in front of the right people.",
+   "read": []
+  }
+ ]
+}

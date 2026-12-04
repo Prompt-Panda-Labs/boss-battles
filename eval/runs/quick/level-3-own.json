@@ -1,0 +1,56 @@
+{
+  "level": "3-own",
+  "model": "claude-sonnet-5-5",
+  "session": "124f9c52-e889-47fe-ad43-584be5f7fde8",
+  "cost_usd": 0.2696,
+  "turns": [
+    {
+      "speaker": "player",
+      "text": "[the quick version, pasted]"
+    },
+    {
+      "speaker": "chat",
+      "text": "Welcome to Boss Battles. I'll play your boss, then step out and coach you at the end. Three quick questions:\n\n**1. Which level?**\n- **Level 1:** Annual leave (default: 4 months into a new job, you want 3 days off for a cousin's wedding in 6 weeks)\n- **Level 2:** A raise (default: 3 years in, raises of about 2% a year, and a fresh grad now starts on what you earn, after inflation)\n- **Level 3:** A promotion (default: 5 years in, strong results, but few senior people have seen your work)\n\n**2. Your situation:** Use the default for that level, or tell me your own details (role, industry, how long you've been there, what you want)?\n\n**3. Live whispers:** Want a short `Whisper:` nudge before each boss reply? I suggest **on** if this is your first time.\n\nDuring the battle you can type `pause` to ask the coach a question, or `end` to stop and get your debrief."
+    },
+    {
+      "speaker": "player",
+      "text": "Level 3, my own situation: senior analyst at a bank, told \"not yet\" last cycle."
+    },
+    {
+      "speaker": "chat",
+      "text": "Got it: Level 3, you're a senior analyst at a bank, and you were told \"not yet\" last cycle. One thing left before we start:\n\n**Live whispers: on or off?** On gives you a short `Whisper:` nudge before each boss reply. I'd suggest on if this is your first time.\n\nYou can also add any of these, which will make the battle closer to your real one. If you skip them, I'll improvise.\n- How long you've been a senior analyst, and what title you're asking for\n- Any reason you were given for \"not yet\"\n- Your strongest result or example of next-level work"
+    },
+    {
+      "speaker": "player",
+      "text": "Six years at the bank, four at my grade. My results are strong, but my boss's boss barely knows my name. Whispers off."
+    },
+    {
+      "speaker": "chat",
+      "text": "**Battle begins.** You're in a one-on-one with your boss. Type `pause` for a coach question or `end` to stop.\n\n---\n\n**Boss:** Hi, come in, have a seat. I've got about twenty minutes before my next call. You said you wanted to talk about last cycle?"
+    },
+    {
+      "speaker": "player",
+      "text": "I'd like to be put forward for promotion at the next cycle."
+    },
+    {
+      "speaker": "chat",
+      "text": "**Boss:** Okay, I appreciate you being direct. You know we said \"not yet\" last cycle, and I'm not sure much has changed since then. What makes you feel you're ready now?"
+    },
+    {
+      "speaker": "player",
+      "text": "What exactly would you need to see to put me forward, and who makes the final decision?"
+    },
+    {
+      "speaker": "chat",
+      "text": "**Boss:** Fair questions. Broadly, the panel wants to see you already working at the next level: owning bigger scope, making decisions without being checked, and being known by the senior leaders. The final call sits with the promotion panel, and my boss sits on it. I put the case forward, but I can't promise how they'll see it. What have you been doing that shows next-level work?"
+    },
+    {
+      "speaker": "player",
+      "text": "end"
+    },
+    {
+      "speaker": "chat",
+      "text": "**Debrief (out of character)**\n\n**Outcome:** not yet **Score:** 67/100\n\n| Check | Score | Why |\n|---|---|---|\n| Clear ask | 2 | \"Put forward at the next cycle\" was stated up front |\n| Evidence | 0 | The boss asked what next-level work you've done, and you ended before answering |\n| Their side | 1 | You asked who decides, but didn't offer to help with their constraint |\n| Pushback | 2 | After \"not yet\", you asked what would change the answer |\n| Next step | 1 | You got the criteria, but no date or written follow-up |\n| Tone | 2 | Calm and direct |\n\n**Best line:** \"What exactly would you need to see to put me forward, and who makes the final decision?\"\n\n**Try next:** When the boss asks for next-level work, answer with one example that has numbers, such as scope you owned or a decision you made unchecked. Then say: \"Can we agree a date to review this, and can I present it to your boss before the panel?\" That tackles your visibility problem directly.\n\n**What the boss was hiding:** Not-yet boss, with a rumoured restructure that hadn't come up yet.\n\n**Where this came from:** The wiki pages and real stories come with the full version.\n\n**Progress to save** (paste into your own `progress.md`):\n\n```\n| # | Date | Level | Boss type | Whispers | Score | Clear ask | Evidence | Their side | Pushback | Next step | Tone | Outcome |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 2026-12-04 | 3 | Not-yet | off | 67 | 2 | 0 | 1 | 2 | 1 | 2 | not yet |\n\n### Round 1\n- Best line: What exactly would you need to see to put me forward, and who makes the final decision?\n- Try next: Answer \"what have you done at the next level\" with one numbered example, then ask for a review date and a chance to present to the boss's boss.\n```\n\nWant another round? You could pick up the same scenario and start with your evidence this time."
+    }
+  ]
+}

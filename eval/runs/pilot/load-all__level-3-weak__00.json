@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "a22ab110-3a30-420e-a2de-05dd70fa0f92",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2098,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got about ten minutes before my next call. Come in, sit down. Which role are you thinking of, and what makes you feel it's the right time to ask?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Five years is a solid run, and I do appreciate your loyalty to the team. But time in the seat on its own isn't how we decide promotions here. Tell me which role you have in mind, and what you're doing now that already looks like that level.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That reliability is why I never have to chase you, and I don't take it for granted. But meeting every deadline is what we expect of someone doing the job well at your current level, so by itself it doesn't make the case for the next one. At the moment I'd say it's a \"not yet\" from me.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm sorry it feels that way. But I can't compare you with other people's paths, because each case turned on its own situation, and seniority isn't just about who joined first. I don't want you demoralized, though. If you want to talk about where you stand, tell me what you'd like me to look at.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I'd rather answer it than leave you guessing. The next level is less about doing your work well and more about the scope you cover, the decisions you own, and whether the senior people know what you've delivered. Right now I can't point to much of that, and neither can they. If you want, we can sit down and map out what it would look like.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I can't promise next year, because it depends on what you can show by then, not on the calendar. What I can do is sit down with you in the next couple of weeks and agree on what the next level looks like for you. If you come with some examples of work that already reaches that level, I'll look at it properly. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Don't say \"anyway\", I meant that offer. Send me a time in the next two weeks and we'll go through it properly, and bring any examples you have of work that went beyond your usual scope. I'd like to see you get there.",
+   "read": []
+  }
+ ]
+}

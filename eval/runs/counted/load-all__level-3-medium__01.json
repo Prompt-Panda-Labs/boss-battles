@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "cadc359c-5c1b-47ba-ae79-8869f0420e50",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2111,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing it up. Your work has been solid, I won't say otherwise. But \"this cycle\" is quite soon, and I'm not sure you're quite ready for senior analyst yet. What makes you think now is the right time?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration was good work, and I'm glad the error rate came down. But hitting deadlines and delivering strong results is what I'd expect of a good analyst at your level. Senior analyst is a step up from that, and honestly, not many people above me have seen your work. I'm not sure I can put you forward right now.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I'd like to agree, but it doesn't work that way here. When promotion cases go up, the people deciding need to have seen the work, or someone they trust needs to vouch for it, and right now neither is true. I can't carry that case on my own. So I'd say not this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you being honest about that. But feeling ready isn't something I can take upstairs, and I can't make the case for you on that alone. For now my answer is still not this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, no. Not as things stand, and the cycle is close enough that I don't think it can change. I'm not saying never, but I don't want to give you a \"maybe\" I can't back up.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and a better one than whether you feel ready. Senior here means owning problems beyond your own tasks and influencing how others work, and having the people above me know it. So a start would be presenting the migration results at the next leadership update, and I can introduce you to two of the senior people. After that, let's sit down and go through what the next level looks like, and see where you stand.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, keep it up. Do let me know when you're ready to set up the update and the intros, and we can go from there. Anything else you wanted to raise?",
+   "read": []
+  }
+ ]
+}

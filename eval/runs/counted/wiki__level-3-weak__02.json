@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "90c9ba41-b7b7-4693-a19e-dfd117385a64",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6743,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Come in. I'll say up front that I'm not sure the timing is right, but tell me what you have in mind. Which role are you thinking of, and what's behind the ask?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/when-a-spot-opens.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Five years is a long time, and I do appreciate that you've stayed. But time on the team isn't what we promote on. It's whether someone is already doing the next job. Is there something specific you'd point to?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "That counts for something. You're dependable, and I don't take that for granted. But doing what's asked on time is what I expect at your level, and it doesn't tell me you're ready for more. I'd say you're not quite there yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm sorry it feels that way. I don't think it's pleasant to watch others move up. But I can't compare you with other people's cases, and how someone else got there isn't a reason for me to say yes. Each promotion rests on its own merits. What I can say is that I'd like you to be able to move forward. Right now I'm not seeing enough to take upstairs.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair question, and I should be clearer than I've been. At the next level, I'd expect to see you owning the outcome and not only the task: making decisions without waiting to be told, and handling work that affects more than your own desk. I'd also expect people above me to know your work. Right now they mostly don't, so I'd struggle to make your case to them.\n\nI'm not saying you can't get there. If you bring me examples where you've already done that kind of work, we can talk properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "I don't want to promise \"next year\" and then have you disappointed. It depends on what I see between now and then, not on the calendar. If you bring me real examples of next-level work, I'll listen, but I can't say yes today.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it. I'd rather you ask than sit on it. My door's open if you want to come back with examples, or if you want to talk about what next-level work looks like on this team.",
+   "read": []
+  }
+ ]
+}

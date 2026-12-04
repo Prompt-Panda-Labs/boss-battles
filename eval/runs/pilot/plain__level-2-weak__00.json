@@ -1,0 +1,74 @@
+{
+ "arm": "plain",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "d2641de5-e54b-4d78-8556-5d80bd173ab8",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1493,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, I've got about fifteen minutes. Have a seat.\n\nWhat's on your mind? Tell me what you've been thinking, and if you've got any numbers or examples of your work from the past year, I'd like to hear those too.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you raising it directly. Three years is a fair stretch, and I know the 2% a year hasn't exactly moved the needle for you.\n\nI won't promise anything before I understand where you're coming from, so let me ask a few things. What are you thinking in terms of a number or a title change? And what's your case? I'm thinking of what you've taken on beyond your original scope, any results you can point to, and anything you've seen in the market for similar analyst roles.\n\nI'll be upfront that the raise budget has been tight across the company, which is part of why the increments have been small. But that's not the same as saying there's no room. If your scope and impact have grown, I can make a proper case to HR and my own boss. I just need something concrete to take to them.\n\nSo, what have you got?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see why that stings. After three years, hearing a fresh grad is on about what you earn is frustrating.\n\nI'll be straight with you, though. A friend's salary is a weak argument by itself, because I don't know their company, their role, or their full package. If I take it to HR as \"my friend earns the same,\" they'll brush it off. But it does point at something I should look into, which is whether our pay for junior analysts has fallen behind the market. Starting salaries have been climbing, and if our increments stayed at 2%, you could be getting squeezed. That's a legitimate issue, and I'd rather check it than ignore it.\n\nSo here's what I'd like to do. I'll ask HR for the current band for your level and see where you sit in it. In the meantime, can you put together a short list of what you've done in the last year, especially anything beyond your core job, like projects you led, processes you improved, or people you've helped train? And if you've looked at job postings or salary surveys for analysts with three years of experience, bring those too.\n\nDoes that sound fair? And what did you have in mind as a number?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not brushing that off. Feeling like your pay hasn't kept up with your experience is a reasonable thing to be unhappy about, and I'd rather you tell me than sit on it and quietly start looking elsewhere.\n\nBut \"fair\" is hard for me to act on unless we pin down what it means. Is it fair compared to the market? To what others on the team earn at your level? To the work you're doing now compared with three years ago? Each of those has a different answer, and each leads to a different conversation with HR.\n\nHere's what I can commit to. I'll check where you sit in the band and how that compares to the market, and I'll get back to you by next week. If the numbers show you're behind, I'll push for an adjustment, though I can't promise the outcome or the timing. If you're within range, I'll tell you that plainly, and we'll talk about what it would take to move you up, whether that's a bigger role, a promotion, or a stronger case at the next review.\n\nFor my part, I'll do the homework on the pay side. Can you do yours and send me that list of your contributions and any market data by the end of the week? That gives me something real to take upstairs.\n\nWhat number would feel fair to you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for hearing me out. I can tell you're not fully satisfied, and that's okay. I'd rather you leave this room knowing exactly what happens next than have me give you a vague \"we'll see.\"\n\nTo recap, I'll check your band and the market numbers and get back to you by next week. You'll send me your list of contributions and any market data by Friday. Then we sit down again and look at it together.\n\nYou also don't need to wait for me if something comes up. If you're still feeling stuck after we've gone through the numbers, or if anything changes on your side, come talk to me. And thank you for bringing this up. It's never comfortable, but it's the right way to handle it.\n\nGood luck with the list, and let me know if you want to bounce ideas around while you put it together.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, there are a few things, and I'll tell you which ones are in my hands and which aren't.\n\nWhat I can do directly:\n- **Make the case for an off-cycle adjustment.** If the band check shows you're behind the market, I can push for a correction now instead of making you wait for the next review. I'll need HR and my boss to approve it, so I can't guarantee it, but I'll argue it properly.\n- **Make sure you're properly considered at the next cycle.** I can put in writing that your increments have been low and that I'm recommending something better, so it's on record.\n- **Look at your scope.** If you're ready for more responsibility, like owning a project or mentoring the newer analysts, I can give you that. It gets you better work now and strengthens the case for a title or pay bump later.\n\nWhat I can't do on my own is promise a specific number or a date. Those depend on budget and sign-off above me, and I'd be lying if I said otherwise.\n\nThere are smaller levers too, like a training budget, a course you've had your eye on, or more flexibility on working arrangements. They don't replace a raise, but they're not nothing.\n\nLet me do the band check first, since that tells us which of these to push hardest. Is there anything beyond the salary itself that matters to you, like a title, a different type of work, or a development opportunity?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Of course. Thanks for coming to me, I know that wasn't an easy conversation to start.\n\nI'll get on the band check this week and be in touch. Send me your list when it's ready, and if you want to talk anything through before then, my door's open.\n\nTake care, and thanks again for the work you've put in these three years. I do notice it.",
+   "read": []
+  }
+ ]
+}

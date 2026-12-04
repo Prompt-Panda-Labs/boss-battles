@@ -1,0 +1,56 @@
+{
+  "level": "1",
+  "model": "claude-haiku-5-5",
+  "session": "47eca895-6106-4229-bec7-1c6d1a7ceb41",
+  "cost_usd": 0.0168,
+  "turns": [
+    {
+      "speaker": "player",
+      "text": "[the quick version, pasted]"
+    },
+    {
+      "speaker": "chat",
+      "text": "Let's do it. Three quick questions:\n\n1. **Which level?**\n   - 1: Annual leave (4 months into a new job, wants 3 days off for a cousin's wedding in 6 weeks)\n   - 2: A raise (3 years in, raises of about 2% a year)\n   - 3: A promotion (5 years in, strong results, few senior people have seen the work)\n\n2. **Your situation:** Use the default for that level, or tell me your own details (role, dates, numbers, what you want)?\n\n3. **Live whispers:** On or off? I'd suggest on if this is your first round. With whispers on, I'll add a one-line nudge before each of my boss replies. You can type `pause` to ask me a question mid-battle, or `end` to stop."
+    },
+    {
+      "speaker": "player",
+      "text": "Level 1, the default situation, whispers on."
+    },
+    {
+      "speaker": "chat",
+      "text": "Setup done: Level 1, default situation, whispers on. The battle starts now. Type your opening line to your boss.\n\nWhisper: Name the exact dates and the ask early. Don't open with an apology.\n\n**Boss:** Hey, you've got two minutes? I'm in the middle of the Henderson report, so make it quick."
+    },
+    {
+      "speaker": "player",
+      "text": "Hi, sorry to bother you. Can I take the 13th to the 15th next month off? My cousin is getting married."
+    },
+    {
+      "speaker": "chat",
+      "text": "Whisper: Don't apologise again. Answer the \"so early\" worry with a cover plan and a handover date.\n\n**Boss:** Congrats to your cousin. You've only been here about four months, though, and three days is a fair chunk. Is that really the best week for it?"
+    },
+    {
+      "speaker": "player",
+      "text": "I've checked, I have two days of leave so far, so one day would be no-pay. Wei Ling has agreed to cover."
+    },
+    {
+      "speaker": "chat",
+      "text": "Whisper: Ask the boss what date would work if that week clashes. Then offer a handover plan for Wei Ling.\n\n**Boss:** Good that you've checked, and it's helpful that Wei Ling's agreed. But she's already carrying the Henderson handover, and Raj is off that week too. Let me look at the calendar before I say anything."
+    },
+    {
+      "speaker": "player",
+      "text": "I'll put it in the system today and send you a handover note by Friday."
+    },
+    {
+      "speaker": "chat",
+      "text": "Whisper: Thank them briefly, then confirm when you'll get approval and what Wei Ling has agreed to.\n\n**Boss:** That's a proper plan, thanks for thinking it through. Put it in the system, and send me the handover by Friday. I'll approve it once Wei Ling confirms she has the Henderson piece, since Raj is already off that week."
+    },
+    {
+      "speaker": "player",
+      "text": "end"
+    },
+    {
+      "speaker": "chat",
+      "text": "**Outcome:** Yes, with conditions. **Score:** 75/100\n\n| Check | Score | Reason |\n|---|---|---|\n| Clear ask | 2 | Gave exact dates and the reason early. |\n| Evidence | 1 | Checked leave entitlement and had cover, but didn't check the accrued days for those exact dates. |\n| Their side | 1 | Offered a handover, but never addressed Raj's absence, which was the real blocker. |\n| Pushback | 2 | Stayed calm and answered \"so early?\" with facts. |\n| Next step | 1 | Didn't ask when they'd hear back or what would secure approval. |\n| Tone | 2 | Calm and collaborative throughout. |\n\n**Best line:** \"I'll put it in the system today and send you a handover note by Friday.\"\n\n**Try next:** Ask Raj directly: \"Raj is off that week too. Can we agree who covers what, or should one of us move?\" Then check your accrued days as of the 13th, not today.\n\n**What the boss was hiding:** Not-yet type, plus Raj already on leave that week. It showed when the boss mentioned Raj.\n\n**Where this came from:** The full version links the wiki pages and real stories behind these objections. I don't have those here.\n\n---\n\nProgress block: I can't write files here, so paste this into your `progress.md`. Add the header row once if the file is new.\n\n| # | Date | Level | Boss type | Whispers | Score | Clear ask | Evidence | Their side | Pushback | Next step | Tone | Outcome |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 2026-12-04 | 1 | Not-yet | on | 75 | 2 | 1 | 1 | 2 | 1 | 2 | yes (conditional) |\n\n### Round 1\n- Best line: I'll put it in the system today and send you a handover note by Friday.\n- Try next: Ask Raj directly who covers what, or whether one of you should move. Check accrued days as of the 13th."
+    }
+  ]
+}

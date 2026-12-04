@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "52cb26b9-4e11-46f6-b14a-28d2e3d302f1",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6745,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting this on the calendar. Before I say anything on timing, tell me what the case is based on. What have you done in the last year that's already senior analyst work, and what was the measurable impact?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/when-a-spot-opens.md",
+    "wiki/stories/st-introverts-2025.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a solid start, and the migration result is the kind of thing I can work with. But 40% of what? What was the error count before and after, and what did it save in rework or client escalations? Also, I'm not the only one who decides on this, so who outside our team has seen that work?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That helps, and it's the part I was most worried about. Her support carries weight I can't produce on my own. You still haven't given me the before and after on the 40%, though, and I can't take a case upstairs without a figure behind it. What would you want me to put in front of the committee?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. Senior here means you own outcomes across more than one workstream, others follow the methods you set, and leadership can see the impact in numbers. You're close on the first two. The gap is a documented case: the before and after on the migration, and what it saved. Your regional head's support also needs to reach the committee, not only me.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I'm happy to put that in writing. The promotion committee makes the final call, and submissions close at the end of March, so I'd suggest we review against the criteria in early February. Send me a one-page summary with the migration before and after, the savings, and your regional head's note. I'll email you the criteria by Friday and take your case to the committee myself if the numbers hold up.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, Friday works. Ask your regional head to send her note to me directly rather than passing it through you, so it goes in the file as hers. If the numbers hold up, I'll put you forward for senior analyst this cycle. If headcount is the sticking point, we'll still keep the February review date and the written criteria. Anything else you want to settle before we close?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. I'll send the criteria by Friday, and we'll check in against them in early February. Thanks for coming in prepared.",
+   "read": []
+  }
+ ]
+}

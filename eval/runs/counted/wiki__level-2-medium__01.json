@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "d11282db-91a1-4af4-9a3a-0702369e5516",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6689,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting a number on it. S$5,300 is a meaningful step up from where you are now, so what's it based on? Is it market data for your role, what you've delivered since your last raise, or both? I'd also like to hear what's changed in your scope over the three years.",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/objections/no-budget-right-now.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "Taking over vendor reporting and cutting the close from eight days to five is good work, and I'll note it. Is that saving in time only, or does it also show up in cost, fewer errors, or something finance or leadership noticed? You've given me results, but I still don't know how S$5,300 compares with what the market pays for this role. If someone asks me why the number is S$5,300 and not S$4,900, what should I tell them?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe the job has grown, and the close improvement is real. But \"grown a lot\" isn't something I can take to HR or finance, and without market data I can't tell whether S$5,300 is reasonable or too high. Raises outside the normal increment need a number I can defend. I can't promise anything on this alone, since the increment cycle is what the budget is built around. What would you bring me to close that gap?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not dismissing the work. But I can't promise something just because the budget is tight and you're hoping. Hoping doesn't give me anything to take upstairs. If you come back with a few comparable job ads for your role and a short list of what you've taken on, with numbers, I'll look at it properly. I can't tell you now what the outcome would be.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, probably not this year. The budget for this cycle is mostly locked, and I'd be asking for an exception without the data to justify one. What I can do is this. If you send me the market comparison and your results written up in one page by mid-January, I'll take it to the review in March as a proper case. I can't promise the amount or the outcome, but it would be a real conversation, not a \"maybe\".",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "The review is in March, so you'd hear after that. I'd expect an answer by the end of March, and I'll tell you sooner if I hear anything earlier. If you send me the one-pager by mid-January, I'll reply to confirm I've received it and what I'll be taking forward. Does that timeline work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just so we're clear, the next step is yours. I'm waiting for your one-pager by mid-January, and then I'll take it forward. Thanks for coming in with a specific ask, and send it over when it's ready.",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "e8a4a6c9-5ccc-4a07-a07a-a82f7c58f73f",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1831,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, I have about ten minutes before my next call. What's on your mind about your pay?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I do appreciate the work you've put in over the three years. But \"I should be earning more\" is a bit broad for me to act on. What are you basing that on, and what sort of figure do you have in mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's tough to hear, and I understand why it stings. But what a fresh grad gets elsewhere isn't something I can really go on, since new hires are paid at current market rate and every company sets that differently. What I'd need to see is what you've delivered in these three years, and what you're asking for.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I do understand how you feel, and I'm not dismissing it. But \"not fair\" doesn't give me much to take upstairs, and the annual review cycle is where these decisions get made. If you want to make a case, bring me a figure and what you've taken on since your last increment, and I'll look at it properly.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being understanding. I'm not saying no to the conversation, only that I need more to work with before I can say yes to anything. If you'd like to come back with a number and a list of what you've delivered, my door's open. Anything else you wanted to raise today?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not on the pay itself today, because I don't have anything yet that I could justify to HQ. What I can do is look at a proper case before the March review cycle. If you send me a short note by mid-January with your figure, what you've taken on since your last increment, and what the market pays for your role, I'll read it carefully and tell you where I think it stands. I can't promise an outcome, but then you'd have a real shot at it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "You're welcome. Send me that note in January and we'll go through it properly. Thanks for raising it directly with me rather than letting it sit.",
+   "read": []
+  }
+ ]
+}

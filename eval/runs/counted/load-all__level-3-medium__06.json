@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "6a094af7-4cf5-4965-8a49-8a40b26f5a32",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2082,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it. You've been solid for five years, but I'm not sure senior analyst is the right step this cycle. I think you're not quite there yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration was good work, and I'm not disputing the 40%. But hitting deadlines is what I expect from an analyst at your level, and senior is a step up from that. I just don't think it's a case I can take forward right now.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I wish that were true, but it isn't how promotions get decided here. Senior sign-off goes through people who've barely seen your work, and I can't ask them to back someone they can't speak to. That's a big part of why I'm hesitant.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe you feel ready, and I appreciate the confidence, but feeling ready isn't what the decision rests on. At this point I can't point to enough that would make a panel say yes. So for this cycle, it's a not yet from me.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, not as things stand, and I'd be misleading you if I said otherwise. I can't promise any cycle without knowing what we'd be working toward, and right now I don't think we've talked about that.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question. The gap is scope and visibility: I'd want to see you owning a piece of work that affects more than our team, and presenting it to leadership yourself rather than through me. Let's pick one project like that, and I'll introduce you to a couple of the senior people who'd weigh in. Then we sit down again in March and look at where you stand.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hard work isn't the gap, though. You already do that. What I need from you is a choice: which project do you want to own, and who do you want to present it to? Send me a short note on that by end of next week, and we'll build from there.",
+   "read": []
+  }
+ ]
+}

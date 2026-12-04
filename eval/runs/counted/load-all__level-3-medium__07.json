@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "b207e96e-1ff8-44d2-abb8-8dede255d6ef",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2048,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it, I'm glad you came to me directly. Your work has been solid, but senior analyst is a step up, and the panel will want to see more than five good years. What makes you think you're ready for it this cycle?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration was good work, and the 40% drop in errors is a real number. But hitting deadlines and delivering a strong project is what we expect from a solid analyst. Senior means something different, and the panel will be asking whether you're already doing that. Can you show me where you're working at that level?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I wish that were true, but in a promotion discussion it usually isn't. If the senior leaders haven't seen your work, I'm the only one speaking for you in the room, and one voice isn't enough for a step up. As things stand, I don't think I could take this to the panel this cycle. What do you think should change before then?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe you feel ready, and I don't doubt the effort you've put in. But feeling ready isn't something I can put in front of the panel, and right now I don't have much else to go on. I'd rather not turn this into a flat no, so let's leave it there for today.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, as things stand, I don't think so. The nomination deadline is close, and I'd have nothing beyond the migration and your deadlines to show the panel. That isn't a permanent no, but I'm not going to promise a cycle I can't back up.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good question. Start by getting clear on what the senior analyst role expects, and I can go through that with you properly. The short version is that the panel looks for people already handling bigger scope and decisions, and for senior people who've seen that work first-hand. If you bring me a short list of examples before the next review, we can look at where you stand and what the timeline could be.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Please do, and I do appreciate the work you put in. But hard work alone won't move this, so I'd like us to be more specific than that. Let's catch up again once you've had a chance to think through what I said.",
+   "read": []
+  }
+ ]
+}

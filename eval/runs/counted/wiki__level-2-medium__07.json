@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "852b8232-3068-4533-b343-3612245bd95a",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6752,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting a number on it, S$5,300 is clear. I'll be straight with you: my hands are a bit tied on pay outside the review cycle, so I need something I can take upstairs. What's that figure based on, and what has changed in your work since your last increment?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/new-hires-get-market-rate.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a real improvement. Cutting the close by three days helps the whole team, and taking on vendor reporting is extra scope. But S$5,300 is a big jump from where you are, and HQ will ask me why that number. Is it based on what the market pays for this role, or on something else?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe the job has grown, and the close and vendor reporting are things I can point to. But growth alone won't get past HQ. They'll say the annual increment is the raise, and that we hire analysts at market rate. Without a benchmark, I'd be asking them to trust a number I can't back up. What do you want me to do with this today?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I do want to help, but hoping isn't something I can take to HQ. Right now I have a number, two good results and no benchmark, so my honest answer is not yet. I can't promise anything outside the review cycle on that basis. Is there anything else you want me to know before we leave it there?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, very little this year. The budget closes at the end of this month, and I can't move a raise through in the time left. What I can do is treat this as a proper case for the March review. For that I'd need a market benchmark for your role and a one-page summary of what you've taken on, and I'd need to know what number you'd settle on. Would that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "If you get me the benchmark and the one-pager by mid-January, I can submit it with my team's requests in February. HQ usually confirms the outcome during the March review, so you'd hear by then. I can't promise the full S$5,300, but I'd take a solid case upstairs. I'll send you an email recapping the dates so we both have it in writing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just to be clear, the next step is on your side. I'll send the recap, but I'm waiting on the benchmark and the one-pager from you by mid-January. If they reach me in time, I'll take them upstairs. If not, we'll miss the February window and probably the March cycle too.",
+   "read": []
+  }
+ ]
+}

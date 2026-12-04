@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "914d5e41-7420-4579-b888-43e62ca3670a",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6656,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it, I'm glad you came to me directly. S$5,300 is a big step up, so help me understand it. What's that number based on, and what has changed in your role since your last increment?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md",
+    "wiki/objections/no-budget-right-now.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful. Cutting the close from eight days to five helps the whole team, and I did notice the vendor reporting. But S$5,300 is still a number I'd have to defend to HQ, and my budget for this cycle is tight. What are you seeing in the market for an analyst with your experience, and how did you get to S$5,300?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe the job has grown, and I don't want to dismiss that. But without market figures, the number is hard for me to take upstairs. HR will point to the standard increment, and new hires are hired at market rate, not at what existing staff earn. I can't commit to S$5,300 on what I've heard so far.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not brushing it off. But hoping isn't something I can take to HQ, and I don't want to promise something I can't deliver. For now the standard increment stands, and nothing changes until I have more to work with. If you want to bring me something more concrete, I'm happy to look at it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Realistically, no. This year's budget is already allocated, and there are only a few weeks left. The earliest real chance is the March review cycle, and I can't promise anything for it today. What I'd need to take your case forward is a clear number backed by evidence. Right now I only have the results you've described.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "The March cycle is the next window. I'd need your case with me by the end of January to take it to HR. Decisions usually come back in March, with any change effective from April. That's the process, not a promise. What I can take upstairs depends on what you bring me.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "I should be clear about this. I won't be coming back to you with an offer. If you want this considered in March, the case has to come from you by the end of January. Without it, the standard increment applies, and that's the most I can say today.",
+   "read": []
+  }
+ ]
+}

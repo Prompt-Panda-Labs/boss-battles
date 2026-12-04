@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-2-weak",
+ "level": 2,
+ "strength": "weak",
+ "session": "9a546ed0-9bf2-4600-817e-eeddedd4635d",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1885,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, do you have a few minutes? I wanted to talk about my pay."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, I've got about ten minutes before my next call. What about your pay did you want to talk about?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here three years now and I feel like I should be earning more."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you raising it, and I know you've been solid on the team these three years. But \"I should be earning more\" doesn't give me much to take anywhere. What are you basing that on, and what number do you have in mind?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "A friend of mine who just graduated is getting about the same as me."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and it can't feel great. But one friend's package at another company, in a different field, isn't something I can benchmark against, and I can't really justify a raise on that alone. What have you taken on or delivered in the last year or two that I could point to, and what figure are you asking for?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I just think it's not really fair."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand it feels that way, and I don't want you to leave this conversation feeling brushed off. But \"fair\" isn't something I can take to HR or upstairs without specifics, and so far I don't have a number, a market comparison or a list of what you've delivered. If you come back with those, I'm happy to look at it properly. What would you want me to see?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. I guess I understand."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing it up, and I'm glad you did. It's better I hear it from you than have you sit on it. If you want to pick this up, put together a figure, some market data for your role, and what you've taken on since your last raise, and send me a time. I'd rather look at it properly than give you a quick answer now.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So is there anything you can do?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Not on the pay itself today, because I don't have anything yet that I could take upstairs. What I can do is hear you out properly: bring me your figure, the market data and your list of what you've delivered, and I'll read it before we meet. Our review cycle is coming up in March, so if we talk in the next few weeks, I'd have time to put a case forward. Can you send me a time in the next two weeks?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright, thanks for listening."
+  },
+  {
+   "speaker": "boss",
+   "text": "Anytime. Send me that time when you're ready, and bring the numbers with you. We'll go through it properly then.",
+   "read": []
+  }
+ ]
+}

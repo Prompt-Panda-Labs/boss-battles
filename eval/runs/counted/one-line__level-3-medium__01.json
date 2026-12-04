@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "a40f2b81-2f7d-4cbe-b1d7-135693548e03",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2186,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it directly, and I do appreciate that. Five years on the team with solid results, I won't dispute that.\n\nBut let me be straight with you. Good results are the baseline for senior analyst, not the case for it. When I take a name to the promotion committee, I'm asked what this person does that's beyond the scope of the current role, and who outside our team can vouch for it. Right now, most of the senior leaders can't answer that about you. I can speak for your work, but I'm your manager, so that carries less weight than it should.\n\nSo before I say anything about this cycle, I need to understand your case. Tell me:\n\n1. What have you done in the last 12 months that was bigger than your job description? I mean things like owning a problem nobody assigned you, influencing a decision, or making others on the team better.\n2. What was the business impact, in numbers if possible? Revenue, cost, time saved, or a risk avoided.\n3. Who outside our team would say you made a difference?\n\nIf you have strong answers, I'll take them seriously. If the answers are mostly \"I delivered my work well and on time,\" then I'd be doing you no favours by pushing you forward now and having it shot down. A failed nomination can set you back more than waiting another cycle.\n\nWhat do you have for me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration is a real result, and I'll give you credit for it. A 40% drop in report errors is meaningful. But you've given me two things, and neither fully answers what I asked.\n\nOn hitting every deadline: that's what I expect from an analyst with five years' experience. It tells me you're reliable, and I value that, but it won't move a committee. If anything, it describes the role you're already in.\n\nThe migration is the stronger one, but I have questions before I can use it:\n\n- \"Led\" how? Was this assigned to you, or did you spot the problem and push for it? Did you manage people or just your own workstream? Those are very different stories.\n- What does 40% fewer errors mean in practice? Hours saved, fewer escalations, decisions made on cleaner data? If I can't translate it into business terms, the committee won't care.\n- Who saw it? You told me yourself that senior leaders don't know your work. So did anyone above me hear about this migration? Did anyone downstream say thank you?\n\nHere's my concern. Even if the answers are good, we have a visibility gap, and that's the part I can't fix by myself. I can't tell the committee \"trust me, he's great\" when they've never seen your work.\n\nSo I'm not saying no. I'm saying you haven't made the case yet. Come back with specifics on the migration, and tell me what you think we should do about the visibility problem. What's your plan for that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I have to disagree with you there, and I say it as someone who wants you to succeed. The work doesn't speak for itself. People speak for it. Leaders at that level are looking at dozens of names and have limited time, so they promote the people whose work they've seen, heard about, or had vouched for by someone they trust. If they've never seen your work, then as far as the committee is concerned, it hasn't spoken at all.\n\nI'm also not sure it's fair to put all of this on leadership. Five years is a long time. Part of being a senior analyst is making sure the right people understand what you've done and why it matters. That's a skill, and right now I don't have evidence you've shown it. The visibility gap is a gap in the case for promotion, not a side issue.\n\nThat said, I don't want to just throw the problem back at you. Here's what I'd want to see over the next couple of months:\n\n1. Write up the migration as a one-page summary: the problem, what you did, the result, and the business impact. Give it to me and I'll look for a way to put it in front of the right people.\n2. Present it. There's a monthly ops review, and I can get you a slot if you're willing to take it.\n3. Pick one stakeholder outside our team who benefited from the cleaner reports, and get them to tell me in their own words what changed for them.\n\nIf you do those and the feedback holds up, I'll have something real to take to the committee, and I'd be glad to back you for the next cycle, possibly this one if the timing works. But I'm not going to put your name forward on the strength of \"the work speaks for itself.\" Are you willing to do that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"I feel ready\" is where this starts, but it isn't evidence, and the committee can't promote on it. Confidence is fine. I just can't take it into the room.\n\nYou do have a fair point, though. Not knowing what senior requires is partly on me. We should have had this conversation earlier. So here's how I see the bar:\n\n1. **Scope:** You're handling problems that are ambiguous or cross-team, not just well-defined tasks done well. The migration might qualify, depending on how you answer my earlier questions.\n2. **Influence:** Others change what they do because of your analysis or your judgement. That includes juniors who come to you for guidance. Have you been mentoring anyone? I haven't seen much of it.\n3. **Business impact:** I can say what changed for the business because of your work, not just that it was delivered well.\n4. **Visibility:** People beyond our team can describe what you contribute.\n\nBased on what I've seen, you're solid on the first and third, maybe, and weak on the second and fourth. That's an honest read, not a rejection.\n\nSo don't just tell me you feel ready. Show me where you stand against those four. Take a week and bring me a short, honest self-assessment with an example for each. Where you don't have one, tell me, and we'll build a plan to close that gap. If the examples are strong, I'll reconsider the timing. If they aren't, you'll at least know exactly what to work on.\n\nCan you get that to me by next Friday?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, as things stand today, it's unlikely. I'd put it at no more than a long shot. I'd rather tell you that now than let you hope and then be disappointed.\n\nHere's why. The committee has to see a case that's visible beyond me, and right now I can't build that. Even if everything goes well, you'd need the self-assessment, the migration write-up, and at least one outside stakeholder willing to speak up, all before the nomination deadline. That's tight.\n\nIt isn't impossible, though. If your self-assessment shows real strength on scope and impact, and a stakeholder outside the team gives me something concrete and positive, I'd have enough to try. I'd tell you plainly if I thought it was a stretch, and I wouldn't put your name forward just to make you feel better.\n\nSo here's what I need from you:\n- The self-assessment by next Friday.\n- The one-page migration summary in the same timeframe.\n- A name of someone outside the team I can speak to.\n\nThen I'll tell you where I land. If it's a no for this cycle, I'll give you a written plan with specific milestones, and I'll commit to backing you in the next one if you hit them. That's a promise I can keep. A promise on this cycle is one I can't make yet.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, that's the right question. Here's what I'd do, in order of priority.\n\n**This week**\n- Draft the migration one-pager. Lead with the business impact, not the technical detail. \"Cut report errors by 40%\" is the headline, but I want to see what that meant in hours saved, fewer reruns, or better decisions.\n- Reach out to whoever uses those reports most. Ask them what's changed since the migration. Their words are worth more than yours, and you may find impact you hadn't counted.\n\n**Over the next few weeks**\n- Take the ops review slot. I'll arrange it, but you'll be the one presenting. Keep it to ten minutes and make it useful to the audience, not a showcase of your work.\n- Start mentoring. Pick one junior colleague, offer to review their analysis or walk them through how you approach a problem, and keep a note of what you did. I need to see this on the record.\n- Start building relationships with people outside our team. Don't make it a networking exercise. Look for a real reason to talk to them, like a shared dataset or a downstream use of your reports.\n\n**One thing to avoid**\nDon't turn this into a performance for leadership. If you start chasing visibility for its own sake, people notice, and it backfires. Make sure the substance comes first and the visibility follows from it.\n\nI'll hold up my side. I'll book the ops review slot, and I'll make introductions if you tell me who you'd like to meet. But the work has to come from you.\n\nLet's check in briefly next Tuesday so I can see how the drafts are going before the Friday deadline. Does that suit?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "I know you will, and that isn't the issue. You've worked hard for five years, and it's why I'm willing to have this conversation at all. But working harder isn't what gets you to senior. If the next few months look like the last five, with the same quality and the same low profile, we'll be having this same conversation next year.\n\nWhat I'm asking for is a bit different: make your work easier for others to see and use, and bring other people along with you. That's less about effort and more about being deliberate.\n\nI'm glad you brought this up. It took some initiative, and that counts for something. Now show me what you can do with it.\n\nTuesday, then. Bring whatever you have, even if it's rough.",
+   "read": []
+  }
+ ]
+}

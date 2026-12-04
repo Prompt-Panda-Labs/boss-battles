@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "777498c4-1ec1-4f3e-8b5d-966905f987b2",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.665,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting a number on it, that helps. S$5,300 is a meaningful step up from where you are now, so what's it based on? Is it market data for the role, or something you've taken on since your last raise?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/new-hires-get-market-rate.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful. Cutting the close from eight days to five is a real result, and I can put a number on it. But taking on vendor reporting is the kind of scope the annual increment is meant to cover. What tells me S$5,300 is the right figure for this role, and not just a number you'd like?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair enough, and I'm not doubting that the job has grown. The close going from eight days to five is a good result, and I'd like to be able to take it upstairs.\n\nBut \"it's grown\" isn't something I can put in front of HR as a case for S$5,300. I need to see what comparable roles pay, both outside the company and in any of our own postings. I also need to know how much of your current workload is new since your last raise. Can you come back with those?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you saying that. I do want to help, and I'm not brushing you off. But I can't promise a number today when I don't have the full case in front of me.\n\nHere's what I can do. Get me a one-page summary by the end of next week. It should have the market figures for your role and what you've taken on since your last raise, including the close going from eight days to five. I'll read it properly and take it to HR with a recommendation. I can't tell you what the answer will be, but it will be a real ask and not just a chat.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Possibly, but the window is tight. The budget closes at the end of this month, and anything after that waits for the next cycle. If I have your summary by early next week, I can try to get an adjustment in before it closes. I can't promise it, and I wouldn't expect the full S$5,300 on what I've seen so far.\n\nIf it doesn't make it in, I'll email you a review date and the criteria, so you're not left waiting with nothing. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "If I have your summary by Tuesday the 8th, I'll take it to HR that week and give you an answer by Friday the 18th. That's before the budget closes, so we'd know whether anything can go in this year. If it can't, you'll get an email from me by then with the next review date and what I need to see from you, so it's in writing either way.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. Just so we're clear, the next step is on your side. I need the summary from you by the 8th before I can take anything to HR, so please don't wait on me for that. Once I have it, I'll be in touch by the 18th.",
+   "read": []
+  }
+ ]
+}

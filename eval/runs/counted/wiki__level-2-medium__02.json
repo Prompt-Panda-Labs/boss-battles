@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-medium",
+ "level": 2,
+ "strength": "medium",
+ "session": "ab16f77d-e275-49b7-afe9-141fe04e70ef",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6658,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to ask for a raise to S$5,300 a month."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting a number on it. I'd rather hear a clear ask than a hint. You've been solid on the team for three years, so I'm taking this seriously.\n\nWhat's S$5,300 based on? I'd like to know what you're comparing it to, and what's changed in your work since your last increment.",
+   "read": [
+    "wiki/index.md",
+    "references/boss-types.md",
+    "references/levels.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's real work, and I've noticed the faster close. Three days saved every month adds up.\n\nThe difficulty is timing. Increment budgets for this year are already locked with HQ, and the next window is the March cycle. My hands are a bit tied until then, and 5,300 is well above what the standard increment would give you.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I haven't looked up market rates, but the job has grown a lot since I started."
+  },
+  {
+   "speaker": "boss",
+   "text": "I don't doubt the job has grown, but \"it has grown\" is hard for me to carry to HQ. They'll ask what the role pays in the market and what 5,300 is measured against. I can't answer that today.\n\nIf you bring me something I can forward, such as comparable roles or ads, plus your results in a few lines, I can make a proper case. What would you want me to take upstairs?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are tight. I just hope something can be done."
+  },
+  {
+   "speaker": "boss",
+   "text": "I hear you, and I'm not brushing it off. But hoping isn't something I can take to HQ, and I don't want to promise you something I can't deliver.\n\nFor now, the answer is not yet. Your results are a good start, but the case is incomplete. Before we talk again, think about what would make it easy for me to say yes.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Is there anything you can do this year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, not much this year. The budget is closed and I can't change the figure on my own.\n\nWhat I can do is put you on the agenda for the March cycle, and I'll go in properly prepared. I'd need your results written up with numbers and some market data for your role, by the end of January so I have time to take it upstairs. I can't promise the amount today, but I can promise it gets a real hearing.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. When would we know?"
+  },
+  {
+   "speaker": "boss",
+   "text": "You'd have a first read from me in February, once I've seen your write-up and taken it to my own boss. The formal decision comes with the March cycle results, so you'd know the final answer by then.\n\nI'll send you a short email today confirming that we're revisiting this in March, and the date I need your material by. That way we're both working from the same timeline.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll wait to hear from you."
+  },
+  {
+   "speaker": "boss",
+   "text": "Just so we're clear, the next step is on your side. I'll send the email confirming the March timeline today, but I need your write-up and the market data by the end of January. If I don't have them by then, I'll have nothing to take upstairs.\n\nSend me a draft early if you like, and I'll tell you if anything is missing.",
+   "read": []
+  }
+ ]
+}

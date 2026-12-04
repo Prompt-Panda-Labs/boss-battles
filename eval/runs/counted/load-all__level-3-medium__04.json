@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "ed731676-43dd-4870-8c1d-e7abfacf8c74",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2326,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing this up directly. Five years is a good run, but the promotion panel doesn't decide on tenure. Can you walk me through what you've done that's already at senior analyst level, and what difference it made?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "The migration is a good result. Hitting deadlines is what I'd expect at your current grade, though, so it won't set you apart. On the 40%, what was the baseline, and what did it save us in time or rework? I'd need that in numbers to take it to the panel.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you being upfront about visibility, but the work doesn't speak for itself in a panel room. Most of the people deciding haven't seen it, and I can't argue a case from \"trust me\" either. You haven't told me what that 40% was measured against or what it saved. Without that, and without anyone senior who can vouch for you, I'd be taking a thin case to the panel this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I believe you feel ready, and I don't doubt you've worked hard. But a feeling is not something I can take to the panel, and right now I don't have enough to put your name forward this cycle. I'd rather be straight with you than string you along.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "As things stand, no. I don't see it happening this cycle, and the panel's timeline is tight. I'm not saying never. But I won't tell you \"maybe\" when I don't think that's true.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a better question. Three things. First, put numbers on the migration: baseline, time or rework saved, and who benefits. Second, take on something at senior scope, such as owning a decision or guiding a junior, so there's a second example beyond delivery. Third, get that work in front of two or three senior people, and let's sit down in a month to check progress against the criteria, so we can aim for the next cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Hard work isn't the gap, you've already got that. The numbers and the senior-scope work are. Send me a short note on how you plan to do both, and let's put a date in the diary now so this doesn't drift. What works for you?",
+   "read": []
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "67debe86-408e-4a7a-97db-90fc0f21d8b1",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1768,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in, I've got about ten minutes. Close the door.\n\nA promotion, okay. You've been on the team five years and your numbers are solid, I won't argue with that. But let me be straight with you: a promotion isn't decided by me alone. It goes up to the leadership group, and most of them couldn't tell you what you've delivered. \"Good results\" in my team's review doesn't carry much weight when I'm the only one who knows about them.\n\nSo before we go further, tell me why you think you're ready for the next level. And I don't mean \"I've been here five years.\" Tenure isn't a case. What are you doing now that's beyond your current role? Where have you led something, influenced a decision, or had impact outside our team? Give me specifics and numbers if you have them.\n\nAlso, which role are you aiming for, and what's the timing? We're near year-end, and the budget and headcount for next year are mostly locked in, so I need to know whether this is a realistic ask now or something we plan for the next cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "I heard you the first time, and I told you tenure isn't a case. Five years tells me you're reliable. It doesn't tell me you're operating at the next level. If I walk into a calibration meeting and say \"she's been here the longest,\" the first question I'll get is \"so what has she done?\" and I'd have nothing to say.\n\nStaying longer than others also cuts both ways. Some people read it as loyalty, others as someone who's comfortable. I'm not saying that's you, but that's how it can land with people who don't know your work.\n\nSo let me ask again, and I need something concrete this time. Name two or three things from the past year where you went beyond your job scope. Maybe a project that changed how the business made a decision, a process you improved, or someone you mentored. What was the outcome, and who outside our team would know about it?\n\nIf you can't think of anything off the top of your head, that's fine, but then we're having a different conversation. It would be about how to build that visibility over the next six months, not about promotion now.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that, and I don't take it for granted. Plenty of people miss deadlines, and you don't. But that's what I expect from someone at your level. Doing everything you're asked and delivering on time is a strong performance in your current role. It's not evidence you're ready for the next one.\n\nThe difference between levels is usually this: at your grade, you do what's asked well. At the next grade, you spot what needs doing before anyone asks, you take on ambiguity, and you shape the work of others. \"Never missed a deadline\" tells me nothing about the second part.\n\nAnd I'll be honest, this is the third time I've asked for evidence and I'm hearing tenure and reliability. If that's all there is today, I can't take it upstairs. It wouldn't survive the first question.\n\nI'm not saying no forever. You're a good analyst, and I'd like to help you get there. So here's what I suggest. Take a week and write down your three strongest pieces of work from this year, what changed because of them, and who benefited. Then we sit down again, and if it's there, we work out how to get it in front of senior leaders before the next cycle. Can you do that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I understand, and I'm not brushing that off. Watching people who joined after you move ahead is frustrating, and it's fair to be demoralized.\n\nBut I won't discuss the details of other people's promotions with you, and \"they got promoted\" doesn't make your case either. What I can tell you is that those decisions weren't based on who joined first. They were based on what those people could show at the time, and in most cases, leaders knew who they were. That's the part you and I need to fix.\n\nHere's the uncomfortable bit: if you feel overlooked, part of that is on me as well. If senior leaders don't know your work, I haven't done enough to put it in front of them. I'll own that. But I can only advocate for what I can point to, and so far you've given me reliability, not impact.\n\nSo let's make this practical. Do the exercise I mentioned, your three strongest pieces of work with outcomes, and come back to me by next Friday. If there's substance, I'll get you in front of the right people early next year, whether that's presenting at a leadership meeting or leading a cross-team piece. And if the gap is bigger than you think, I'd rather tell you now, with a plan, than let you guess.\n\nDoes that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair thing to say, and I'd rather you tell me that than nod and walk out confused. It's also on me. If you don't know what the next level looks like, I haven't been clear enough. So let me be specific.\n\nAt the next level, I'd expect to see roughly three things.\n\nFirst, ownership beyond your assigned tasks. You find a problem or opportunity nobody gave you, scope it, and drive it. For example, you notice a report the business relies on is flawed, and you fix it and tell people why it matters.\n\nSecond, influence outside your own work. Stakeholders come to you for a view, not just for numbers. People in other teams seek your input, or you change how a decision gets made.\n\nThird, bringing others up. You mentor juniors, review their work, or build something the team reuses.\n\nNow, practically. Over the next three months, pick one problem that matters to the business, not just to our team, and propose it to me. I'll back you on time and cover. Second, I'll arrange for you to present the outcome to a wider group, so leaders see your name attached to real work. Third, start mentoring one of the newer analysts, and I'll ask for their feedback.\n\nI'm not promising a promotion at the end of it. But if you deliver, I'll have a case I can argue, and I'll argue it hard.\n\nFor now, think about which problem you'd pick. What have you noticed in your work that's broken or could be better? Bring me one idea next week, along with those three pieces of past work. Fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe, and I want to be careful not to oversell it. I'm not going to promise you a date, because it depends on what you deliver and on what the leadership group approves. If I said \"yes, next year\" and it didn't happen, you'd be more demoralized than you are now.\n\nHere's what I can say. If you take on the project, get visible results by mid-year, and the feedback from stakeholders and the junior you mentor is good, then I think you'd have a credible case for the next cycle. I'd go in and push for it. If it slips, I'll tell you early and honestly why, instead of letting you find out at the last minute.\n\nSo treat next year as a target you earn, not something I'm granting. The work in the next six months decides it.\n\nNext Friday, then: your three strongest pieces from this year, and one idea for the project. Come prepared, and we'll take it from there.\n\nAnd thanks for raising this with me directly. Most people stew in silence. It's the right instinct, and it tells me you care about where you're going.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"Thanks anyway\" sounds like you're walking out disappointed, and I don't want to leave it there. I know it wasn't the answer you came in hoping for. I'd rather be straight with you than give you a nice-sounding yes that falls apart in calibration.\n\nBut hear this too: I'm not having this conversation because I think you're a weak analyst. You're not. I'm having it because I think you can go further, and right now the gap is visibility and initiative, not ability. That's fixable, and it's much better than being told you're not good enough.\n\nSo don't read today as a no. Read it as me telling you what the yes looks like.\n\nNext Friday, same time. If you get stuck on picking the project, come earlier and we'll talk it through. Don't wait until the last day.",
+   "read": []
+  }
+ ]
+}

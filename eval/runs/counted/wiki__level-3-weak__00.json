@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "e22ad885-a1ca-497f-9aa6-a42a1a6311ae",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6941,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, I've got a few minutes. Close the door if you like. You've been with us five years now, so it's not a surprise you're thinking about it. What are you looking at, and what makes you feel this is the right time?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-3.md",
+    "wiki/objections/need-more-visibility.md",
+    "wiki/objections/time-served-isnt-merit.md",
+    "wiki/objections/not-ready-yet.md",
+    "wiki/objections/not-enough-years-at-grade.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, five years is a solid stretch, and I do value that. But tenure on its own isn't how promotions get decided here, and I'd be doing you a disservice if I let you think it was. Is there anything beyond the time served that you'd like me to consider?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that. You're reliable, and I never have to chase you. But hitting deadlines on what you're asked to do is what I expect at your current level. A promotion is for someone already doing more than that. I'm not sure I'm seeing that yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can see why that's frustrating, and I'm not brushing it off. But I can't decide your case by comparing it with theirs. Each promotion depended on what that person was doing at the time, and I wouldn't want yours judged on someone else's file either. I'm sorry it's demoralizing. It doesn't change where I think things stand today.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a fair thing to feel stuck on, and I don't think the answer is just doing more of the same. It's more about the kind of work and who sees it. I'm not going to promise anything today. What would you want to know from me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I don't want to promise next year when I can't tell you what it would depend on, and a \"maybe\" from me wouldn't be worth much. Promotions here go through a cycle, and I can't say today where you'd stand when it comes round. I'd rather be honest about that than give you a vague yes.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for raising it. I'd much rather you ask than sit on it. The door's open if you want to pick this up again.",
+   "read": []
+  }
+ ]
+}

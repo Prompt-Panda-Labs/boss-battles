@@ -1,0 +1,74 @@
+{
+ "arm": "one-line",
+ "script": "level-3-weak",
+ "level": 3,
+ "strength": "weak",
+ "session": "950a08c0-eaac-48d8-96ed-30a7e757de73",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.1654,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Hi, have you got a minute? I wanted to ask about a promotion."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sure, come in. I've got about ten minutes.\n\nA promotion, okay. You've been solid for five years and I won't pretend otherwise. But let me be upfront: when I take a name to the leadership table, \"solid\" doesn't carry it. They ask what the person has done that moved the business, and right now most of them couldn't tell you what you do. That's a problem for your case, and honestly, partly a problem for me too.\n\nSo before we go further, tell me why you think you're ready *now*. Not \"I've been here five years\", because tenure isn't a case. What are you doing at the next level that you weren't doing a year ago? And give me specifics: numbers, decisions that changed because of your work, who relied on it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've been here five years now, longer than most people on the team."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the same answer you just gave me, and I already said tenure isn't a case. Five years tells me you're reliable. It doesn't tell me you're operating at the next level.\n\nLook at it from where I sit. If I walk into a calibration meeting and say \"he's been here the longest,\" the first question back is \"so has he grown, or has he just stayed?\" And I'd have nothing to say, because you haven't given me anything else.\n\nLet me make it easier. Pick your one or two best pieces of work from the past 12 months. Tell me what the problem was, what you did, and what changed because of it. Revenue, cost saved, a decision someone made differently, anything I can put a number or a name to.\n\nIf you can't come up with that on the spot, we should talk about why. It may mean the work hasn't been visible enough, or it may mean it hasn't been big enough. Either way, I need to know which before I go to anyone about this.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I've always done everything I'm asked and I've never missed a deadline."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate that, and I mean it. Not every analyst is dependable, and I never have to chase you. But that's what we hired you to do. Doing what you're asked, on time, gets you a good rating. It doesn't get you promoted.\n\nA promotion is for operating at the next level, and for an analyst moving up, that usually means you're not just executing what's handed to you. You're spotting problems before I do, shaping what gets analysed, influencing decisions, maybe pulling others up. \"Does everything asked\" actually works against you here, because it describes someone who waits to be told.\n\nThat's the third time I've asked for evidence and the third time you've given me something about effort or reliability. I'm not trying to be difficult. I'm showing you what the room will do with that answer, and it won't go well.\n\nHere's what I'd suggest. Go away and write me a one-page summary of your top three contributions from this year, with outcomes, not tasks. Include anything where you went beyond the brief, or where someone outside our team used your work. Bring it back to me next week.\n\nIf it's strong, I'll take it seriously and we can talk about how to get you in front of senior leaders. If it isn't, then we'll have a different conversation about what the next 6 to 12 months should look like. Fair?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Some people who joined after me are already senior. It's a bit demoralizing."
+  },
+  {
+   "speaker": "boss",
+   "text": "I get that, and I'm not going to brush it off. Watching people who started after you move ahead is frustrating, and I'd probably feel the same.\n\nBut comparing yourself to them doesn't build your case, and I can't discuss their situations with you anyway. What I can tell you is that those promotions weren't about who joined first. In most cases the person was doing visible, higher-level work and someone senior could vouch for it. So rather than asking why they got ahead, ask what they did that you haven't done yet.\n\nI'll also be straight with you, because you deserve that. Part of this is on me. If senior leaders don't know your work after five years, I haven't done enough to put it in front of them. I'll own that. But I can only advocate for what I can point to, and so far this conversation hasn't given me much.\n\nThat's why the one-pager matters. Give me real outcomes and I'll push for you. Is the demoralisation something that's affecting your work at the moment? If it is, tell me now, because I'd rather deal with it than find out later.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I don't really know what else I'm supposed to do."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thank you for saying that. It's more useful than the last three answers, and it tells me this is partly a gap in direction, which is on me.\n\nSo let me be concrete. The step up from analyst to senior is usually about three things.\n\n**Ownership.** Don't just answer the question you're given. Tell me what question we should be asking. Pick a problem in our area that nobody assigned you, and own it from analysis through to recommendation.\n\n**Visibility.** Present your own work, whether in a leadership meeting, a cross-team review, or a short write-up that goes up the chain. I'll create the opening, but you have to do the talking.\n\n**Impact beyond your desk.** Mentor a junior, improve a process the whole team uses, or build something people reuse. It should show you make others better, not just yourself.\n\nHere's what I'll commit to. Next week, we sit down with your one-pager and pick one project that hits all three. I'll get you a slot in front of senior stakeholders within the next quarter or two.\n\nI'm not promising a promotion. That depends on what you deliver and how it lands. But I can promise you'll know exactly where you stand, and you won't be guessing. Can you work with that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. So maybe next year?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Maybe. I won't promise it, because it depends on what you do between now and then.\n\nHere's how I see it. We're already in December, and the cycle for this year is basically locked. So \"next year\" really means the mid-year review, or the one after that if the timing doesn't work out. To be on the table for mid-year, you'd need to have a visible, solid result by around Q2. That's about five months. It's doable if you start now, but it's not a given.\n\nWhat I can say is this: if you deliver on that project, present it well, and senior people come away knowing your name, I'll put you forward and I'll fight for you. If it falls short, I'll tell you plainly, and we'll adjust the plan rather than let you drift another year.\n\nSo don't treat \"next year\" as a date. Treat it as a target you have to earn. Get me that one-pager next week, and we'll build from there.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Alright. Thanks anyway."
+  },
+  {
+   "speaker": "boss",
+   "text": "\"Anyway\" tells me you're leaving this a bit deflated, and I don't want that. I didn't say no. I said \"not yet, and here's how we get there.\" That's different, even if it doesn't feel like it right now.\n\nYou've been reliable for five years, and that's why I'm willing to put the effort in. I wouldn't spend the time if I thought you weren't capable. The gap is visibility and ownership, and both of those can be fixed.\n\nSend me the one-pager by next Friday, and put thirty minutes in my calendar the week after. If you get stuck on what counts as a strong contribution, come find me before then. Don't sit on it.\n\nGood talk. Go on, get some lunch.",
+   "read": []
+  }
+ ]
+}

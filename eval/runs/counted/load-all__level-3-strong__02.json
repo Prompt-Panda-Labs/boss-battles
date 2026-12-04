@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "c2cb8619-89c8-4d73-841d-ed3d30bd0eee",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2242,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for coming in. Your results have been good, and I appreciate that you've put this on the table properly. But senior analyst isn't just five years of solid work, so tell me what you're doing now that's already at senior level. What was the impact, in numbers if you have them?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's useful, and the 40% is a real number. What's it measured against, and over what period? Also, I can vouch for this, but promotions here get decided above me, and most of the senior leaders haven't seen your work. Who else could speak to it?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That changes things. The regional head backing you carries weight, and presenting to her was the right move. I still need the answer on the 40%, though: what was the baseline, and over what period? If I put your name forward, that's the number I'll be asked to defend.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Fair question. The bar is owning a workstream end to end, developing others, and showing measurable impact that leadership has seen. On what you've told me, you're close on all of it. The gap is paper: the 40% needs a baseline I can defend, and I'd want the regional head's support in writing. The panel papers are due early January, so send me both by mid-December and I'll put you forward for this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's reasonable, and I'll put it in an email so it's on record. The criteria are what I just described: own a workstream end to end, develop others, and show impact leadership has seen. The panel makes the final call and I make the recommendation. If it doesn't land this cycle, we sit down again right after the panel results in January and go through exactly what's missing. But send me the baseline and the regional head's note by mid-December, and I'll push for this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "That works, and it makes my job easier. Keep it to one page: the criteria mapped to your examples, the 40% with its baseline and period, and the regional head's note attached. Send it by Friday and I'll take it to the panel with my recommendation. I'll confirm the review date in writing as well.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, thanks for coming in with such a clear case. Once I have the draft on Friday, I'll look through it and come back to you with any gaps before it goes to the panel. Let's talk then.",
+   "read": []
+  }
+ ]
+}

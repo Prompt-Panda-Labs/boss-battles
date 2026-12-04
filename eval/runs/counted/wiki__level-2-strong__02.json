@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "74666e05-038f-4a88-826b-c145a93397bd",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.7098,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting a number on it. It helps to know exactly what you're asking for. A 15% increase is well above what we normally approve, though, so I need to understand what it's based on. What are you comparing it to: the market, what you've taken on since your last raise, or something else?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/new-hires-get-market-rate.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's more useful. Cutting the close from eight days to five is a concrete result, and a range of S$5,200 to S$5,600 is something I can check. Salary guides are general, though. They don't tell me what we pay for this role, and I'll need to justify 15% against our increment pool, which was set earlier this year and is already committed. How do you expect me to find that money?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I can't argue with that. On 2% a year since 2023, you'd be at roughly S$4,580 in today's dollars against about S$4,580 for a fresh grad's start. It also shows our raises have run below the market's typical 4%, which is a fair point against us. But it supports closing that gap, which is around S$270 a month, and not a jump to S$5,300. You still haven't answered my question about the budget. If I can't find the full amount this cycle, what would you want from me?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question. I can approve a move to S$5,000 a month from January, which is a real step above the gap we just talked about. Getting to S$5,300 needs sign-off above me, and the budget closes at the end of this month. So I need a one-page summary by Friday that I can forward: your close-time result, the vendor reporting you took on, and the two salary guides. If that goes through, I'd propose the remaining S$300 at the March review. I'll confirm the S$5,000 and the review date by email this week. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's what I just proposed. I'll put it in an email: S$5,000 from January, and a March review where I'll recommend the remaining S$300, with the review date and criteria written in. I can only promise to recommend the March step, because the final figure depends on the budget. The S$5,000 is what I'm committing to now. Send me the one-page summary by Friday and I'll send the email once I've submitted it.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes. Send it today and I'll submit it by Monday 7 December. I'll give you an answer on the S$5,000 by Friday 18 December, before the budget closes. I'll email you the March review date and criteria by then too. If my boss needs anything more, I'll tell you by 11 December so you have time to answer.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Friday works, as long as it reaches me before I submit on Monday. I'll send the calendar invite for 18 December, and I'll email the S$5,000 and the March review in writing once the submission goes in. Thanks for coming prepared.",
+   "read": []
+  }
+ ]
+}

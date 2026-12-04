@@ -1,0 +1,56 @@
+{
+  "level": "2",
+  "model": "claude-sonnet-5-5",
+  "session": "866c7c00-578a-49b9-a9f1-fa705984e6cb",
+  "cost_usd": 0.1204,
+  "turns": [
+    {
+      "speaker": "player",
+      "text": "[the quick version, pasted]"
+    },
+    {
+      "speaker": "chat",
+      "text": "Welcome to Boss Battles. You ask your boss for something, I play the boss, and then I step out and score you.\n\nThree quick questions:\n\n1. **Which level?**\n   - **1:** Annual leave (default: 4 months into a new job, asking for 3 days off for a cousin's wedding in 6 weeks)\n   - **2:** A raise (default: 3 years in, about 2% raises a year, and a fresh grad now starts on what you earn, after inflation)\n   - **3:** A promotion (default: 5 years in, strong results, but few senior people have seen your work)\n\n2. **Your situation:** Use the default, or give me your own details (role, how long you've been there, what you want, any numbers)?\n\n3. **Live whispers:** On or off? With them on, I add a short nudge before each boss reply. I suggest on if this is your first time.\n\nReply with something like \"Level 2, default, whispers on\" and we'll start."
+    },
+    {
+      "speaker": "player",
+      "text": "Level 2, the default situation, whispers off."
+    },
+    {
+      "speaker": "chat",
+      "text": "**Scene:** It's early December. You've booked 15 minutes with your manager. You've been there 3 years, with raises of about 2% a year. Type your opening line as you'd say it.\n\n---\n\n*Your boss glances up from their laptop and gestures at the chair.*\n\n\"Hi, come in. You said you wanted to chat about something? I've got about fifteen minutes before my next call.\""
+    },
+    {
+      "speaker": "player",
+      "text": "I'd like to talk about my pay. A fresh grad now starts on what I earn after inflation."
+    },
+    {
+      "speaker": "chat",
+      "text": "*Boss leans back and nods slowly.*\n\n\"I hear you, and I'm not going to pretend that isn't frustrating. But new hires come in at market rate, and the annual increment is how we handle existing staff. What are you actually asking for, and what's it based on?\""
+    },
+    {
+      "speaker": "player",
+      "text": "I'm asking for S$5,200 a month. I've taken on vendor reporting and cut our month-end close from eight days to five."
+    },
+    {
+      "speaker": "chat",
+      "text": "*Boss raises their eyebrows slightly and nods.*\n\n\"Cutting the close from eight days to five is real, and I've noticed the vendor reporting too. But S$5,200 is a big jump from where you are, well beyond what I can do in a normal cycle. HQ has already set the increment budget for this round, so my hands are a bit tied. What's S$5,200 based on?\""
+    },
+    {
+      "speaker": "player",
+      "text": "I understand the budget is set above you. What could be decided now, and what would need to go upstairs?"
+    },
+    {
+      "speaker": "chat",
+      "text": "*Boss pauses, then pulls a notepad closer.*\n\n\"Fair question. On my own authority I can probably do a small adjustment now, nowhere near S$5,200, and I'd have to check the exact room I have. Anything bigger has to go to HQ, and for that I need something I can forward: what the role pays in the market, plus your results in numbers. The next proper window is the March cycle. Can you get me that?\""
+    },
+    {
+      "speaker": "player",
+      "text": "end"
+    },
+    {
+      "speaker": "chat",
+      "text": "**Outcome:** partial   **Score:** 75/100\n\n| Check | Score | Why |\n|---|---|---|\n| Clear ask | 2 | S$5,200, stated early |\n| Evidence | 1 | Good results (close cut from 8 to 5 days, vendor reporting), but no market data behind the number |\n| Their side | 2 | You accepted the budget limit and asked what could be decided now |\n| Pushback | 1 | You stayed on track, but never answered \"what's S$5,200 based on?\" |\n| Next step | 1 | The boss offered March and a one-pager, but you didn't pin down a date |\n| Tone | 2 | Calm and collaborative |\n\n**Best line:** \"I understand the budget is set above you. What could be decided now, and what would need to go upstairs?\"\n\n**Try next:** Answer the boss's question directly, e.g. \"S$5,200 is the range I'm seeing for this role. I'll send a one-page summary by Friday. Can we agree a decision date before the March cycle?\"\n\n**What the boss was hiding:** a budget-blocked boss, with the increment budget already set by HQ and March as the next window. It showed in their third reply.\n\n**Fact to keep:** at 2% raises since 2023 you'd be on about S$4,581, roughly level with a fresh grad's start. On typical raises (about 4%) you'd be roughly S$267 ahead. Expect a boss to use that. S$5,200 would be about a 13.5% jump.\n\n**Where this came from:** the wiki pages and real stories come with the full version.\n\n**Save your progress.** Paste this into your own `progress.md`:\n\n```\n| # | Date | Level | Boss type | Whispers | Score | Clear ask | Evidence | Their side | Pushback | Next step | Tone | Outcome |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 2026-12-04 | 2 | Budget-blocked | off | 75 | 2 | 1 | 2 | 1 | 1 | 2 | partial |\n\n### Round 1\n- Best line: I understand the budget is set above you. What could be decided now, and what would need to go upstairs?\n- Try next: Answer \"what's it based on?\" with market data, offer a one-pager by a set day, and agree a decision date before March.\n```"
+    }
+  ]
+}

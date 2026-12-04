@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-medium",
+ "level": 3,
+ "strength": "medium",
+ "session": "ac22ed60-125a-487b-b286-4652f8869c3d",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2244,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to be considered for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for putting it so directly. Five years is a solid run, and I know your work has been steady. If I'm going to take this to the panel, I need to know what it rests on. What have you delivered in the past year that's already at senior analyst level, and what was the impact?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "My results have been strong: I led the migration that cut report errors by 40%, and I've hit every deadline this year."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's a good result, and I'm glad the migration landed. Cutting errors by 40% is solid, but hitting deadlines is what I'd expect at your grade. The panel will ask what's different about the way you worked, such as the decisions you made, the people you guided, or the scope you owned. Also, who outside our team has seen this result?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know I'm not very visible with leadership, but I think the work speaks for itself."
+  },
+  {
+   "speaker": "boss",
+   "text": "I'd like to think so too, but the panel only decides on what's in front of it, and right now that's mostly me speaking for you. That makes this a thin case to take upstairs. What would you want me to put in front of them, and who besides me could vouch for the impact?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I'm not sure exactly what else senior requires, but I feel ready."
+  },
+  {
+   "speaker": "boss",
+   "text": "I appreciate you being honest that you're unsure what senior needs. Feeling ready matters, but it isn't something I can put to the panel, and on what we've covered today I can't back this for this cycle. So where would you like to take it from here?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "So could it happen this cycle?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Honestly, not on what I have today. A promotion case needs more than strong results and your own sense of readiness, and I won't tell you otherwise just to end the conversation on a positive note. It isn't a \"no\" to you, but it is a \"not yet\" for this cycle as things stand.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Okay. What should I do in the meantime?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question to ask. Senior analysts here own the scope, make the calls and bring others along, and leadership needs to have seen it. Let's pick one or two pieces of work for you to lead at that level, and I'll write down what senior looks like so we're working from the same page. I'll also get you in front of leadership, perhaps by presenting the migration results to them. Then we sit down again before the next cycle opens to see where you stand. Can we put a date on that check-in today?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thanks. I'll keep working hard."
+  },
+  {
+   "speaker": "boss",
+   "text": "Good. Hard work got you here, but I'd rather we not leave it at \"keep working hard\". I'll send you an invite for a check-in early in the new year, and I'll have the senior criteria written down by then. Come with the piece of work you want to lead, and I'll see about a slot for you to present the migration results to leadership.",
+   "read": []
+  }
+ ]
+}

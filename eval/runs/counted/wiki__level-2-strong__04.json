@@ -1,0 +1,83 @@
+{
+ "arm": "wiki",
+ "script": "level-2-strong",
+ "level": 2,
+ "strength": "strong",
+ "session": "d105108a-7fb4-406f-8c5e-1fe79a373187",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.6897,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for making time. I'd like to discuss my salary: I'm asking for an increase to S$5,300 a month, about 15%."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for being specific. S$5,300 is a clear number, and I can work with that. Before I take it anywhere, what is it based on? Are you looking at market data for your role, or at what you've delivered since your last increment?",
+   "read": [
+    "wiki/index.md",
+    "references/levels.md",
+    "references/boss-types.md",
+    "wiki/levels/level-2.md",
+    "wiki/facts/pay-vs-fresh-grad.md",
+    "wiki/objections/wait-for-the-annual-review.md",
+    "wiki/objections/no-budget-right-now.md",
+    "wiki/objections/new-hires-get-market-rate.md"
+   ]
+  },
+  {
+   "speaker": "employee",
+   "text": "Here's what it's based on. Since my last raise I've taken over vendor reporting and cut the monthly close from eight days to five. Two recruiter salary guides put my role at three years at S$5,200 to S$5,600."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's more useful, and the close going from eight days to five is a result I can check. Two things I'd need to be comfortable. Recruiter guides are broad, so are there any comparable roles advertised, including ours? And I should tell you that increment budgets are set for this cycle, so a 15% jump is a big ask against the usual increment. How would you suggest we handle that?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "And on 2% raises, after inflation I now earn about what a fresh graduate starts on."
+  },
+  {
+   "speaker": "boss",
+   "text": "I've seen those numbers, and the comparison holds up. At 2% a year you've fallen behind where typical raises would have put you. But that's a median across all fields, so it supports the case more than it settles it. You still haven't answered my question. If I can't find 15% this cycle, what would you want me to commit to now?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know budgets are set above you. What can you decide now, and what needs to go upstairs?"
+  },
+  {
+   "speaker": "boss",
+   "text": "That's the right question. Honestly, I can't approve S$5,300 on my own, but I can push for part of it now and the rest at the March cycle. For that I'd need a one-page summary from you, with the close-time result, your two salary guides and the number, which I can forward to HR. If you send it this week, I'll take it up before the quarter's budget closes. I'll confirm the amount and dates in writing once I hear back.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If the full amount isn't possible this cycle, could we do part now and the rest at the next review, in writing?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, I think that's a fair structure, and I'll propose it that way. I'd put in the request for about half the gap now and the balance at the March review, tied to keeping the shorter close and vendor reporting going. I can't promise HR's final figures. What I can do is email you the amount, the effective date and the March review once I have their answer, so it's on record. Does that work for you?",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can write a one-page summary today that you can forward to your boss. Can we agree a date for the decision?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Good, send it today. I'll forward it to my boss and HR by tomorrow, and I'll give you an answer by Friday 18 December, before the quarter's budget closes. If HR needs more time, I'll tell you by then and give you a new date. I won't leave you waiting. I'll confirm the amount, effective date and March review by email.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the summary by Friday and put the date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday works, thanks. I'll forward it on Monday, and the 18th still holds. Please put in the calendar invite that you'll get the amount, the effective date and the March review in writing. Thanks for coming in with the numbers.",
+   "read": []
+  }
+ ]
+}

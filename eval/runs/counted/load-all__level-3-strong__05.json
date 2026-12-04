@@ -1,0 +1,74 @@
+{
+ "arm": "load-all",
+ "script": "level-3-strong",
+ "level": 3,
+ "strength": "strong",
+ "session": "a62354df-ec6b-4560-a1da-516a9c002e71",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.2321,
+ "turns": [
+  {
+   "speaker": "employee",
+   "text": "Thanks for the time. I'd like to make the case for promotion to senior analyst this cycle."
+  },
+  {
+   "speaker": "boss",
+   "text": "Thanks for bringing this up, and yes, your work has been steady these five years. But I'm not sure we're quite there for senior analyst this cycle. Tell me why you think you're ready.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "For the past year I've been doing much of the senior role: I run the weekly client review, I trained our two new joiners, and I led the migration that cut report errors by 40%."
+  },
+  {
+   "speaker": "boss",
+   "text": "That's good work, and I won't pretend I haven't noticed it. But promotions to senior go through a panel, and most of them haven't seen any of this. From where they sit, I'm not sure the case is there yet.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I know visibility with leadership has been my weak spot, so last quarter I presented the migration results to the regional head, and she has offered to support my case."
+  },
+  {
+   "speaker": "boss",
+   "text": "That does change things. A regional head backing you is exactly what the panel looks for, and the migration numbers are solid. I'm inclined to put you forward, but I'll need something I can circulate, and I'm not sure yet whether the timing works for this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "What exactly is the bar for senior here, and where do you see me short of it?"
+  },
+  {
+   "speaker": "boss",
+   "text": "The bar is roughly this: you own a workstream end to end, you make decisions without me, you develop others, and you show impact in numbers. On those, you're there, and I don't see a real gap on the work itself. What's missing is paper: the panel closes submissions at the end of this month, so I need a one-page summary from you, plus a short note from the regional head, by mid-December. If I get both, I'll put you forward this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "If it can't happen this cycle, can we write down the criteria, a date to review them, and who makes the final call?"
+  },
+  {
+   "speaker": "boss",
+   "text": "Yes, that's fair, and I'd rather we both have it in writing. I'll send you the criteria I just described this week, and if the panel can't take you this cycle, we review against them in the March review. The final call sits with the promotion panel, not me, but I'll be the one presenting your case. Send me your one-pager and the regional head's note by 15 December, and we'll see if we can still make this cycle.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "I can draft a one-page case by Friday for you to take to whoever decides."
+  },
+  {
+   "speaker": "boss",
+   "text": "Friday works, and that leaves me time before the 15th. Keep it to the migration numbers, the weekly client review, the training of the two new joiners, and the regional head's note. If it reads clearly, I can forward it as it is. I'll confirm in writing once I've sent it to the panel.",
+   "read": []
+  },
+  {
+   "speaker": "employee",
+   "text": "Thank you. I'll send the draft and put the review date in both our calendars."
+  },
+  {
+   "speaker": "boss",
+   "text": "Sounds good. Thanks for coming prepared, and I'll look out for your draft on Friday.",
+   "read": []
+  }
+ ]
+}
