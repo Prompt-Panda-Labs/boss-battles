@@ -8,7 +8,7 @@ real stories behind the objections you met. Your progress is saved to a markdown
 It is an Agent Skill: one folder, `skill/boss-battles/`, that Claude and other AI tools
 can load. No server, no API keys, no network. Python scripts are optional; the skill works without them.
 
-**Read the article first:** [Claude Got Me Promoted](https://sampromptshard.github.io/boss-battles/), with a video
+**Read the article first:** [Claude Got Me Promoted](https://prompt-panda-labs.github.io/boss-battles/), with a video
 of each level and the quick version you can paste into any chat.
 
 | Level | The ask | Default situation |
@@ -208,7 +208,7 @@ License (see the `OFL-*.txt` files there).
 ## The article
 
 `docs/` is the built article, which GitHub Pages serves at
-[sampromptshard.github.io/boss-battles](https://sampromptshard.github.io/boss-battles/). `article/` is its source:
+[prompt-panda-labs.github.io/boss-battles](https://prompt-panda-labs.github.io/boss-battles/). `article/` is its source:
 the text in `src/body.html`, the styles in `src/style.css`, the figures in `figures/`, and the build and checks.
 The build fills in the real data: score cards from the demo transcripts, video lengths, the test's numbers.
 

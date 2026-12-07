@@ -26,7 +26,7 @@ HERE = Path(__file__).resolve().parent
 # Drafted next to the repo (article/ beside repo/), published inside it (boss-battles/article/).
 REPO = HERE.parent / "repo" if (HERE.parent / "repo").is_dir() else HERE.parent
 DIST = HERE / "dist"
-REPO_URL = "https://github.com/sampromptshard/boss-battles"
+REPO_URL = "https://github.com/Prompt-Panda-Labs/boss-battles"
 VIDEOS = ("level-1", "level-2", "level-3")
 FIGURES = ("fig-rag-vs-wiki", "fig-end-to-end")
 WIKI_EXCERPT = {  # which parts of the page to show; "…" marks a cut
